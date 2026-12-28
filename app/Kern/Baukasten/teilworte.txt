@@ -1,0 +1,247 @@
+Hallo Held! Schön, dass du da bist.
+Sei gegrüßt, Fremder. Was führt dich hierher?
+Seid gegrüßt, edler Held! Ihr kommt gerade recht. Ich brauche Eure Hilfe.
+Kannst du mir helfen? Ich habe ein Problem. Hilfst du mir?
+Könnt Ihr mir helfen? Es soll Euer Schaden nicht sein.
+Die Goblins haben mein Dorf überfallen und alles mitgenommen. Bitte hol es zurück!
+Ein Dieb hat meinen Ring gestohlen! Er lief zum alten Friedhof. Bringst du ihn mir zurück?
+In der Nacht kommen die Wölfe aus dem Wald und reißen meine Schafe.
+Bitte beeil dich, wir haben nicht viel Zeit!
+Ich mache das
+Ich helfe dir
+Ich helfe Euch gern
+Natürlich helfe ich dir.
+Vielleicht später
+Später vielleicht
+Jetzt nicht
+Nein, keine Zeit
+Was bekomme ich dafür?
+Gold natürlich. Und meinen Dank, der ist mehr wert.
+Wer bist du?
+Wer seid Ihr?
+Was machst du hier?
+Was ist passiert?
+Wo finde ich sie?
+Erzähl mir mehr
+Leb wohl
+Lebt wohl
+Auf Wiedersehen
+Bis bald
+Danke
+Gern geschehen
+Vielen Dank! Das hast du dir verdient.
+Danke, Held! Das werde ich dir nie vergessen.
+Ihr habt es geschafft! Das ganze Dorf steht in Eurer Schuld. Nehmt das hier als Belohnung.
+Du hast es wirklich geschafft! Hier ist deine Belohnung.
+Hast du sie gefunden?
+Habt Ihr es gefunden?
+Hier ist sie
+Hier ist er
+Hier, bitte
+Hier, nimm
+Endlich Ruhe! Jetzt können wir wieder schlafen.
+Pass auf dich auf. Gute Reise!
+Gib acht, dort draußen ist es gefährlich.
+Schön, dich zu sehen. Es geht uns gut.
+Schönes Wetter heute, nicht wahr?
+Lass mich in Ruhe, ich habe zu tun.
+Hast du schon mit dem Bauern gesprochen?
+Hier, das kannst du unterwegs gut brauchen.
+Willkommen, Held! Was darf es sein?
+Willkommen in meinem Laden. Sieh dich ruhig um, ich habe die besten Waren weit und breit.
+Früher war ich selbst ein Abenteurer. Dann kam der Drache.
+Man sagt, in der Höhle hinter dem Fluss liegt ein Schatz. Aber niemand ist je zurückgekommen.
+Der Müller, die Müllerin, der Wirt, die Wirtin, der Schmied, der Händler, die Händlerin, der Krämer, der Bauer, die Bäuerin, der Jäger, der Fischer, der Mönch, der Priester, der Ritter, der Hauptmann, der Soldat, die Wache, der Wächter, der Zauberer, der Magier, die Hexe, die Kräuterfrau, der König, die Königin, der Baron, der Graf, die Edelfrau, der Bettler, der Räuber, der Dieb, der Mörder, der Geist, das Kind, mein Sohn, meine Tochter, mein Bruder, meine Schwester, mein Mann, meine Frau, mein Vater, meine Mutter.
+Der alte Hans
+Die alte Marta
+Bauer Karl
+Schmied Otto
+Der Schlächter
+Der Schreckliche
+Grimmzahn der Schreckliche
+König der Wölfe
+Orkhäuptling
+Räuberhauptmann
+Goblins, Orks, Oger, Trolle, Skelette, Zombies, Geister, Dämonen, Drachen, Wölfe, Bären, Spinnen, Banditen, Räuber
+Dafür wirst du sterben!
+Niemand entkommt mir! Du bist der Nächste.
+Noch ein Held? Dann gibt es heute Eintopf.
+Ihr hättet nicht herkommen sollen!
+Das ist mein Wald!
+Rede mit dem Bauern. Er steht am Marktplatz.
+Besiege die Räuber beim alten Friedhof, dann geh zurück ins Dorf.
+Suche das Schwert im Wald und bring es dem Schmied zurück.
+Auf der Weide westlich vom Dorf treiben sich vier Wölfe herum. Ich soll sie vertreiben.
+Ich soll den Dieb finden und ihm die Brosche abnehmen. Danach zurück zu ihm.
+Geh zum Turm im Norden und sieh nach, was dort geschehen ist.
+Hier waren mehrere Leute. Frische Spuren führen nach Süden.
+Du findest eine alte Kiste. Darin liegt ein Brief.
+Das Dorf ist wieder sicher. Alle sind froh.
+Die Geschichte ist zu Ende, und das Dorf ist wieder sicher.
+Das verlorene Schwert
+Der verlorene Ring
+Die gestohlene Kette
+Das Geheimnis der alten Mühle
+Der Schatz im Wald
+Die Rache des Königs
+Eine kleine Bitte
+Hilfe für das Dorf
+Meine erste Quest
+Mein erster Mod
+Mein Händler
+Mein Fenster
+Mein Schwert
+Schwert des Feuers
+Schwert der Macht
+Axt des Zorns
+Ring der Stärke
+Helm der Finsternis
+Rüstung des Drachen
+Schild des Lichts
+Bogen der Elfen
+Amulett des Lebens
+Stab der Magie
+Heile mich
+Gold, bitte
+Schneller laufen
+Das war alles
+Schließen
+Reisen
+Zuhause
+Am Marktplatz
+Im Wald
+Bei Schönblick
+Beim Friedhof
+Am Fluss
+Auf dem Berg
+Im Norden
+Test
+Quest
+Ich habe dir etwas mitgebracht. Es ist nicht viel, aber es kommt von Herzen.
+Das ist aber nett von dir. Damit wird es gleich viel leichter, und wir haben alle etwas davon.
+Weißt du, wie man dorthin kommt? Folge einfach dem Weg, dann über die Brücke und immer weiter nach Osten, bis du das große Haus siehst.
+Wenn du ihn siehst, sag ihm, dass ich auf ihn warte. Er weiß schon, warum.
+Ich weiß nicht, was ich ohne dich gemacht hätte. Ich habe es schon selbst versucht, aber es waren zu viele.
+Sie sind überall! Zuerst waren es nur ein paar, aber jetzt trauen wir uns nachts nicht mehr vor die Tür.
+====
+Hello hero! Good to see you here.
+Greetings, stranger. What brings you here?
+Well met, noble hero! You come at the right time. I need your help.
+Can you help me? I have a problem. Will you help me?
+Please help us! It will be worth your while.
+The goblins raided my village and took everything. Please bring it back!
+A thief has stolen my ring! He ran off to the old graveyard. Will you bring it back to me?
+At night the wolves come out of the forest and take my sheep.
+Please hurry, there is not much time!
+I will do it
+I will help you
+Of course I will help you.
+Maybe later
+Not now
+No time for this
+What do I get for it?
+What is in it for me?
+Gold, of course. And my thanks, which are worth more.
+Who are you?
+What are you doing here?
+What happened?
+Where can I find them?
+Tell me more
+Farewell
+Goodbye
+See you soon
+Thank you
+You are welcome
+Thank you so much! You have earned this.
+Thank you, hero! I will never forget this.
+You did it! The whole village is in your debt. Take this as your reward.
+You really did it! Here is your reward.
+Have you found it?
+Did you find her?
+Here it is
+Here you are
+Here, take it
+Peace at last! Now we can sleep again.
+Take care. Safe travels!
+Watch out, it is dangerous out there.
+Good to see you. We are fine.
+Nice weather today, isn't it?
+Leave me alone, I am busy.
+Have you talked to the farmer yet?
+Here, this will come in handy on the road.
+Welcome, hero! What will it be?
+Welcome to my shop. Have a look around, I have the best wares far and wide.
+I used to be an adventurer myself. Then came the dragon.
+They say there is a treasure in the cave behind the river. But nobody has ever returned.
+the miller, the innkeeper, the blacksmith, the merchant, the pedlar, the farmer, the hunter, the fisherman, the monk, the priest, the knight, the captain, the soldier, the guard, the wizard, the witch, the herbalist, the king, the queen, the baron, the count, the lady, the beggar, the robber, the thief, the murderer, the ghost, the child, my son, my daughter, my brother, my sister, my husband, my wife, my father, my mother.
+Old John
+Old Martha
+Farmer Carl
+Blacksmith Otto
+the Butcher
+the Terrible
+Grimtooth the Terrible
+King of the Wolves
+Orc chieftain
+Robber captain
+goblins, orcs, ogres, trolls, skeletons, zombies, ghosts, demons, dragons, wolves, bears, spiders, bandits, robbers
+You will die for this!
+Nobody escapes me! You are next.
+Another hero? Stew it is, then.
+You should not have come here!
+This is my forest!
+Talk to the farmer. He stands on the market square.
+Beat the robbers by the old graveyard, then go back to the village.
+Find the sword in the forest and take it back to the blacksmith.
+Four wolves roam the pasture west of the village. I shall drive them away.
+I have to find the thief and take the brooch from him. Then back to him.
+Go to the tower in the north and see what happened there.
+Several people were here. Fresh tracks lead to the south.
+You find an old chest. There is a letter inside.
+The village is safe again. Everyone is happy.
+The story ends here, and the village is safe again.
+The lost sword
+The lost ring
+The stolen necklace
+The secret of the old mill
+The treasure in the forest
+The king's revenge
+A small favour
+Help for the village
+My first quest
+My first mod
+My merchant
+My window
+My sword
+Sword of Fire
+Sword of Power
+Axe of Wrath
+Ring of Strength
+Helmet of Darkness
+Armor of the Dragon
+Shield of Light
+Bow of the Elves
+Amulet of Life
+Staff of Magic
+Heal me
+Gold, please
+Run faster
+That is all
+Close
+Travel
+Home
+Market square
+In the forest
+Near Bellevue
+By the graveyard
+By the river
+On the mountain
+In the north
+Test
+Quest
+I have brought you something. It is not much, but it comes from the heart.
+That is very kind of you. This will make it much easier, and all of us will benefit.
+Do you know how to get there? Just follow the road, then cross the bridge and keep going east until you see the big house.
+If you see him, tell him that I am waiting for him. He knows why.
+I do not know what I would have done without you. I tried it myself, but there were too many.
+They are everywhere! At first there were only a few, but now we do not dare to leave the house at night.

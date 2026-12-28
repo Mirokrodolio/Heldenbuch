@@ -1,0 +1,19 @@
+#ergebnis { position: absolute; left: 292dp; top: 160dp; width: 440dp; }
+#ergebnis .body { padding: 12dp 18dp 14dp 18dp; background-color: #0e0c10f6; }
+.reihe { display: flex; flex-direction: row; }
+.bild { width: 72dp; height: 80dp; margin-right: 16dp; border: 1px #6e5e3a; background-color: #0c0c14; }
+.bild img { display: block; width: 72dp; height: 80dp; image-color: #8a80a8; }
+.worte { flex: 1 1 0; }
+.gross { font-family: "Sacred Game"; font-size: 30dp; line-height: 36dp; color: #ffd780; }
+.gross.pleite { color: #e07060; }
+.satz { font-size: 15dp; line-height: 21dp; color: #e8e0d0; }
+.zwei { margin: 10dp 0 12dp 0; color: #c8bc98; }
+button { display: block; margin: 0; }
+button.haupt { box-sizing: border-box; width: 404dp; padding: 0 10dp; height: 42dp; line-height: 40dp; text-align: center; font-family: "Sacred Game"; font-size: 18dp; color: #ffe9a8; background-color: #3a3020; border: 1px #ffd780; }
+button.haupt:hover, button.haupt:focus { transform: none; background-color: #54442a; color: #ffffff; }
+.meldung { height: 40dp; margin: 6dp 0; font-size: 14dp; line-height: 19dp; color: #7fd37f; }
+.meldung.schlecht { color: #f08070; }
+.paar { display: flex; flex-direction: row; }
+button.neben { flex: 1 1 0; padding: 0 10dp; height: 34dp; line-height: 32dp; text-align: center; font-size: 15dp; }
+button.neben:hover, button.neben:focus { transform: none; }
+#e-nochmal { margin-right: 8dp; }

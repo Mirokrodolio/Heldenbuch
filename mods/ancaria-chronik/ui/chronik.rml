@@ -1,0 +1,40 @@
+<rml>
+<head>
+    <title>Chronik</title>
+    <link type="text/rcss" href="chronik.rcss"/>
+</head>
+<body>
+<div id="chronik" class="window" data-panel="chronik" data-title="Chronik">
+    <div class="titlebar"><button id="zu" class="ibtn titlex" data-no-padkey=""><span class="icon icon-close"></span></button><span id="titel"></span></div>
+    <div class="body">
+        <div class="kopf"><div class="tabbar">
+            <a class="link tab" id="tab-buch" data-nav=""></a><a class="link tab" id="tab-zahlen" data-nav=""></a><a class="link tab" id="tab-reise" data-nav=""></a>
+        </div></div>
+
+        <div id="seite-buch" class="seite">
+            <div class="blatt linkes"><div class="text" id="links-text"></div><div class="text" id="verzeichnis"></div><div class="text" id="nichts"></div></div>
+            <div class="blatt rechtes"><div class="text" id="rechts-text"></div><div class="text" id="verzeichnis2"></div></div>
+            <div id="mass" class="text"></div>
+        </div>
+        <div id="leiste-buch" class="leiste">
+            <button id="zurueck" class="btn knopf"></button><button id="inhalt" class="btn knopf"></button><button id="kopieren" class="btn knopf"></button><button id="webseite" class="btn knopf"></button><button id="weiter" class="btn knopf"></button>
+        </div>
+
+        <div id="seite-zahlen" class="seite">
+            <div class="blatt linkes"><div class="text" id="zahlen-links"></div></div>
+            <div class="blatt rechtes"><div class="text" id="zahlen-rechts"></div></div>
+        </div>
+        <div id="leiste-zahlen" class="leiste"></div>
+
+        <div id="seite-reise" class="seite">
+            <div id="karte" data-nav="" data-no-padkey=""><div id="kacheln"></div><div id="weg"></div><div class="rahmen"></div></div>
+            <div class="blatt schmal"><div class="text" id="stationen"></div></div>
+        </div>
+        <div id="leiste-reise" class="leiste">
+            <button id="k-weg" class="btn knopf"></button><button id="k-ganz" class="btn knopf"></button><button id="k-naeher" class="btn knopf"></button><button id="k-weiter" class="btn knopf"></button>
+        </div>
+        <div class="fuss"><span id="blattzahl"></span><div class="hinweis" id="hinweis"></div></div>
+    </div>
+</div>
+</body>
+</rml>

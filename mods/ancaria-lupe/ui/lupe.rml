@@ -1,0 +1,85 @@
+<rml>
+<head>
+    <title>Modder-Lupe</title>
+    <link type="text/rcss" href="lupe.rcss"/>
+</head>
+<body data-model="model">
+<div id="lupe" class="window" data-panel="lupe" data-title="Modder-Lupe">
+    <div class="titlebar"><button id="zu" class="ibtn titlex" data-no-padkey=""><span class="icon icon-close"></span></button>{{ t.titel }}</div>
+    <div class="body">
+        <div class="tabbar">
+            <a id="tab-zeigen" class="link tab" data-class-on="seite == 'zeigen'">{{ t.tab_zeigen }}</a>
+            <a id="tab-suchen" class="link tab" data-class-on="seite == 'suchen'">{{ t.tab_suchen }}</a>
+            <a id="tab-merken" class="link tab" data-class-on="seite == 'merken'">{{ t.tab_merken }}</a>
+        </div>
+
+        <div data-if="seite == 'zeigen'">
+            <div class="zustand" data-class-fest="fest">
+                <div class="wort"><span class="stark">{{ zustand1 }}</span> {{ zustand2 }}</div>
+                <button id="halten" class="k kurz haupt" data-if="!fest">{{ t.halten }}</button>
+                <button id="loslassen" class="k kurz haupt" data-if="fest">{{ t.loslassen }}</button>
+            </div>
+            <button class="kopf" id="z_name">{{ kopf }}</button>
+            <div class="unter">{{ unter }}</div>
+            <div class="leben" data-if="mit_leben"><div class="voll" data-style-width="leben_breite"></div></div>
+            <div id="zeilen" class="zeilen"></div>
+            <div id="werte" class="werte" data-if="mit_werten" data-nav-scroll=""></div>
+            <div class="knoepfe">
+                <button id="k_pos" class="k" data-attrif-disabled="!mit_platz">{{ t.k_pos }}</button><button id="k_typ" class="k letzter" data-attrif-disabled="!mit_typ">{{ t.k_typ }}</button>
+            </div>
+            <div class="knoepfe" style="margin-top: 0;">
+                <button id="k_spawn" class="k" data-attrif-disabled="!mit_typ">{{ t.k_spawn }}</button><button id="k_alles" class="k letzter" data-attrif-disabled="!mit_ziel">{{ t.k_alles }}</button>
+            </div>
+            <div class="knoepfe" style="margin-top: 0;">
+                <button id="k_merken" class="k haupt" data-attrif-disabled="!mit_platz">{{ t.k_merken }}</button>
+                <button id="klickmodus" class="schalter" data-class-an="klick"><span class="box"><span class="icon icon-check"></span></span><span class="wort">{{ t.klickmodus }}</span></button>
+            </div>
+        </div>
+
+        <div data-if="seite == 'suchen'">
+            <div class="arten">
+                <button id="s_kreaturen" class="art" data-class-an="was == 'kreaturen'">{{ t.s_kreaturen }}</button>
+                <button id="s_items" class="art" data-class-an="was == 'items'">{{ t.s_items }}</button>
+                <button id="s_texte" class="art" data-class-an="was == 'texte'">{{ t.s_texte }}</button>
+                <button id="s_orte" class="art letzter" data-class-an="was == 'orte'">{{ t.s_orte }}</button>
+            </div>
+            <div class="feld"><input type="text" id="suchfeld" class="field" data-value="suchtext" maxlength="60" data-attr-placeholder="t.s_leer"/><button class="ibtn kit-kbd" id="kbd-suche"><span class="padkey a"></span><span class="icon icon-keyboard"></span></button></div>
+            <div class="anzahl">{{ treffer_text }}</div>
+            <div class="leerhinweis" data-if="treffer_leer">{{ treffer_hinweis }}</div>
+            <div id="trefferliste" class="liste" data-if="!treffer_leer" data-nav-scroll=""></div>
+            <div data-if="gewaehlt &gt; 0">
+                <div class="detail lang"><div class="dname">{{ d_name }}</div><div>{{ d_text }}</div></div>
+                <div class="knoepfe">
+                    <button id="d_kopie1" class="k">{{ d_knopf1 }}</button><button id="d_kopie2" class="k letzter" data-if="d_knopf2 != ''">{{ d_knopf2 }}</button>
+                </div>
+                <div class="knoepfe" style="margin-top: 0;">
+                    <button id="d_erscheinen" class="k" data-if="d_erscheinen" data-attrif-disabled="!solo">{{ t.k_erscheinen }}</button><button id="d_springen" class="k" data-if="d_springen" data-attrif-disabled="!solo">{{ t.k_springen }}</button><button id="zurueck2" class="k letzter" data-if="kann_zurueck">{{ t.k_zurueck }}</button>
+                </div>
+            </div>
+        </div>
+
+        <div data-if="seite == 'merken'">
+            <div class="knoepfe" style="margin-top: 0;">
+                <button id="m_hier" class="k haupt">{{ t.k_hier }}</button><button id="zurueck1" class="k letzter" data-attrif-disabled="!kann_zurueck">{{ t.k_zurueck }}</button>
+            </div>
+            <div class="leerhinweis" data-if="merk_leer">{{ t.leer_liste }}</div>
+            <div id="merkliste" class="liste" data-if="!merk_leer" data-nav-scroll=""></div>
+            <div data-if="merk_nr &gt; 0">
+                <div class="feld"><input type="text" id="merkname" class="field" data-value="merk_name" maxlength="60"/><button class="ibtn kit-kbd" id="kbd-merk"><span class="padkey a"></span><span class="icon icon-keyboard"></span></button></div>
+                <div class="knoepfe" style="margin-top: 0;">
+                    <button id="m_pos" class="k">{{ t.k_pos }}</button><button id="m_springen" class="k" data-attrif-disabled="!solo">{{ t.k_springen }}</button><button id="m_loeschen" class="k rot letzter">{{ loeschknopf }}</button>
+                </div>
+            </div>
+            <div class="knoepfe" style="margin-top: 0;">
+                <button id="m_lua" class="k" data-attrif-disabled="merk_leer">{{ t.k_lua }}</button><button id="m_json" class="k letzter" data-attrif-disabled="merk_leer">{{ t.k_json }}</button>
+            </div>
+            <div class="knoepfe" style="margin-top: 0;">
+                <button id="m_datei" class="k letzter" data-attrif-disabled="merk_leer">{{ t.k_datei }}</button>
+            </div>
+        </div>
+
+        <div class="hilfe" data-class-gut="meldung_art == 'gut'" data-class-schlecht="meldung_art == 'schlecht'">{{ hilfe }}</div>
+    </div>
+</div>
+</body>
+</rml>

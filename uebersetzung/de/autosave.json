@@ -1,0 +1,54 @@
+{
+  "mod": "autosave", "version": "1.3.0", "sprache": "de",
+  "gleich": ["1f5a21037cd4", "511c2f57780c", "602b2e5d95a7", "884f904a94ce"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["47362d212ccb5af2eac2316aebbbf3ca3503ce0b668dca101dfbba77985a659d"],
+      "texte": [
+        {"k": "97d14ff6a64e", "en": "Autosave", "de": "Automatisch gespeichert", "wo": ["or"]},
+        {"k": "86bdd227175d", "en": "in combat", "de": "im Kampf", "wo": ["waiting_reason="]},
+        {"k": "036b115044b5", "en": "Autosaved (slot %d)", "de": "Automatisch gespeichert (Platz %d)", "wo": ["show_note#0"]},
+        {"k": "bb92e7512e2d", "en": "Autosave failed", "de": "Automatisches Speichern fehlgeschlagen", "wo": ["show_note#0"]},
+        {"k": "b4dc66dde806", "en": "off", "de": "aus", "wo": ["status="]},
+        {"k": "b9bc8e4439e0", "en": "saving ...", "de": "speichert ...", "wo": ["status="]},
+        {"k": "89ed632c9991", "en": "waiting: ", "de": "wartet: ", "wo": ["status=.."]},
+        {"k": "66e11022d98c", "en": "retrying", "de": "neuer Versuch", "wo": ["tostring#0or"]},
+        {"k": "cdc1186d0702", "en": "next in ", "de": "nächstes Mal in ", "wo": ["status=.."]},
+        {"k": "ae579263cae3", "en": "Last: slot %d, %s ago", "de": "Zuletzt: Platz %d, vor %s", "wo": ["set#0"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["da9aee81a1c700d07ba864855c24fe3c70ad7f78c7d9f82ce509cd17681f9475"],
+      "texte": [
+        {"k": "97d14ff6a64e", "en": "Autosave", "de": "Automatisch speichern", "wo": ["name="]},
+        {"k": "691951e54554", "en": "Saves the game every f..", "de": "Speichert das Spiel alle paar Minuten Spielzeit auf eigene Plätze.", "wo": ["description="]},
+        {"k": "11caf5435b59", "en": "Autosave on", "de": "Automatisches Speichern an", "wo": ["label="]},
+        {"k": "8630a2180aac", "en": "Minutes of play betwee..", "de": "Spielminuten zwischen zwei Speicherungen", "wo": ["label="]},
+        {"k": "de0ae3a1afd2", "en": "Wait until a fight is ..", "de": "Das Ende eines Kampfes abwarten", "wo": ["label="]},
+        {"k": "bdfd003c0b6f", "en": "On: a due autosave wai..", "de": "An: Eine fällige Speicherung wartet, solange Gegner in der Nähe sind oder dein Held Schaden nimmt oder austeilt, und kommt ein paar Sekunden nach dem Kampf (spätestens nach 3 Minuten). F6 und „Jetzt speichern“ speichern immer sofort", "wo": ["tooltip="]},
+        {"k": "30765ce4f3e5", "en": "Show a note after each..", "de": "Nach jedem Speichern eine Meldung zeigen", "wo": ["label="]},
+        {"k": "a48ae10bcdb0", "en": "Savegame slots (oldest..", "de": "Speicherplätze (der älteste wird zuerst überschrieben)", "wo": ["label="]},
+        {"k": "e84a7e977237", "en": "Numbers 1 to 32766 sep..", "de": "Zahlen von 1 bis 32766, durch Komma getrennt (97 ist GAME97.PAK)", "wo": ["tooltip="]},
+        {"k": "d207ca74c74f", "en": "Savegame name", "de": "Name des Spielstands", "wo": ["label="]},
+        {"k": "d84b1e346ad4", "en": "%H:%M is replaced with..", "de": "%H:%M wird durch die Uhrzeit ersetzt", "wo": ["tooltip="]},
+        {"k": "33e1823dfa40", "en": "Autosave now", "de": "Jetzt speichern", "wo": ["label="]}
+      ]
+    },
+    "ui/note.rml": {
+      "sha256": ["4371cd06b43cd505d2ecc4a162833933050a2d143290a4d38dddcc9008d77021"],
+      "texte": [
+        {"k": "97d14ff6a64e", "en": "Autosave", "de": "Automatisch speichern", "wo": ["rml:title"]}
+      ]
+    },
+    "ui/page.rml": {
+      "sha256": ["098b2426f7fede8aab4d34e18d972098ff58713172c7ef63d8bd52a920bd4304"],
+      "texte": [
+        {"k": "97d14ff6a64e", "en": "Autosave", "de": "Automatisch speichern", "wo": ["rml:title"]},
+        {"k": "ebe4dea417a6", "en": "Slots: {{ slots }}", "de": "Plätze: {{ slots }}", "wo": ["rml:p"]},
+        {"k": "a0c404a11947", "en": "The game's own Auto-Sa..", "de": "Das automatische Speichern des Spiels ist auch an: Es legt zusätzlich eigene Spielstände an", "wo": ["rml:p"]},
+        {"k": "47c43ed6533c", "en": "Autosave right away (i..", "de": "Sofort speichern (auf den nächsten Platz)", "wo": ["rml:button@title"]},
+        {"k": "b7d0a349ffa8", "en": "Save now", "de": "Jetzt speichern", "wo": ["rml:span"]}
+      ]
+    }
+  }
+}

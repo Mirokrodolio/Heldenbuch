@@ -1,0 +1,36 @@
+{
+  "mod": "serverfeed", "version": "0.1.1", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["e6a9d6a5f6e25a937fadf652f91bc674d019bcd29856fa09c263f3180fcbd83e"],
+      "texte": [
+        {"k": "7caab67b534d", "en": " found a ", "de": " findet: ", "wo": ["who#0.."]},
+        {"k": "df0da87f4133", "en": ", dropped by ", "de": ", Beute von ", "wo": ["#0.."]},
+        {"k": "b8b5f2947d16", "en": " has died", "de": " ist gefallen", "wo": [".."]},
+        {"k": "2170037d990c", "en": " (level ", "de": " (Stufe ", "wo": ["...."]},
+        {"k": "1256bab50472", "en": ") was slain by ", "de": ") wurde besiegt von ", "wo": ["...."]},
+        {"k": "f6e757c044fa", "en": "Latest from the server", "de": "Neues vom Server", "wo": ["text#0.."]},
+        {"k": "eaf4daa74dc5", "en": " hides)", "de": " blendet aus)", "wo": ["text#0.."]},
+        {"k": "1e17fa46dd83", "en": "nothing yet", "de": "noch nichts", "wo": ["text#0"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["f75722a83066ff41eabd3355a855606dee569dddc22e71945824e1314e7e8d43"],
+      "texte": [
+        {"k": "1cb3a9da408a", "en": "Server feed", "de": "Servermeldungen", "wo": ["name="]},
+        {"k": "52138cf4dcc7", "en": "Shows the announcement..", "de": "Zeigt die Meldungen des Spielservers SacredEngineRemake auf dem Bildschirm: seltene und einzigartige Funde ", "wo": ["description=.."]},
+        {"k": "760aceeb7763", "en": "(scripts-examples/rare..", "de": "(scripts-examples/rare_drops.lua) und gefallene Helden (graveyard.lua), dazu eine Liste der letzten Meldungen. ", "wo": ["description=...."]},
+        {"k": "f1c1a78b79d6", "en": "Does nothing on a serv..", "de": "Ohne diese Skripte auf dem Server passiert nichts.", "wo": ["description=.."]},
+        {"k": "9dc28e33dc83", "en": "Rare drops", "de": "Seltene Funde", "wo": ["label="]},
+        {"k": "9b738bdecdd8", "en": "A line when somebody f..", "de": "Eine Zeile, wenn jemand einen seltenen oder einzigartigen Gegenstand findet", "wo": ["tooltip="]},
+        {"k": "e3674ce020d9", "en": "Hero deaths", "de": "Gefallene Helden", "wo": ["label="]},
+        {"k": "b13f3d0bf0b4", "en": "A line when a hero dies", "de": "Eine Zeile, wenn ein Held stirbt", "wo": ["tooltip="]},
+        {"k": "6cc2817592ac", "en": "Seconds on screen", "de": "Sekunden auf dem Bildschirm", "wo": ["label="]},
+        {"k": "600579f76f24", "en": "Position: right edge", "de": "Position: rechter Rand", "wo": ["label="]},
+        {"k": "4ab8c20be538", "en": "Position: top", "de": "Position: oben", "wo": ["label="]},
+        {"k": "5d8e7ee8413c", "en": "Show the latest drops ..", "de": "Letzte Funde und Gefallene anzeigen", "wo": ["label="]}
+      ]
+    }
+  }
+}

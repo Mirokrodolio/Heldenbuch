@@ -1,0 +1,52 @@
+#zufall { position: absolute; left: 112dp; top: 92dp; width: 800dp; height: 526dp; }
+#zufall .body { height: 482dp; padding: 8dp 16dp 4dp 16dp; background-color: #0e0c10f4; }
+.seite { display: none; flex-direction: row; height: 414dp; }
+.seite.offen { display: flex; }
+.links { width: 460dp; margin-right: 24dp; }
+.rechts { width: 280dp; }
+.ueber { font-family: "Sacred Game"; font-size: 18dp; line-height: 26dp; color: #f0c860; margin: 2dp 0 4dp 0; }
+.ueber.abstand { margin-top: 14dp; }
+.satz { font-size: 13dp; line-height: 18dp; color: #b0a890; }
+.wortzeile { display: flex; flex-direction: row; align-items: center; margin-bottom: 6dp; }
+#wort { width: 286dp; height: 34dp; line-height: 34dp; padding: 0 12dp; margin: 0 10dp 0 0; font-size: 20dp; color: #ffe9a8; }
+#wort:placeholder-shown { color: #7c7462; }
+button.gross { display: inline-block; margin: 0; padding: 0 14dp; height: 34dp; line-height: 32dp; text-align: center; font-size: 15dp; background-color: #1a1822; border: 1px #8c7440; color: #e8d8a8; }
+button.gross:hover, button.gross:focus { transform: none; border-color: #ffd780; background-color: #34303e; color: #fff2c8; }
+button.gross.breit { display: block; width: 248dp; margin-bottom: 8dp; }
+#seite-wahl button.gross.breit { width: 222dp; }
+button.gross.primary { background-color: #4a3a18; border-color: #ffd780; color: #ffe9a8; }
+button.gross.primary:hover, button.gross.primary:focus { background-color: #6a5222; }
+button.schalter { display: block; position: relative; margin: 0 0 6dp 0; padding: 6dp 12dp 7dp 42dp; text-align: left; line-height: 1.3; white-space: normal; background-color: #12121cd0; border: 1px #4a4030; color: #c8c0a8; }
+button.schalter:hover, button.schalter:focus { transform: none; border-color: #c8aa5a; background-color: #24202a; }
+button.schalter .kasten { position: absolute; left: 13dp; top: 14dp; width: 12dp; height: 12dp; border: 2dp #8c7440; }
+button.schalter.an .kasten { background-color: #ffd780; border-color: #ffd780; }
+button.schalter .name { display: block; font-size: 16dp; color: #8c8674; }
+button.schalter.an .name { color: #ffe9a8; }
+button.schalter .erkl { display: block; font-size: 13dp; color: #b0a890; }
+.arten { display: flex; flex-direction: row; margin: 0 0 8dp 42dp; }
+.arten.aus { display: none; }
+button.wo { flex: none; width: 188dp; margin: 0 8dp 0 0; padding: 0 4dp; height: 28dp; line-height: 26dp; text-align: center; font-size: 14dp; color: #c8c0a8; background-color: #12121cd0; border: 1px #4a4030; }
+button.wo:hover, button.wo:focus { transform: none; border-color: #c8aa5a; background-color: #24202a; }
+button.wo.an { color: #ffe9a8; background-color: #3a3020; border-color: #ffd780; }
+.woche { padding: 10dp 13dp 6dp 13dp; background-color: #1a1420d0; border: 1px #7a5a30; }
+.wochenwort { font-family: "Sacred Game"; font-size: 20dp; line-height: 28dp; color: #ffe9a8; white-space: nowrap; }
+.woche .satz { margin-bottom: 10dp; }
+.start { margin-top: 22dp; padding: 0 14dp; }
+.fehler { font-size: 13dp; line-height: 17dp; color: #ffb070; }
+
+.karte { width: 420dp; height: 380dp; margin: 6dp 24dp 0 0; padding: 14dp 20dp 0 20dp; background-color: #ead9ae; border: 3dp #7a5a2c; color: #3a2812; }
+.kartenkopf { text-align: center; font-size: 14dp; line-height: 18dp; color: #6e5230; }
+.kartenwort { text-align: center; font-family: "Sacred Start"; font-size: 31dp; line-height: 44dp; color: #6a1e0c; white-space: nowrap; }
+.kartenwort.lang { font-size: 22dp; }
+.strich { height: 1px; margin: 2dp 0 10dp 0; background-color: #7a5a2c; }
+.zeile { display: flex; flex-direction: row; line-height: 21dp; margin-bottom: 11dp; }
+.zeile .was { flex: none; width: 118dp; font-size: 14dp; color: #7a5e38; }
+.zeile .wert { flex: 1 1 auto; font-size: 15dp; color: #2f1f0c; }
+.zeile.dick .wert { font-size: 22dp; line-height: 24dp; color: #6a1e0c; }
+.zustand { height: 58dp; margin: 6dp 0 8dp 0; font-size: 14dp; line-height: 19dp; color: #c8bc98; }
+.zustand .an { color: #7fd37f; }
+.hier { font-size: 13dp; line-height: 19dp; color: #c8c0a8; height: 154dp; overflow: hidden; }
+.dunkel .seite, .dunkel .fuss { opacity: 0.2; }
+.fuss { height: 40dp; margin-top: 4dp; padding-top: 4dp; border-top: 1px #8c744060; }
+#hinweis { font-size: 13dp; line-height: 17dp; color: #c8bc98; }
+#hinweis.gut { color: #7fd37f; }

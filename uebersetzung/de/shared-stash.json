@@ -1,0 +1,107 @@
+{
+  "mod": "shared-stash", "version": "0.3.4", "sprache": "de",
+  "gleich": ["0130c6b1bc01", "0cb8854252b8", "11613d6a8365", "2898a80b3285", "2d711642b726", "53ce24ddc753", "6d311c236abc", "8fb258cb0cc4", "e9dcbcdd793d"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["2c05bed6d80b49af9262c6c415770101ec7e433c4fbe2195ce6e5ff87bb255ae"],
+      "code": [
+        {"suche": ".. s.where ..", "ersetze": ".. (({backpack = 'Rucksack', chest = 'Truhe'})[s.where] or s.where) .."},
+        {"suche": ":format(e.name, where)", "ersetze": ":format(e.name, ({backpack = 'Rucksack', chest = 'Truhe'})[where] or where)"}
+      ],
+      "texte": [
+        {"k": "59250443bcb3", "en": "The shared stash is no..", "de": "Das gemeinsame Lager gibt es auf diesem Server nicht.", "wo": [""]},
+        {"k": "3671beaf56d6", "en": "Asking the server abou..", "de": "Frage den Server nach dem gemeinsamen Lager ...", "wo": [""]},
+        {"k": "402ae97e54b6", "en": "The shared stash canno..", "de": "Das gemeinsame Lager kommt gerade nicht an deinen Rucksack.", "wo": [""]},
+        {"k": "2bc93b53eb2f", "en": "Click: put it into the..", "de": "Klick: ins Lager legen (aus: ", "wo": ["hint#0.."]},
+        {"k": "0c2b9f191873", "en": "Asking the server ...", "de": "Frage den Server ...", "wo": ["say#0"]},
+        {"k": "71f228d7a8ff", "en": "%s taken into the %s", "de": "%s entnommen (jetzt: %s)", "wo": ["say#0"]},
+        {"k": "eba800d7b0c6", "en": "open a chest first", "de": "öffne zuerst eine Truhe", "wo": [""]},
+        {"k": "7abc06ea8ccf", "en": "%s put into the stash", "de": "%s ins Lager gelegt", "wo": ["say#0"]},
+        {"k": "5214237dd24a", "en": "Close the stash", "de": "Lager schließen", "wo": ["open_label=andor"]},
+        {"k": "43343ee81c67", "en": "Open the stash", "de": "Lager öffnen", "wo": ["open_label=or"]},
+        {"k": "ec6e2554d44a", "en": "Items shared between y..", "de": "Gegenstände für alle deine Helden", "wo": ["open_tip=andor"]},
+        {"k": "65fcadedbd9b", "en": "Open a chest to use th..", "de": "Öffne eine Truhe, um das Lager zu benutzen", "wo": ["open_tip=or"]},
+        {"k": "17f4b9512b23", "en": "Click: take it into th..", "de": "Klick: in den Rucksack nehmen", "wo": ["entry_cells#1"]},
+        {"k": "6b4803b6b797", "en": "In the stash: %d / %d", "de": "Im Lager: %d / %d", "wo": ["stash_title#0"]},
+        {"k": "20f2f36c4519", "en": "Backpack and chest: %d", "de": "Rucksack und Truhe: %d", "wo": ["src_title#0"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["49decdb1286563b6c7a672f39d704ae451f6ab44e7aebb04b4bba033c81f17f2"],
+      "texte": [
+        {"k": "c72f6dbe065e", "en": "Shared stash", "de": "Gemeinsames Lager", "wo": ["name="]},
+        {"k": "09af6d0cdd42", "en": "A stash shared by all ..", "de": "Ein Lager für alle deine Helden, in einem Fenster neben der Truhe.", "wo": ["description="]},
+        {"k": "941177f0bc7e", "en": "Items the stash holds", "de": "So viele Gegenstände passen ins Lager", "wo": ["label="]},
+        {"k": "62b5eece829a", "en": "The stash file is limi..", "de": "Die Datei des Lagers darf höchstens 1 MB groß sein", "wo": ["tooltip="]},
+        {"k": "5087c1664754", "en": "Also move special items", "de": "Auch besondere Gegenstände", "wo": ["label="]},
+        {"k": "a4862085063e", "en": "Horse gear and the lik..", "de": "Pferdeausrüstung und Ähnliches; Quest-Gegenstände und Gold bleiben immer, wo sie sind", "wo": ["tooltip="]}
+      ]
+    },
+    "remote.lua": {
+      "sha256": ["32493dd3cbc94e15dba4f4f493a8bbbf014667b7f1fac934e57ac9e65721ff15"],
+      "code": [
+        {"suche": "p.name or 'item', p.where or 'backpack'", "ersetze": "p.name or 'item', ({backpack = 'Rucksack', chest = 'Truhe'})[p.where or 'backpack'] or p.where"}
+      ],
+      "texte": [
+        {"k": "b77b18fcde5a", "en": "no net channel", "de": "keine Verbindung zum Server", "wo": ["channel_err=or"]},
+        {"k": "dd200be16211", "en": "this server does not s..", "de": "dieser Server unterstützt die Netzkanäle von Gear nicht", "wo": [""]},
+        {"k": "af184c8d5b67", "en": "waiting for the server..", "de": "warte auf den Server (ist es ein GameServer mit dem Skript shared_stash und --authoritative?)", "wo": ["or"]},
+        {"k": "ff22662e8e43", "en": "the server does not ke..", "de": "der Server führt für dieses Spiel kein gemeinsames Lager", "wo": ["reason=.."]},
+        {"k": "6e5c1ba6bb69", "en": "the item could not be ..", "de": "der Gegenstand konnte nicht zurückgegeben werden", "wo": ["return"]},
+        {"k": "2ef16e79b322", "en": "the item is back in yo..", "de": "der Gegenstand ist wieder in deinem Rucksack", "wo": ["andor"]},
+        {"k": "1aae29f01901", "en": "the item could not be ..", "de": "der Gegenstand konnte nicht zurückgegeben werden (kein Platz)", "wo": ["or"]},
+        {"k": "5e680e822f55", "en": "the shared stash is no..", "de": "das gemeinsame Lager gibt es auf diesem Server nicht", "wo": [".."]},
+        {"k": "6dc4cf9fa788", "en": "the server could not b..", "de": "der Server war nicht erreichbar", "wo": ["#0or", "or"]},
+        {"k": "cb201ed0628d", "en": "that item is being tak..", "de": "dieser Gegenstand wird gerade schon entnommen", "wo": [""]},
+        {"k": "7abc06ea8ccf", "en": "%s put into the stash", "de": "%s ins Lager gelegt", "wo": ["notify#0"]},
+        {"k": "bded042b18ba", "en": "the server is still wo..", "de": "der Server arbeitet noch daran", "wo": ["notify#0or"]},
+        {"k": "2b9b9fdc8b21", "en": "the server refused the..", "de": "der Server hat den Gegenstand nicht angenommen", "wo": ["text=or"]},
+        {"k": "afb9d01458c7", "en": "the server refused the..", "de": "der Server hat die Entnahme abgelehnt", "wo": ["notify#0or"]},
+        {"k": "14ea6bab2b4a", "en": "the stash entry is dam..", "de": "der Eintrag im Lager ist beschädigt", "wo": ["notify#0"]},
+        {"k": "90874a417d7d", "en": "no room in the backpac..", "de": "kein Platz in Rucksack oder Truhe", "wo": ["notify#0"]},
+        {"k": "71f228d7a8ff", "en": "%s taken into the %s", "de": "%s entnommen (jetzt: %s)", "wo": ["notify#0"]},
+        {"k": "c74d00b4924b", "en": "the server could not c..", "de": "der Server konnte die Entnahme nicht bestätigen", "wo": ["notify#0or"]}
+      ]
+    },
+    "stash.lua": {
+      "sha256": ["32b1f154700a4f25715835466e86683f34eb72a61733ed0a41f9fd12ecf86aee"],
+      "texte": [
+        {"k": "745abd45e124", "en": "the local stash is not..", "de": "das eigene Lager wird im geschlossenen Internet nicht benutzt", "wo": ["NO_LOCAL="]},
+        {"k": "e5a63ba413d6", "en": "not a stash file", "de": "keine Lagerdatei", "wo": [""]},
+        {"k": "095e3003b3ac", "en": "no version", "de": "keine Versionsangabe", "wo": [""]},
+        {"k": "73e0d68797a6", "en": "written by a newer ver..", "de": "mit einer neueren Version des Mods geschrieben (", "wo": [".."]},
+        {"k": "d7c0152bcda3", "en": "an entry is damaged", "de": "ein Eintrag ist beschädigt", "wo": [""]},
+        {"k": "d0b55c303936", "en": "stash.json was missing..", "de": "stash.json fehlte: stash.bak.json wird benutzt", "wo": ["note="]},
+        {"k": "08383ff6b323", "en": "stash.json is missing ..", "de": "stash.json fehlt, und stash.bak.json lässt sich nicht lesen", "wo": ["problem="]},
+        {"k": "7f8c738c5ec5", "en": "stash.json cannot be r..", "de": "stash.json lässt sich nicht lesen (", "wo": ["note=..", "problem=.."]},
+        {"k": "6f00a09a662a", "en": "): using stash.bak.jso..", "de": "): stash.bak.json wird benutzt; die nächste Änderung ersetzt stash.json", "wo": ["note=.."]},
+        {"k": "ef13fb913302", "en": "); nothing is changed ..", "de": "); es wird nichts geändert, bis die Datei repariert oder entfernt ist", "wo": ["problem=.."]},
+        {"k": "97fba98f1ae0", "en": "the stash file would b..", "de": "die Datei des Lagers wäre größer als 1 MB", "wo": [""]},
+        {"k": "f68eb1660a8c", "en": "cannot write stash.jso..", "de": "stash.json lässt sich nicht schreiben: ", "wo": [".."]},
+        {"k": "fb78588d1a4e", "en": "the stash is full (", "de": "das Lager ist voll (", "wo": [".."]},
+        {"k": "064673406926", "en": " items)", "de": " Gegenstände)", "wo": [".."]},
+        {"k": "d4b845c4edc0", "en": "no such entry", "de": "diesen Eintrag gibt es nicht", "wo": [""]}
+      ]
+    },
+    "transfer.lua": {
+      "sha256": ["e12e442492a87273f0be91140e40b954cfec8f567878961eb6c311c5c099055c"],
+      "texte": [
+        {"k": "ac6349389d6b", "en": "gold cannot be stashed", "de": "Gold kann nicht ins Lager", "wo": [""]},
+        {"k": "c42a8a6c6694", "en": "quest items cannot be ..", "de": "Quest-Gegenstände können nicht ins Lager", "wo": [""]},
+        {"k": "ba58eb6bd2bf", "en": "special items are not ..", "de": "besondere Gegenstände bleiben, wo sie sind", "wo": [""]},
+        {"k": "1b942f89bef2", "en": "Closed Net: the local ..", "de": "Geschlossenes Internet: Das eigene Lager wird nicht benutzt", "wo": [""]},
+        {"k": "0deb113da6a1", "en": "the inventory cannot b..", "de": "der Rucksack kann gerade nicht geändert werden", "wo": [""]},
+        {"k": "eba800d7b0c6", "en": "open a chest first", "de": "öffne zuerst eine Truhe", "wo": [""]},
+        {"k": "14ea6bab2b4a", "en": "the stash entry is dam..", "de": "der Eintrag im Lager ist beschädigt", "wo": [""]},
+        {"k": "90874a417d7d", "en": "no room in the backpac..", "de": "kein Platz in Rucksack oder Truhe", "wo": [""]}
+      ]
+    },
+    "ui/stash.rml": {
+      "sha256": ["283d6a53f5262eaffccc748d4193e5e0c7ea7f4db2d71a7c260f78cc8416b45f"],
+      "texte": [
+        {"k": "c72f6dbe065e", "en": "Shared stash", "de": "Gemeinsames Lager", "wo": ["rml:title", "rml:div@data-title", "rml:button"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]}
+      ]
+    }
+  }
+}

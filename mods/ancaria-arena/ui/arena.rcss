@@ -1,0 +1,102 @@
+#arena { position: absolute; left: 112dp; top: 48dp; width: 800dp; height: 612dp; }
+#arena .body { height: 556dp; padding: 10dp 16dp 4dp 16dp; background-color: #0e0c10f4; position: relative; }
+.titlebar .titlex { float: right; margin: 0; padding: 0 6dp; font-size: 15dp; line-height: 1.2; }
+.seite { display: none; height: 510dp; position: relative; }
+.seite.offen { display: block; }
+.fuss { position: absolute; left: 16dp; right: 16dp; bottom: 8dp; height: 24dp; line-height: 24dp; font-size: 14dp; color: #c8b890; border-top: 1px #5a4a2c; padding-top: 5dp; text-align: center; }
+.reihe { display: flex; flex-direction: row; }
+.mitte { text-align: center; }
+.klein { font-size: 13dp; color: #b0a890; }
+.gold { color: #ffd780; }
+.rot { color: #ff9070; }
+.gruen { color: #90e070; }
+.ueber { font-family: "Sacred Game"; font-size: 19dp; color: #ffd780; margin: 0 0 6dp 2dp; }
+
+button.kachel { display: block; box-sizing: border-box; margin: 0; padding: 0; min-width: 0; text-align: left; white-space: normal; line-height: 1.3; background-color: #16141cf0; border: 1dp #6a5630; position: relative; overflow: hidden; decorator: none; box-shadow: none; }
+button.kachel:hover, button.kachel:focus { border-color: #ffd780; background-color: #2a2430; transform: none; decorator: none; }
+button.kachel.an { border-color: #ffd780; background-color: #4a3a20; }
+button.kachel img { display: block; width: 100%; }
+button.kachel .name { display: block; font-family: "Sacred Game"; color: #ffe0a0; }
+button.kachel .satz { display: block; color: #c8c0a8; }
+button.kachel.gross { width: 248dp; height: 340dp; margin-right: 11dp; }
+button.kachel.gross.letzte { margin-right: 0; }
+button.kachel.gross img { height: 161dp; }
+button.kachel.gross .name { font-size: 27dp; margin: 14dp 14dp 6dp 14dp; }
+button.kachel.gross .satz { font-size: 17dp; margin: 0 14dp; }
+#s-start .reihe { margin-top: 58dp; }
+#lauf-text { margin-top: 40dp; font-size: 17dp; color: #e8d8b0; text-align: center; }
+
+.leiste { position: absolute; left: 0; right: 0; bottom: 0; height: 44dp; display: flex; flex-direction: row; align-items: center; justify-content: space-between; }
+.leiste .rechts { display: flex; flex-direction: row; align-items: center; }
+.leiste button, button.knopf { display: inline-block; margin: 0; height: 36dp; line-height: 34dp; padding: 0 18dp; font-size: 16dp; min-width: 110dp; text-align: center; }
+.leiste button.wichtig, button.wichtig { min-width: 210dp; font-size: 18dp; color: #ffe8b0; background-color: #6a3414; border: 1dp #ffd780; }
+button.wichtig:hover, button.wichtig:focus { background-color: #8a4818; color: #ffffff; }
+.leiste .rechts button { margin-left: 10dp; }
+button.aus { opacity: 0.4; }
+
+#truhe { display: none; margin-top: 26dp; padding: 10dp 14dp; border: 1px #8c7440; background-color: #2a2010c0; height: 38dp; flex-direction: row; align-items: center; justify-content: space-between; font-size: 16dp; color: #ffe0a0; }
+#truhe.an { display: flex; }
+
+.orte { display: flex; flex-direction: row; flex-wrap: wrap; height: 262dp; }
+button.kachel.ort { width: 248dp; height: 126dp; margin: 0 11dp 8dp 0; }
+button.kachel.ort.letzte { margin-right: 0; }
+button.kachel.ort img { height: 80dp; }
+button.kachel.ort .name { font-size: 17dp; margin: 3dp 8dp 0 8dp; line-height: 1.15; }
+button.kachel.ort .satz { font-size: 13dp; margin: 0 8dp; line-height: 1.2; white-space: nowrap; }
+.stufen { display: flex; flex-direction: row; }
+button.kachel.stufe { width: 183dp; height: 38dp; margin-right: 12dp; text-align: center; }
+button.kachel.stufe.letzte { margin-right: 0; }
+button.kachel.stufe .name { font-size: 18dp; line-height: 36dp; }
+#stufe-satz { font-size: 14dp; color: #c8c0a8; margin: 6dp 2dp 0 2dp; height: 18dp; }
+.codezeile { display: flex; flex-direction: row; align-items: center; margin-top: 6dp; padding: 5dp 10dp; background-color: #1a1822; border: 1px #5a4a2c; height: 32dp; font-size: 15dp; }
+.codezeile .was { white-space: nowrap; width: 90dp; }
+.codezeile .codetext { font-size: 21dp; color: #ffe0a0; width: 280dp; }
+.codezeile button { margin: 0 0 0 8dp; height: 28dp; line-height: 26dp; padding: 0 12dp; font-size: 14dp; min-width: 150dp; text-align: center; }
+.themen { text-align: center; font-size: 13dp; color: #b0a890; margin-top: 5dp; white-space: nowrap; }
+
+#s-code { text-align: center; }
+#s-code .frage { font-size: 18dp; color: #e8d8b0; margin-top: 50dp; }
+#s-code input.field { width: 330dp; height: 48dp; line-height: 48dp; font-size: 27dp; text-align: center; margin: 18dp auto 14dp auto; display: block; }
+#s-code input.field:placeholder-shown { color: #6a6458; }
+#code-antwort { margin: 26dp auto 0 auto; width: 620dp; min-height: 116dp; padding: 14dp; font-size: 17dp; line-height: 1.45; border: 1px #5a4a2c; background-color: #1a1822; }
+
+.tabs { display: flex; flex-direction: row; margin-bottom: 8dp; }
+.tabs button { margin: 0 8dp 0 0; height: 32dp; line-height: 30dp; padding: 0 18dp; font-size: 16dp; min-width: 140dp; text-align: center; }
+.tabs button.an { color: #ffd780; border-color: #ffd780; background-color: #4a3a20; }
+.kopfzeile, .zeile { display: flex; flex-direction: row; align-items: center; font-size: 15dp; padding: 0 8dp; }
+.kopfzeile { height: 24dp; color: #b0a890; font-size: 13dp; }
+.zeile { height: 38dp; background-color: #1a1822; margin-bottom: 3dp; color: #e8e0c8; }
+.zeile.erste { background-color: #4a3a20; color: #ffe8b0; }
+.s1 { width: 34dp; } .s2 { width: 176dp; white-space: nowrap; overflow: hidden; } .s3 { width: 74dp; text-align: right; } .s4 { width: 62dp; text-align: right; } .s5 { width: 176dp; padding-left: 18dp; font-size: 13dp; line-height: 1.2; }
+.s6 { flex: 1 1 auto; text-align: right; }
+.s6 button { margin: 0 0 0 5dp; height: 28dp; line-height: 26dp; padding: 0 9dp; font-size: 13dp; min-width: 0; }
+#tafel { height: 388dp; overflow-y: auto; }
+.leer { margin-top: 110dp; text-align: center; font-size: 17dp; color: #c8c0a8; }
+
+.stand { display: flex; flex-direction: row; justify-content: space-between; background-color: #1a1822; border: 1px #5a4a2c; padding: 7dp 14dp; height: 40dp; margin-bottom: 9dp; }
+.stand .f { font-size: 13dp; color: #b0a890; line-height: 1.25; }
+.stand .w { display: block; font-size: 18dp; color: #ffe0a0; }
+button.kachel.lohn { width: 248dp; height: 246dp; margin-right: 11dp; text-align: center; }
+button.kachel.lohn.letzte { margin-right: 0; }
+button.kachel.lohn .bildfeld { display: block; height: 80dp; margin: 8dp 8dp 0 8dp; background-color: #0a0a10; text-align: center; }
+button.kachel.lohn .bildfeld img { display: inline-block; width: 80dp; height: 80dp; }
+button.kachel.lohn .zeichen { font-size: 50dp; line-height: 80dp; color: #ffd780; }
+button.kachel.lohn .name { font-size: 16dp; margin: 6dp 8dp 3dp 8dp; line-height: 1.15; }
+button.kachel.lohn .satz { font-size: 13dp; margin: 0 8dp; line-height: 1.3; }
+button.kachel.lohn .z { display: block; font-size: 12dp; line-height: 1.28; white-space: nowrap; overflow: hidden; margin: 0 8dp; }
+button.kachel.lohn .tat { display: block; position: absolute; left: 0; right: 0; bottom: 0; height: 26dp; line-height: 26dp; font-size: 15dp; color: #ffd780; background-color: #3a2a16; border-top: 1px #6a5630; }
+button.kachel.lohn.weg { opacity: 0.4; }
+.vorschau { display: flex; flex-direction: row; align-items: center; margin-top: 10dp; padding: 7dp 12dp; background-color: #1a1822; border: 1px #5a4a2c; height: 66dp; }
+.vorschau img { width: 58dp; height: 58dp; margin-right: 14dp; }
+.vorschau .t { font-size: 17dp; color: #ffe0a0; line-height: 1.3; }
+.vorschau .u { font-size: 14dp; color: #c8c0a8; line-height: 1.35; }
+
+#e-titel { font-family: "Sacred Game"; font-size: 32dp; color: #ffd780; text-align: center; margin-top: 8dp; }
+#e-satz { font-size: 16dp; color: #d8d0b8; text-align: center; margin: 6dp 0 4dp 0; }
+#e-platz { font-size: 18dp; color: #90e070; text-align: center; height: 24dp; margin-bottom: 10dp; }
+.werte { display: flex; flex-direction: row; justify-content: center; margin-bottom: 14dp; }
+.werte .feld { width: 160dp; margin: 0 8dp; padding: 8dp 0; text-align: center; background-color: #1a1822; border: 1px #5a4a2c; font-size: 13dp; color: #b0a890; }
+.werte .feld .w { display: block; font-size: 25dp; color: #ffe0a0; line-height: 1.25; }
+.karte { width: 440dp; margin: 0 auto; padding: 12dp 20dp; background-color: #e8d8ac; border: 2dp #8c6a34; color: #3a2410; font-size: 15dp; line-height: 1.4; }
+.karte .kopf { font-family: "Sacred Game"; font-size: 18dp; color: #7a2a14; }
+#e-hilfe { text-align: center; font-size: 14dp; color: #b0a890; margin-top: 8dp; }

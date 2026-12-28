@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'"><PathMap>$([MSBuild]::NormalizeDirectory('$(MSBuildThisFileDirectory)..'))=Ancaria\</PathMap></PropertyGroup>
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'Kern' Or '$(MSBuildProjectName)' == 'Zentrale'">
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)..\uebersetzung\de\*.json" LogicalName="uebersetzung/de/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)Lader\ddraw.dll" LogicalName="lader/ddraw.dll" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)Kern\Spielstand\problemquests.json" LogicalName="Ancaria.problemquests.json" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)..\mods\ancaria-arena\schnellladen.lua" LogicalName="baukasten/schnellladen.lua" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)..\mods\ancaria-platzieren\leben.lua" LogicalName="baukasten/leben.lua" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)Kern\Baukasten\teilworte.txt" LogicalName="baukasten/teilworte.txt" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,63 @@
+{
+  "mod": "art-bars", "version": "0.2.6", "sprache": "de",
+  "gleich": ["1bbe0f826291", "295cf4c72a78", "48c4374e7170", "595d93627e5d", "6b23c0d5f35d", "8139fdcf87cf", "8a8de823d5ed", "8c2b8b723fe9", "8ed5a49775eb", "a318c24216de", "ca54b44077fd", "cafe3622ab5d", "e3b0c44298fc", "f5d1e6b23d32"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["6280b62c3ea71df44979d222a9a74d1ec75e31aa99032a5faeb32923ef93ef1a"],
+      "code": [
+        {"suche": ":gsub('Ctrl%+Shift%+', 'CS+'):gsub('Ctrl%+', 'C+')", "ersetze": ":gsub('Ctrl%+Shift%+', 'CS+'):gsub('Ctrl%+', 'C+'):gsub('Strg%+Umsch%+', 'St+U+')"}
+      ],
+      "texte": [
+        {"k": "ca30e6cdec20", "en": "Art bars", "de": "Kampfkunst-Leisten", "wo": ["show#0", "picker_title="]},
+        {"k": "5b8e3eb6d898", "en": "No target for ", "de": "Kein Ziel für ", "wo": ["toast#0.."]},
+        {"k": "4a0fa3c91943", "en": "  (level %d)", "de": "  (Stufe %d)", "wo": ["tip#0"]},
+        {"k": "6a5c264c0f3b", "en": "\nClick: change the slot", "de": "\nKlick: Platz neu belegen", "wo": ["tip=.."]},
+        {"k": "9136dcd43994", "en": "\nClick or key: use", "de": "\nKlick oder Taste: einsetzen", "wo": ["tip=.."]},
+        {"k": "da0529b5c8cf", "en": "Click: choose an ability", "de": "Klick: Kampfkunst oder Zauber wählen", "wo": ["tip=andor"]},
+        {"k": "f8b4d62d1186", "en": "Empty slot", "de": "Leerer Platz", "wo": ["tip=or"]},
+        {"k": "6848cc4bfc5f", "en": "\nKey: ", "de": "\nTaste: ", "wo": ["tip=...."]},
+        {"k": "a7864a0dd7f7", "en": "Fill the slots: click ..", "de": "Plätze belegen: Platz anklicken, Kampfkunst oder Zauber wählen", "wo": ["edit_tip="]},
+        {"k": "e1be0b035c08", "en": "Art bar %d, slot %d", "de": "Leiste %d, Platz %d", "wo": ["picker_title#0", "pcall#0"]},
+        {"k": "605f74211be1", "en": "%d abilities", "de": "%d zur Auswahl", "wo": ["count#0"]},
+        {"k": "66bda92c9d20", "en": "combat art", "de": "Kampfkunst", "wo": ["kind#0andor"]},
+        {"k": "8f4a0aaa62c4", "en": "spell", "de": "Zauber", "wo": ["kind#0or"]},
+        {"k": "6049562b9b70", "en": ", level %d", "de": ", Stufe %d", "wo": ["kind#0"]},
+        {"k": "4d8424ec01ae", "en": "The combo master's combo", "de": "Die Combo des Combomeisters", "wo": ["tip=or"]},
+        {"k": "af53c81a0419", "en": "Art bars: edit the slots", "de": "Kampfkunst-Leisten: Plätze belegen", "wo": ["pcall#2"]},
+        {"k": "4913cdfbdfea", "en": "Art bars: next bar", "de": "Kampfkunst-Leisten: nächste Leiste", "wo": ["pcall#2"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["41fe76494b6dba01651f091a14819f6ff6936a499e86f2e338a1f2c559083334"],
+      "texte": [
+        {"k": "ee9164f80dc3", "en": "Next bar (with \"One ba..", "de": "Nächste Leiste (bei „Eine Leiste mit Seiten“)", "wo": ["label="]},
+        {"k": "25eb4af983cf", "en": "Previous bar (with \"On..", "de": "Vorige Leiste (bei „Eine Leiste mit Seiten“)", "wo": ["label="]},
+        {"k": "fb9167d63b58", "en": "Edit the bars (fill sl..", "de": "Leisten bearbeiten (Plätze belegen)", "wo": ["label="]},
+        {"k": "e1be0b035c08", "en": "Art bar %d, slot %d", "de": "Leiste %d, Platz %d", "wo": ["label#0"]},
+        {"k": "ca30e6cdec20", "en": "Art bars", "de": "Kampfkunst-Leisten", "wo": ["name="]},
+        {"k": "82e3294ae999", "en": "More combat arts at ha..", "de": "Mehr Kampfkünste griffbereit, als die Leiste des Spiels fasst: zusätzliche Leisten für die Kampfkünste und Zauber deines Helden ", "wo": ["description=.."]},
+        {"k": "2c511423ef4a", "en": "(copies and chains of ..", "de": "(auch für Kopien und Ketten aus dem Mod „Eigene Klassen“), mit Tasten, Abklingzeiten und Controller. Einzelspieler.", "wo": ["description=.."]},
+        {"k": "f2c3526915d3", "en": "Bars", "de": "Leisten", "wo": ["label=", "section="]},
+        {"k": "0b80b95a9ffc", "en": "How many extra bars", "de": "Wie viele zusätzliche Leisten", "wo": ["tooltip="]},
+        {"k": "e989ea809692", "en": "Slots per bar", "de": "Plätze je Leiste", "wo": ["label="]},
+        {"k": "7957d5078b85", "en": "One bar with pages", "de": "Eine Leiste mit Seiten", "wo": ["label="]},
+        {"k": "5449cc5de031", "en": "Show one bar at a time..", "de": "Zeigt immer nur eine Leiste; die Blättertasten wechseln zwischen den Leisten, und die Tasten von Leiste 1 gelten für die gezeigte", "wo": ["tooltip="]},
+        {"k": "af1ae2c881ad", "en": "Slot size", "de": "Größe der Plätze", "wo": ["label="]},
+        {"k": "a0de5719f595", "en": "Look", "de": "Aussehen", "wo": ["section="]},
+        {"k": "9861a3c90b50", "en": "Show the keys on the s..", "de": "Tasten auf den Plätzen zeigen", "wo": ["label="]},
+        {"k": "8686b262a7a8", "en": "Show empty slots", "de": "Leere Plätze zeigen", "wo": ["label="]},
+        {"k": "2b9e1c62b7f5", "en": "Log what the keys do", "de": "Tastendrücke ins Protokoll schreiben", "wo": ["label="]}
+      ]
+    },
+    "ui/bars.rml": {
+      "sha256": ["bd79dd38ef3a0efac524a2508ceeed50d1a0ee5cf9ce0ca7ec70bd88e4fa1a59"],
+      "texte": [
+        {"k": "ca30e6cdec20", "en": "Art bars", "de": "Kampfkunst-Leisten", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "30f77e0a590d", "en": "Art bar", "de": "Kampfkunst-Leiste", "wo": ["rml:div@data-title"]},
+        {"k": "5f9639bd573d", "en": "Choose a slot first: p..", "de": "Wähle zuerst einen Platz: Drücke den Bearbeiten-Knopf neben der ersten Leiste und klicke dann einen Platz an.", "wo": ["rml:p"]},
+        {"k": "813d952481b6", "en": "Empty this slot", "de": "Platz leeren", "wo": ["rml:span"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:span"]}
+      ]
+    }
+  }
+}

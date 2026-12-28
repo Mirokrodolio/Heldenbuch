@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src 'self'"><title>Ancaria</title><script src="form.js"></script><link rel="stylesheet" href="buch.css">
+<style>.deckel{background-image:url(roh/deckel.webp)!important}#tisch{background:radial-gradient(ellipse 70vw 75vh at 50% 42%,#0000 20%,#080301e6 100%),#1b0a05!important}
+#zettel{visibility:visible!important;position:absolute;z-index:9;left:61.3rem;top:17.2rem;width:39.6rem;min-height:26rem;padding:4.6rem 4.4rem 3.4rem;display:flex;flex-direction:column;align-items:center;text-align:center;background:url(bilder/perg_w_b_900_q_80.webp) center/100% 100%;filter:drop-shadow(0 .5rem .8rem #000a)}
+#zettel h1{font-size:3.2rem}#zettel p{font-size:1.5rem;line-height:1.4;margin:1rem 0 0;text-wrap:pretty}#zettel .siegel{margin-top:1.8rem;min-width:17rem;text-align:center}
+#balken{width:100%;height:1.5rem;margin:2.2rem 0 .7rem;border:.12rem solid #5b3518;border-radius:.3rem;background:#5b351826;overflow:hidden}#balken i{display:block;height:100%;width:0;background:linear-gradient(#b03124,#7d160f);transition:width .25s linear}
+#schritt{font-style:italic;color:var(--tinte2);font-size:1.3rem;min-height:1.9rem}#wege{margin-top:auto;padding-top:1.4rem;display:flex;gap:1.8rem;font-size:1.25rem}[hidden]{display:none!important}
+#weg{visibility:visible!important;position:absolute;z-index:10;left:94rem;top:18.4rem;width:3rem;height:3rem;font:600 1.9rem/3rem Texturina,serif;text-align:center;color:#573619}#weg:hover{color:#8c1a14}html.kasten #weg{display:none}
+</style></head>
+<body data-k="spielen"><div id="tisch"></div>
+<main id="buch"><i class="form ruecken"></i><i class="form einband r"></i><i class="form einband l"></i><i class="form stapel r"></i><i class="form stapel l"></i><i class="eck lo" data-eck="4"></i><i class="eck ro" data-eck="5"></i><i class="eck lu" data-eck="7"></i><i class="eck ru" data-eck="8"></i>
+<nav id="reiter"></nav><button id="losknopf" hidden></button><div class="halb" id="hl"></div><div class="halb" id="hr" style="visibility:hidden"></div><i class="form deckel"></i>
+<section id="zettel" role="status"><h1></h1><p id="satz"></p><div id="balken" role="progressbar" aria-valuemin="0" aria-valuemax="100" hidden><i></i></div><p id="schritt" style="margin:0"></p><button class="siegel gross" id="tat" hidden></button><div id="wege" hidden><button class="link" id="einfach"></button></div></section><button id="weg" data-fenster="zu">×</button></main>
+<script src="three.min.js"></script><script src="buehne.js"></script><script src="einrichten.js"></script></body></html>

@@ -1,0 +1,156 @@
+{
+  "stand": "2026-12-24",
+  "quelle": "docs/knowledge (audit-quests-skript.md, spielerwuensche-2026-12.md, raw/2026-12-24-machbarkeit-bugfix.md) und 12_Audit_Bericht.md Abschnitt 3.3/3.4",
+  "erklaerung": "sicher: belegt = im Spielcode und im Spiel oder in Daten nachgewiesen, code = im Spielcode gefunden, spielerbericht = nur Berichte. bugfix: ja = im Spiel geprueft, teils = Reparatur ist enthalten, aber noch nicht im Spiel geprueft, nein = hilft nicht.",
+  "probleme": [
+    {
+      "id": "wuestenraetsel",
+      "quests": [10260],
+      "sicher": "belegt",
+      "beleg": "F03, F09; Spieltests des Bugfix-Pakets raetsel-original (verloren) und raetsel (geht weiter)",
+      "bugfix": "ja",
+      "titel": {"de": "Die Vasen haben zwei Tücken", "en": "The vases have two catches"},
+      "was": {"de": "Eine falsche Vase sperrt alle übrigen, und die Quest ist verloren. Der Schlüssel aus der richtigen Vase hat im Spiel keinen Namen. Danach kann das Spiel bei vier anderen Quests keine Gegenstände mehr annehmen. Die Hauptgeschichte ist nicht betroffen. Auf Niob gibt es außerdem nur eine Belohnung der Stufe 0.", "en": "A wrong vase locks all the others and the quest is lost. The key from the right vase has no name inside the game. After that the game can no longer accept items for four other quests. The main story is not affected. On Niobium the reward is also only a level 0 item."},
+      "rat": {"de": "Speichere, bevor du die erste Vase anfasst. Erledige vorher „Der verschollene Schmied“, „Windgeflüster“, „Das Werk“ und „Das Kompendium der Weisheit“.", "en": "Save before you touch the first vase. Finish “Der verschollene Schmied” (the missing blacksmith), “Windgeflüster” (whispers in the wind), “Das Werk” (the painting) and “Das Kompendium der Weisheit” (the compendium of wisdom) first."},
+      "bugfixtext": {"de": "Mit dem Bugfix-Paket darfst du dich bei den Vasen irren. Auch der Schlüssel bekommt dort einen Namen. Eine schon verlorene Quest bringt es nicht zurück.", "en": "With the bugfix package you may guess wrong. The key gets a name there, too. It does not bring back a quest that is already lost."},
+      "tipp": {"de": "Die Vasen stehen so zueinander wie die Siedlungen auf der Übersichtskarte der Wüste. Gesucht ist die Vase, die zu Kahans Dorf passt.", "en": "The vases are laid out like the settlements on the map of the desert. You want the vase that matches Kahan's village."}
+    },
+    {
+      "id": "schluessel",
+      "quests": [154, 204, 402, 601],
+      "sicher": "belegt",
+      "beleg": "Spieltests des Bugfix-Pakets schmied-original und schmied; eigene Laeufe k_ohne und k_mit auf demselben Stand 1 mit Platz im Rucksack: Quest 402 ohne Schluessel angenommen (Zustand 15), nach der richtigen Vase nicht (7); k_voll: auch nach Speichern und Laden nicht, dort ist aber zusaetzlich der Rucksack voll. Hauptquest 43 (hq25) und Eisrune 61 (k_mit) gehen auch mit Schluessel, Feuer- und Sumpfrune und Quest 67 nur im Skript. 154, 204, 601 nur im Skript: Genau diese vier Gegenstaende gibt Befehl 8 mit dem Kennzeichen a aus. 9007 prueft keinen Gegenstand",
+      "bugfix": "ja",
+      "titel": {"de": "Kann nach dem Rätsel in der Wüste hängen", "en": "Can get stuck after the desert riddle"},
+      "was": {"de": "Der Schlüssel aus der richtigen Vase hat im Spiel keinen Namen. Danach nimmt der Auftraggeber hier den Questgegenstand nicht mehr an, und die Quest bleibt offen. Beim „Kompendium der Weisheit“ fehlt dann nur die Rune der Belohnung.", "en": "The key from the right vase has no name inside the game. After that the quest item is no longer accepted here and the quest stays open. With “Das Kompendium der Weisheit” (the compendium of wisdom) only the rune of the reward is missing."},
+      "rat": {"de": "Schließe diese Quest ab, bevor du das Rätsel in der Wüste löst.", "en": "Finish this quest before you solve the desert riddle."},
+      "bugfixtext": {"de": "Das Bugfix-Paket gibt dem Schlüssel einen Namen. Schmied, Windgeflüster, Das Werk und das Kompendium sollen sich damit auch abschließen lassen, wenn sie schon hängen.", "en": "The bugfix package gives the key a name. The blacksmith, whispers in the wind, the painting and the compendium should then also work if they are already stuck."},
+      "woher": {"de": "mit der Quest „Windgeflüster“ im Spiel nachgewiesen, für die übrigen beim Lesen des Spielcodes gefunden", "en": "proven in the game with the quest “Windgeflüster”, for the others found by reading the game's code"}
+    },
+    {
+      "id": "elemente",
+      "quests": [61],
+      "sicher": "belegt",
+      "beleg": "F07, F14",
+      "bugfix": "nein",
+      "titel": {"de": "Das Questbuch wird zu früh voll", "en": "The quest book fills up too early"},
+      "was": {"de": "Ein Eintrag im Questbuch fasst zehn Zeilen, das Spiel hat für diese Quest aber achtzehn. Späte Hinweise fehlen deshalb, und das Ziel im Buch kann veraltet sein. Die Quest selbst läuft weiter.", "en": "An entry in the quest book holds ten lines, but the game has eighteen for this quest. Late hints are missing, and the goal in the book can be out of date. The quest itself goes on."},
+      "rat": {"de": "Verlass dich nicht auf das Buch: Du brauchst die vier Elemente Luft (Frostgard), Feuer (beim Drachen), Erde (Festung der Dunkelelfen) und Wasser (Verag-Nar). Hast du alle, geh zu Shareefa. Alle Texte der Quest stehen hier unten.", "en": "Do not rely on the book: you need the four elements air (Frostgard), fire (with the dragon), earth (the Dark Elves' fortress) and water (Verag-Nar). Once you have all four, go to Shareefa. All texts of the quest are listed below."},
+      "bugfixtext": {"de": "Das Bugfix-Paket streicht nur eine leere Zeile. Die Grenze von zehn Zeilen steckt im Programm des Spiels und bleibt.", "en": "The bugfix package only removes one empty line. The limit of ten lines is built into the game's program and stays."}
+    },
+    {
+      "id": "soldat",
+      "quests": [52],
+      "sicher": "spielerbericht",
+      "beleg": "spielerwuensche-2026-12.md, Bugfix-Paket (main.lua: flasche)",
+      "bugfix": "teils",
+      "titel": {"de": "Die Wasserflasche kann fehlen", "en": "The water bottle can be missing"},
+      "was": {"de": "Du sollst dem sterbenden Soldaten Wasser bringen. Spieler berichten, dass die Flasche nach dem Kampf manchmal nicht da liegt.", "en": "You are to bring water to the dying soldier. Players report that the bottle is sometimes not there after the fight."},
+      "rat": {"de": "Speichere vor dem Kampf auf einen eigenen Platz. Fehlt die Flasche, lade diesen Stand.", "en": "Save to a slot of its own before the fight. If the bottle is missing, load that save."},
+      "bugfixtext": {"de": "Liegt keine Flasche da, gibt dir das Bugfix-Paket nach kurzer Zeit eine.", "en": "If there is no bottle, the bugfix package gives you one after a short while."}
+    },
+    {
+      "id": "raubritter",
+      "quests": [1702],
+      "sicher": "code",
+      "beleg": "Bugfix-Paket (main.lua: baron); Spieltest bugfix-helfer: friedlich gestellt, danach greift er wieder an. Der Weg dorthin ueber die Hauptgeschichte ist nur im Skript gefunden",
+      "bugfix": "ja",
+      "titel": {"de": "Der Raubritter kann friedlich werden", "en": "The robber baron can turn peaceful"},
+      "was": {"de": "Im Lauf der Hauptgeschichte werden DeMordreys Leute friedlich. Das trifft auch den Raubritter, den du besiegen sollst. Dann kannst du ihn nicht mehr angreifen.", "en": "In the course of the main story DeMordrey's people turn peaceful. That includes the robber baron you are meant to defeat. You can then no longer attack him."},
+      "rat": {"de": "Mach diese Quest früh, bevor du in der Hauptgeschichte weit gekommen bist.", "en": "Do this quest early, before you are far into the main story."},
+      "bugfixtext": {"de": "Mit dem Bugfix-Paket greift er wieder an, sobald du in seine Nähe kommst.", "en": "With the bugfix package he attacks again as soon as you come near him."},
+      "woher": {"de": "beim Lesen des Spielcodes gefunden; dass er mit dem Paket wieder angreift, ist im Spiel geprüft", "en": "found by reading the game's code; that he attacks again with the package has been checked in the game"}
+    },
+    {
+      "id": "arena",
+      "quests": [2002],
+      "sicher": "belegt",
+      "beleg": "Spieltests des Bugfix-Pakets quests-original (Kampf startet ohne Quest), quests und helfer (heil, alter Stand repariert); eigener Lauf doktor",
+      "bugfix": "ja",
+      "titel": {"de": "Erst reden, dann in die Arena", "en": "Talk first, then enter the arena"},
+      "was": {"de": "Betrittst du die Arena, bevor du die Quest angenommen hast, beginnt der Kampf trotzdem. Danach lässt sich die Quest nicht mehr annehmen.", "en": "If you enter the arena before you have accepted the quest, the fight starts anyway. After that the quest can no longer be accepted."},
+      "rat": {"de": "Sprich zuerst mit Vladimir vor der Arena.", "en": "Talk to Vladimir in front of the arena first."},
+      "bugfixtext": {"de": "Mit dem Bugfix-Paket beginnt der Kampf erst nach dem Gespräch. Es stellt die Quest auch in alten Spielständen wieder her.", "en": "With the bugfix package the fight only starts after the talk. It also restores the quest in older saves."}
+    },
+    {
+      "id": "whisky",
+      "quests": [9009],
+      "sicher": "code",
+      "beleg": "F14, Bugfix-Paket (werkzeug/bugfix_patches.py: whisky, textname)",
+      "bugfix": "teils",
+      "titel": {"de": "Der Wirt verwechselt zwei Fässer", "en": "The innkeeper mixes up two barrels"},
+      "was": {"de": "Hast du noch ein Fass aus „Pures Wasser“ bei dir, spricht der Wirt nur darüber und nicht über deine Lieferung.", "en": "If you still carry a barrel from “Pures Wasser” (pure water), the innkeeper only talks about that one and not about your delivery."},
+      "rat": {"de": "Schließe zuerst „Pures Wasser“ ab und bring dann die Lieferung.", "en": "Finish “Pures Wasser” first, then bring the delivery."},
+      "bugfixtext": {"de": "Mit dem Bugfix-Paket zählt zuerst deine Lieferung.", "en": "With the bugfix package your delivery comes first."}
+    },
+    {
+      "id": "gegnerpaar",
+      "quests": [10259, 15015, 15028, 15052, 15067, 15072, 7618, 7620],
+      "sicher": "code",
+      "beleg": "Bugfix-Paket (werkzeug/bugfix_patches.py: beute)",
+      "bugfix": "teils",
+      "titel": {"de": "Zwei Quests brauchen denselben Gegner", "en": "Two quests need the same enemy"},
+      "was": {"de": "Hast du beide angenommen, lassen die Gegner nur für eine davon etwas fallen. Die Paare sind: „Ork-Ringe sammeln“ und „Gestohlene Eisenbarren“, „Bücher des Glaubens“ und „Zeremonienstab“, „Gegengift“ und „Das besondere Aroma“, in der Unterwelt „Hilfe für den Bruder“ und „Neue Tränke“.", "en": "If you have accepted both, the enemies only drop something for one of them. The pairs are “Ork-Ringe sammeln” and “Gestohlene Eisenbarren”, “Bücher des Glaubens” and “Zeremonienstab”, “Gegengift” and “Das besondere Aroma”, and in the Underworld “Hilfe für den Bruder” and “Neue Tränke”."},
+      "rat": {"de": "Nimm die zweite Quest erst an, wenn die erste fertig ist.", "en": "Only accept the second quest when the first one is finished."},
+      "bugfixtext": {"de": "Mit dem Bugfix-Paket gehört jeder Quest ein eigener Gegner. Du kannst dann beide zugleich annehmen.", "en": "With the bugfix package each quest gets an enemy of its own. You can then accept both at once."}
+    },
+    {
+      "id": "wuestenbuch",
+      "quests": [10250, 10251, 10252, 10253, 10254, 10255, 10256, 10257, 10258, 10259, 10261],
+      "sicher": "belegt",
+      "beleg": "F01",
+      "bugfix": "nein",
+      "bereiche": [[15001, 15084]],
+      "titel": {"de": "Falscher Text im Questbuch möglich", "en": "The quest book may show the wrong text"},
+      "was": {"de": "Erledigte Zufallsaufträge bekommen im Questbuch eine neue Nummer. Das kann genau die Nummer dieser Quest sein. Dann landen ihr Titel und ihre Texte im Eintrag des alten Auftrags, und sie wirkt leer oder schon beendet.", "en": "Finished random tasks get a new number in the quest book. That can be the very number of this quest. Its title and texts then end up in the entry of the old task, and it looks empty or already done."},
+      "rat": {"de": "Sieht der Eintrag falsch aus, richte dich nach dem, was der Auftraggeber sagt. Dass die Quest selbst dadurch hängen bleibt, ist nicht belegt.", "en": "If the entry looks wrong, go by what the person who gave you the task says. There is no evidence that the quest itself gets stuck because of this."},
+      "bugfixtext": {"de": "Das Bugfix-Paket hilft hier nicht, der Fehler steckt im Programm des Spiels.", "en": "The bugfix package does not help here, the mistake is in the game's program."}
+    },
+    {
+      "id": "zufallskette",
+      "quests": [1101, 1102, 1103, 1111, 1112, 1113],
+      "bereiche": [[2801, 2816], [2821, 2836]],
+      "sicher": "code",
+      "beleg": "F04: QIS_OnExit1101 bis 1103 und 1111 bis 1113 zaehlen befriedet_rg110 und rg111, Region110Enter und Region111Enter pruefen befriedet_rg11 und rg12 (FunkCode, nachgelesen 24.12.2026)",
+      "bugfix": "teils",
+      "titel": {"de": "Danach kommen keine Zufallsaufträge", "en": "No random tasks follow"},
+      "was": {"de": "Hast du alle drei Quests dieser Gegend erledigt, sollten dort kleine Zufallsaufträge auftauchen. Das Spiel zählt die Quests aber unter einem falschen Namen mit. Deshalb kommt dort nie einer.", "en": "Once you have finished all three quests of this area, small random tasks should show up there. But the game counts the quests under a wrong name, so none ever appears."},
+      "rat": {"de": "Dir entgehen nur die Zufallsaufträge in dieser Gegend. Diese Quest und die Geschichte sind nicht betroffen.", "en": "You only miss the random tasks in this area. This quest and the story are not affected."},
+      "bugfixtext": {"de": "Mit dem Bugfix-Paket sollen die Aufträge kommen, sobald du alle drei Quests erledigt hast.", "en": "With the bugfix package the tasks should appear as soon as you have finished all three quests."}
+    },
+    {
+      "id": "leerezeile",
+      "quests": [901, 9010],
+      "sicher": "belegt",
+      "beleg": "F14, Bugfix-Paket (werkzeug/bugfix_patches.py: textname)",
+      "bugfix": "teils",
+      "titel": {"de": "Eine Zeile im Questbuch bleibt leer", "en": "One line in the quest book stays empty"},
+      "was": {"de": "Das Spiel will einen Satz ins Buch schreiben, den es in den Spieltexten nicht gibt. Das ist nur ein Schönheitsfehler.", "en": "The game wants to write a sentence into the book that does not exist in the game's texts. It only looks odd."},
+      "rat": {"de": "Du musst nichts tun.", "en": "There is nothing you need to do."},
+      "bugfixtext": {"de": "Das Bugfix-Paket setzt dort einen passenden Satz ein.", "en": "The bugfix package puts a fitting sentence there."}
+    },
+    {
+      "id": "krieger",
+      "quests": [9006, 9007, 9011],
+      "sicher": "spielerbericht",
+      "beleg": "spielerwuensche-2026-12.md, skript-bytecode-und-quests.md",
+      "bugfix": "nein",
+      "titel": {"de": "Spieler berichten von Hängern", "en": "Players report that it gets stuck"},
+      "was": {"de": "Spieler berichten, dass die Quests rund um den Krieger Jacquaire ausbleiben oder stehen bleiben, oft nach dem Rätsel in der Wüste. Für diese Quest ist die Ursache nicht gefunden.", "en": "Players report that the quests around the warrior Jacquaire never start or stop halfway, often after the desert riddle. For this quest the cause has not been found."},
+      "rat": {"de": "Hebe einen Spielstand auf, der vor dem Rätsel in der Wüste liegt.", "en": "Keep a save from before the desert riddle."},
+      "bugfixtext": {"de": "Ob das Bugfix-Paket hier hilft, ist nicht geprüft.", "en": "Whether the bugfix package helps here has not been tested."}
+    }
+  ],
+  "allgemein": [
+    {
+      "id": "rucksack",
+      "sicher": "belegt",
+      "beleg": "INV-07",
+      "bugfix": "teils",
+      "titel": {"de": "Dein Rucksack ist fast voll", "en": "Your backpack is nearly full"},
+      "was": {"de": "Bekommst du einen Questgegenstand, wenn im Rucksack kein Platz ist, geht er verloren. Er fällt auch nicht auf den Boden.", "en": "If you are given a quest item while there is no room in the backpack, it is lost. It does not drop to the ground either."},
+      "rat": {"de": "Mach Platz, bevor du mit jemandem über einen Auftrag redest. Am besten bleibt ein Block von zwei mal vier Feldern frei.", "en": "Make room before you talk to someone about a task. Ideally keep a block of two by four squares free."},
+      "bugfixtext": {"de": "Das Bugfix-Paket warnt dich im Spiel, sobald der Rucksack voll ist.", "en": "The bugfix package warns you in the game as soon as the backpack is full."}
+    }
+  ]
+}

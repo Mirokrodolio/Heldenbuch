@@ -1,0 +1,3235 @@
+
+{
+  "hinweis": "Quelle der Regeln fuer die Fehler-Sprechstunde. Nach Aenderungen: node werkzeug/web/bauen.mjs und node --test tests/*.test.mjs. Felder: siehe doku/sprechstunde-und-baustelle.md.",
+  "stand": {
+    "datum": "2026-12-24", "gear": "0.32.2", "bild": "0.12.3",
+    "bildGebaut": [["2026-11-19","0.1.0"],["2026-11-19","0.1.1"],["2026-11-20","0.1.2"],["2026-11-21","0.2.0"],["2026-11-21","0.2.1"],["2026-11-21","0.2.2"],["2026-11-21","0.2.3"],["2026-11-21","0.2.4"],["2026-11-21","0.2.5"],["2026-11-22","0.2.6"],["2026-11-22","0.2.7"],["2026-11-22","0.2.8"],["2026-11-22","0.2.9"],["2026-11-22","0.2.10"],["2026-11-22","0.2.11"],["2026-11-24","0.2.12"],["2026-11-24","0.2.13"],["2026-11-25","0.2.14"],["2026-11-25","0.2.15"],["2026-11-25","0.3.0"],["2026-11-25","0.3.1"],["2026-11-25","0.3.2"],["2026-11-25","0.3.3"],["2026-11-25","0.3.4"],["2026-11-25","0.3.5"],["2026-11-25","0.3.6"],["2026-11-26","0.3.7"],["2026-11-28","0.4.0"],["2026-11-28","0.4.1"],["2026-11-28","0.5.0"],["2026-11-28","0.6.0"],["2026-11-28","0.6.1"],["2026-11-30","0.7.0"],["2026-12-01","0.8.0"],["2026-12-01","0.8.1"],["2026-12-03","0.9.0"],["2026-12-05","0.10.0"],["2026-12-06","0.10.1"],["2026-12-08","0.10.2"],["2026-12-09","0.11.0"],["2026-12-09","0.11.1"],["2026-12-10","0.11.2"],["2026-12-10","0.12.0"],["2026-12-10","0.12.1"],["2026-12-11","0.12.2"],["2026-12-12","0.12.3"]],
+    "mods": {
+      "cheat-menu": {"eigen":true,"tasten":{"toggle":"ctrl+shift+m"}},
+      "achievements": {"v":"0.2.5","gear":"0.4.1","tasten":{"panel":"ctrl+g"}},
+      "art-bars": {"v":"0.2.6","gear":"0.4.1","tasten":{"page_next":"ctrl+pagedown","page_previous":"ctrl+pageup","edit":"ctrl+e"}},
+      "auction-house": {"v":"0.3.0","gear":"0.14.0"},
+      "autosave": {"v":"1.3.0","gear":"0.4.1","tasten":{"save_now":"f6"}},
+      "balance-editor": {"v":"0.2.0","gear":"0.14.0","tasten":{"toggle":"ctrl+shift+b"}},
+      "beastmaster": {"v":"0.5.2","gear":"0.14.0","tasten":{"window":"ctrl+b"}},
+      "better-saveload": {"v":"1.6.0","gear":"0.14.0"},
+      "bounty": {"v":"0.6.1","gear":"0.4.1","tasten":{"editor":"ctrl+shift+j","panel":"ctrl+j","quests":"ctrl+shift+d"}},
+      "buffwatch": {"v":"0.2.0","gear":"0.32.0"},
+      "buildsharer": {"v":"0.2.7","gear":"0.4.1","tasten":{"toggle":"ctrl+k"}},
+      "companions": {"v":"0.8.6","gear":"0.4.1","tasten":{"next":"pagedown","previous":"pageup","window":"home"}},
+      "custom-classes": {"v":"0.6.1","gear":"0.4.1","tasten":{"window":"ctrl+shift+c"}},
+      "damagemeter": {"v":"0.2.5","gear":"0.4.1","tasten":{"panel":"ctrl+d"}},
+      "drop-tuning": {"v":"1.4.0","gear":"0.15.4"},
+      "enhanced-chat": {"v":"1.1.6","gear":"0.4.1"},
+      "improved-shops": {"v":"0.1.1","gear":"0.13.0"},
+      "item-compare": {"v":"0.2.3","gear":"0.4.1"},
+      "key-bindings": {"v":"0.1.1","gear":"0.15.4"},
+      "layout": {"v":"0.2.3","gear":"0.15.4"},
+      "lootfilter": {"v":"0.3.6","gear":"0.4.1","tasten":{"panel":"f5"}},
+      "lootlog": {"v":"0.2.7","gear":"0.4.1","tasten":{"panel":"f3"}},
+      "minimap": {"v":"0.2.3","gear":"0.15.4"},
+      "name-editor": {"v":"0.1.3","gear":"0.4.1","tasten":{"window":"ctrl+shift+n"}},
+      "no-global-cooldown": {"v":"1.1.1","gear":"0.15.4"},
+      "npc-example": {"v":"0.1.1","gear":"0.14.0","tasten":{"call":"ctrl+shift+m"}},
+      "questhelper": {"v":"0.2.5","gear":"0.4.1","tasten":{"toggle":"ctrl+u"}},
+      "realms": {"v":"0.2.5","gear":"0.4.1"},
+      "region-counter": {"v":"0.1.1","gear":"0.15.4"},
+      "sacred-theme": {"v":"0.5.0","gear":"0.4.1"},
+      "serverfeed": {"v":"0.1.1","gear":"0.15.4","tasten":{"history":"ctrl+y"}},
+      "sessiontracker": {"v":"0.2.5","gear":"0.4.1","tasten":{"panel":"f2"}},
+      "shared-stash": {"v":"0.3.4","gear":"0.4.1"},
+      "spawn-rate": {"v":"1.1.2","gear":"0.9.0"},
+      "spell-tuning": {"v":"0.2.1","gear":"0.26.0"},
+      "sprite-browser": {"v":"0.1.3","gear":"0.4.1"},
+      "town-portal": {"v":"0.4.0","gear":"0.16.0","tasten":{"read":"ctrl+shift+t","points":"ctrl+shift+p"}},
+      "twi_sacred": {"v":"0.2.1","gear":"0.15.4"},
+      "twitch_integration": {"v":"0.1.1","gear":"0.15.4"},
+      "world-events": {"v":"0.4.1","gear":"0.4.1"}
+    }
+  },
+  "paare": [
+    {
+      "id": "begleiter-ausruestung-weg",
+      "mods": [
+        "companions"
+      ],
+      "stufe": "fehler",
+      "rang": 90,
+      "gearVon": "0.29.0",
+      "gearUnter": "0.32.1",
+      "beleg": "sacred-bild changelog/gear/v0.32.1.md, v0.28.1.md; sacred-gear-mods Issue 22",
+      "de": {
+        "titel": "Begleiter können ihre Ausrüstung verlieren",
+        "was": "In dieser Gear-Version verlieren Begleiter bei einem schweren Treffer alles, was sie tragen. Ab Gear 0.32.1 ist das behoben.",
+        "tun": [
+          "Aktualisiere Sacred Gear, bevor du mit Begleitern weiterspielst.",
+          "Hebe einen älteren Spielstand auf, in dem die Begleiter noch alles haben."
+        ]
+      },
+      "en": {
+        "titel": "Companions can lose their gear",
+        "was": "In this Gear version companions lose everything they wear when hit hard. This is fixed from Gear 0.32.1 on.",
+        "tun": [
+          "Update Sacred Gear before you play on with companions.",
+          "Keep an older savegame in which the companions still have everything."
+        ]
+      }
+    },
+    {
+      "id": "begleiter-verschwinden",
+      "mods": [
+        "companions"
+      ],
+      "stufe": "fehler",
+      "rang": 89,
+      "gearUnter": "0.28.1",
+      "beleg": "sacred-bild changelog/gear/v0.26.1.md, v0.28.1.md; Issue 28",
+      "de": {
+        "titel": "Begleiter können verschwinden",
+        "was": "In dieser alten Gear-Version können gefallene Begleiter samt Ausrüstung für immer weg sein. Neuere Versionen haben das behoben.",
+        "tun": [
+          "Aktualisiere Sacred Gear auf 0.32.1 oder neuer.",
+          "Lege vorher einen neuen Spielstand an."
+        ]
+      },
+      "en": {
+        "titel": "Companions can vanish",
+        "was": "In this old Gear version fallen companions can be gone for good with everything they carry. Newer versions fixed that.",
+        "tun": [
+          "Update Sacred Gear to 0.32.1 or newer.",
+          "Make a new savegame first."
+        ]
+      }
+    },
+    {
+      "id": "eigene-klassen-abklingzeit",
+      "mods": [
+        "custom-classes"
+      ],
+      "stufe": "warnung",
+      "rang": 60,
+      "gearUnter": "0.23.3",
+      "beleg": "sacred-bild changelog/gear/v0.23.3.md",
+      "de": {
+        "titel": "Falsche Abklingzeiten bei eigenen Klassen",
+        "was": "In dieser Gear-Version landen Künste eigener Klassen in der falschen Gruppe. Ab 0.23.3 stimmt es, und betroffene Helden werden beim Laden repariert.",
+        "tun": [
+          "Aktualisiere Sacred Gear."
+        ]
+      },
+      "en": {
+        "titel": "Wrong cooldowns with custom classes",
+        "was": "In this Gear version the arts of custom classes end up in the wrong group. From 0.23.3 on it is right, and affected heroes are repaired when loaded.",
+        "tun": [
+          "Update Sacred Gear."
+        ]
+      }
+    },
+    {
+      "id": "reborn-abklingzeit",
+      "mods": [
+        "no-global-cooldown",
+        "reborn"
+      ],
+      "stufe": "fehler",
+      "rang": 70,
+      "beleg": "sacred-gear-mods docs/mods/no-global-cooldown.md",
+      "de": {
+        "titel": "„no-global-cooldown“ und ReBorn schließen sich aus",
+        "was": "Beide greifen an derselben Stelle ein. Es gilt nur der, der zuerst geladen wird.",
+        "tun": [
+          "Schalte einen von beiden aus. Der Mod-Autor empfiehlt das ausdrücklich."
+        ]
+      },
+      "en": {
+        "titel": "“no-global-cooldown” and ReBorn exclude each other",
+        "was": "Both change the same spot. Only the one loaded first counts.",
+        "tun": [
+          "Turn one of them off. The mod’s author says so explicitly."
+        ]
+      }
+    },
+    {
+      "id": "klassen-cheatmenue",
+      "mods": [
+        "custom-classes",
+        "cheat-menu"
+      ],
+      "stufe": "warnung",
+      "rang": 62,
+      "beleg": "docs/knowledge/gear-mods.md (Konflikte mit cheat-menu)",
+      "de": {
+        "titel": "„custom-classes“ und „cheat-menu“ überschreiben sich",
+        "was": "Beide ändern, welche Künste und Runen ein Held lernen darf. Nach jedem Laden setzt custom-classes die Listen zurück, und die Freischaltung aus dem Cheat-Menü ist weg.",
+        "tun": [
+          "Nutze nur einen von beiden, am besten mit einem eigenen Test-Spielstand."
+        ]
+      },
+      "en": {
+        "titel": "“custom-classes” and “cheat-menu” overwrite each other",
+        "was": "Both change which arts and runes a hero may learn. After every load custom-classes resets the lists, and what the cheat menu unlocked is gone.",
+        "tun": [
+          "Use only one of them, best with a savegame just for testing."
+        ]
+      }
+    },
+    {
+      "id": "filter-cheatmenue",
+      "mods": [
+        "lootfilter",
+        "cheat-menu"
+      ],
+      "stufe": "hinweis",
+      "rang": 40,
+      "beleg": "docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "Der Beutefilter sperrt Items aus dem Cheat-Menü",
+        "was": "Steht der Filter auf „My class“, kann dein Held Items und Runen anderer Klassen nicht aufheben.",
+        "tun": [
+          "Stell den Filter mit F5 auf „Any class“."
+        ]
+      },
+      "en": {
+        "titel": "The loot filter blocks items from the cheat menu",
+        "was": "If the filter is set to “My class”, your hero cannot pick up items and runes of other classes.",
+        "tun": [
+          "Set the filter to “Any class” with F5."
+        ]
+      }
+    },
+    {
+      "id": "auktion-gold",
+      "mods": [
+        "auction-house",
+        "cheat-menu"
+      ],
+      "stufe": "warnung",
+      "rang": 55,
+      "beleg": "docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "Unendlich Gold verwirrt das Auktionshaus",
+        "was": "Das Auktionshaus prüft nach dem Laden dein Gold. Füllt das Cheat-Menü es ständig auf, kann deine Geldbörse dort ins Minus rutschen.",
+        "tun": [
+          "Schalte „Unendlich Gold“ aus, wenn du das Auktionshaus benutzt."
+        ]
+      },
+      "en": {
+        "titel": "Infinite gold confuses the auction house",
+        "was": "The auction house checks your gold after loading. If the cheat menu keeps refilling it, your purse there can go below zero.",
+        "tun": [
+          "Turn off infinite gold when you use the auction house."
+        ]
+      }
+    },
+    {
+      "id": "belohnung-cheatitems",
+      "mods": [
+        "bounty",
+        "cheat-menu"
+      ],
+      "stufe": "hinweis",
+      "rang": 38,
+      "beleg": "docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "Belohnungen können Items am Boden löschen",
+        "was": "Vergibt „bounty“ einen Gegenstand als Belohnung, räumt es unpassende neue Items in der Nähe weg. Das kann gerade erzeugte Cheat-Items treffen.",
+        "tun": [
+          "Hebe erzeugte Items sofort auf."
+        ]
+      },
+      "en": {
+        "titel": "Rewards can delete items on the ground",
+        "was": "When “bounty” hands out an item as a reward, it clears away unsuitable new items nearby. That can hit items you just spawned.",
+        "tun": [
+          "Pick up spawned items right away."
+        ]
+      }
+    },
+    {
+      "id": "beute-doppelt",
+      "mods": [
+        "drop-tuning",
+        "balance-editor"
+      ],
+      "stufe": "hinweis",
+      "rang": 36,
+      "beleg": "docs/knowledge/gear-mods.md; raw/gear-mods-katalog-20261201.json",
+      "de": {
+        "titel": "Zwei Mods drehen an der Beute",
+        "was": "„drop-tuning“ und „balance-editor“ ändern beide, was Gegner fallen lassen. Zusammen kann es viel mehr oder viel weniger werden, als du eingestellt hast.",
+        "tun": [
+          "Stell die Beute nur in einem von beiden ein."
+        ]
+      },
+      "en": {
+        "titel": "Two mods change the loot",
+        "was": "“drop-tuning” and “balance-editor” both change what enemies drop. Together it can become far more or far less than you set.",
+        "tun": [
+          "Set the loot in only one of them."
+        ]
+      }
+    },
+    {
+      "id": "schaden-cheat",
+      "mods": [
+        "damagemeter",
+        "cheat-menu"
+      ],
+      "stufe": "hinweis",
+      "rang": 20,
+      "beleg": "docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "Der Schadensmesser zeigt mit Cheats Unsinn",
+        "was": "Sind „Ein Treffer tötet“ oder „Unverwundbar“ an, stimmen die Zahlen nicht.",
+        "tun": [
+          "Für echte Werte die Schaden-Cheats ausschalten."
+        ]
+      },
+      "en": {
+        "titel": "The damage meter shows nonsense with cheats",
+        "was": "With one-hit kills or invulnerability on, the numbers are wrong.",
+        "tun": [
+          "Turn the damage cheats off for real values."
+        ]
+      }
+    },
+    {
+      "id": "spawn-spielstand",
+      "mods": [
+        "spawn-rate"
+      ],
+      "stufe": "hinweis",
+      "rang": 42,
+      "beleg": "sacred-bild Issue 32; docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "Mehr Monster machen große Spielstände",
+        "was": "Zusatzmonster bleiben im Spielstand. Bei hoher Einstellung ist ein Stand schon über 4 MB groß geworden und ließ sich nicht mehr laden.",
+        "tun": [
+          "Stell „spawn-rate“ nicht dauerhaft auf 5x oder mehr.",
+          "Speichere abwechselnd in mehrere Plätze und sieh dir ab und zu die Dateigröße im Ordner Save an."
+        ]
+      },
+      "en": {
+        "titel": "More monsters make large savegames",
+        "was": "Extra monsters stay in the savegame. With a high setting one save grew beyond 4 MB and could not be loaded any more.",
+        "tun": [
+          "Do not leave “spawn-rate” at 5x or more all the time.",
+          "Save to several slots in turn and look at the file size in the Save folder now and then."
+        ]
+      }
+    },
+    {
+      "id": "chat-meldungen",
+      "mods": [
+        "enhanced-chat"
+      ],
+      "stufe": "hinweis",
+      "rang": 30,
+      "beleg": "raw/gear-mods-katalog-20261201.json (enhanced-chat, aus dem Code gelesen)",
+      "de": {
+        "titel": "„enhanced-chat“ versteckt Spielmeldungen",
+        "was": "In der Grundeinstellung „When chatting“ blendet der Mod im Einzelspieler die Meldungen oben im Bild aus. Das ist aus dem Code gelesen, nicht im Spiel geprüft.",
+        "tun": [
+          "Fehlen dir Meldungen: im F11-Fenster umstellen oder den Mod ausschalten."
+        ]
+      },
+      "en": {
+        "titel": "“enhanced-chat” hides game messages",
+        "was": "With the default “When chatting” the mod hides the messages at the top of the screen in single player. This was read from the code, not checked in the game.",
+        "tun": [
+          "If you miss messages, change it in the F11 window or turn the mod off."
+        ]
+      }
+    },
+    {
+      "id": "welt-ereignisse",
+      "mods": [
+        "world-events"
+      ],
+      "stufe": "hinweis",
+      "rang": 28,
+      "beleg": "docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "„world-events“ startet auch allein Orkjagden",
+        "was": "Im Einzelspieler tauchen dann von selbst Orkgruppen auf. Das ist kein Fehler.",
+        "tun": [
+          "Magst du das nicht, schalte es im F11-Fenster aus."
+        ]
+      },
+      "en": {
+        "titel": "“world-events” starts orc hunts in single player too",
+        "was": "Groups of orcs then show up by themselves. That is not a bug.",
+        "tun": [
+          "If you do not like it, turn it off in the F11 window."
+        ]
+      }
+    },
+    {
+      "id": "zaehler-null",
+      "mods": [
+        "sessiontracker"
+      ],
+      "stufe": "hinweis",
+      "rang": 18,
+      "beleg": "docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "Der Kill-Zähler bleibt im Einzelspieler bei 0",
+        "was": "„sessiontracker“ bekommt Kills nur im Netzspiel gemeldet. Zeit, Gold und Erfahrung stimmen.",
+        "tun": [
+          "Nichts zu tun."
+        ]
+      },
+      "en": {
+        "titel": "The kill counter stays at 0 in single player",
+        "was": "“sessiontracker” only hears about kills in network games. Time, gold and experience are right.",
+        "tun": [
+          "Nothing to do."
+        ]
+      }
+    },
+    {
+      "id": "server-achievements",
+      "mods": [
+        "achievements"
+      ],
+      "stufe": "hinweis",
+      "rang": 15,
+      "beleg": "sacred-gear-mods docs/Hotkeys.md (When there is no server); docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "„achievements“ braucht einen besonderen Server",
+        "was": "Der Mod (Erfolge) tut nur auf einem passenden Online-Server etwas. Im Einzelspieler bleibt er leer.",
+        "tun": [
+          "Spielst du allein, kannst du ihn ausschalten."
+        ]
+      },
+      "en": {
+        "titel": "“achievements” needs a special server",
+        "was": "The mod (achievements) only does something on a matching online server. In single player it stays empty.",
+        "tun": [
+          "If you play alone, you can turn it off."
+        ]
+      }
+    },
+    {
+      "id": "server-buildsharer",
+      "mods": [
+        "buildsharer"
+      ],
+      "stufe": "hinweis",
+      "rang": 15,
+      "beleg": "sacred-gear-mods docs/Hotkeys.md (When there is no server); docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "„buildsharer“ braucht einen besonderen Server",
+        "was": "Der Mod (Heldenaufbauten) tut nur auf einem passenden Online-Server etwas. Im Einzelspieler bleibt er leer.",
+        "tun": [
+          "Spielst du allein, kannst du ihn ausschalten."
+        ]
+      },
+      "en": {
+        "titel": "“buildsharer” needs a special server",
+        "was": "The mod (hero builds) only does something on a matching online server. In single player it stays empty.",
+        "tun": [
+          "If you play alone, you can turn it off."
+        ]
+      }
+    },
+    {
+      "id": "server-serverfeed",
+      "mods": [
+        "serverfeed"
+      ],
+      "stufe": "hinweis",
+      "rang": 15,
+      "beleg": "sacred-gear-mods docs/Hotkeys.md (When there is no server); docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "„serverfeed“ braucht einen besonderen Server",
+        "was": "Der Mod (Servermeldungen) tut nur auf einem passenden Online-Server etwas. Im Einzelspieler bleibt er leer.",
+        "tun": [
+          "Spielst du allein, kannst du ihn ausschalten."
+        ]
+      },
+      "en": {
+        "titel": "“serverfeed” needs a special server",
+        "was": "The mod (server news) only does something on a matching online server. In single player it stays empty.",
+        "tun": [
+          "If you play alone, you can turn it off."
+        ]
+      }
+    },
+    {
+      "id": "server-realms",
+      "mods": [
+        "realms"
+      ],
+      "stufe": "hinweis",
+      "rang": 15,
+      "beleg": "sacred-gear-mods docs/Hotkeys.md (When there is no server); docs/knowledge/gear-mods.md",
+      "de": {
+        "titel": "„realms“ braucht einen besonderen Server",
+        "was": "Der Mod (die Serverauswahl) tut nur auf einem passenden Online-Server etwas. Im Einzelspieler bleibt er leer.",
+        "tun": [
+          "Spielst du allein, kannst du ihn ausschalten."
+        ]
+      },
+      "en": {
+        "titel": "“realms” needs a special server",
+        "was": "The mod (the server list) only does something on a matching online server. In single player it stays empty.",
+        "tun": [
+          "If you play alone, you can turn it off."
+        ]
+      }
+    }
+  ],
+  "regeln": [
+    {
+      "id": "absturz-grafiktreiber",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 100,
+      "gruppe": "absturz",
+      "muster": "^CRASH: exception (?<code>[0-9a-fA-F]{8}) at (?<ort>(?:nv\\w+|ati\\w+|amd\\w+|ig\\w+|intel\\w+|d3d\\w+|dxgi|vulkan-1)\\.dll)",
+      "beispiel": "CRASH: exception c0000005 at nvd3dum.dll+3f21c0 (thread 7896); dump written to <game>\\SacredBild-crash-20261220-201500.dmp",
+      "quelle": "sacred-bild src/bild/crash_dump.cpp",
+      "de": {
+        "titel": "Absturz im Grafiktreiber",
+        "was": "Das Spiel ist in {ort} abgestürzt. Diese Datei gehört zur Grafikkarte oder zu DirectX, nicht zu Sacred.",
+        "tun": [
+          "Installiere den neuesten Treiber deiner Grafikkarte.",
+          "Schalte Programme aus, die Bilder über Spiele legen (Discord-Overlay, MSI Afterburner, ReShade).",
+          "Falls du in SacredBild.ini etwas anderes als Backend=d3d9 eingestellt hast: stell es auf d3d9 zurück."
+        ]
+      },
+      "en": {
+        "titel": "Crash in the graphics driver",
+        "was": "The game crashed in {ort}. That file belongs to your graphics card or to DirectX, not to Sacred.",
+        "tun": [
+          "Install the newest driver for your graphics card.",
+          "Turn off programs that draw over games (Discord overlay, MSI Afterburner, ReShade).",
+          "If SacredBild.ini has anything other than Backend=d3d9, set it back to d3d9."
+        ]
+      }
+    },
+    {
+      "id": "absturz-gear",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 99,
+      "gruppe": "absturz",
+      "muster": "^CRASH: exception (?<code>[0-9a-fA-F]{8}) at (?<ort>SacredGear\\.dll)",
+      "beispiel": "CRASH: exception c0000005 at SacredGear.dll+4d2e10 (thread 30200); dump written to <game>\\SacredBild-crash-20261220-201500.dmp",
+      "quelle": "sacred-bild src/bild/crash_dump.cpp",
+      "de": {
+        "titel": "Absturz in Sacred Gear",
+        "was": "Das Spiel ist in SacredGear.dll abgestürzt. Das ist der Teil, der die Mods ausführt. Oft hat ein bestimmter Mod es ausgelöst.",
+        "tun": [
+          "Bring Sacred Gear und SacredBild auf den neuesten Stand.",
+          "Schalte die Mods aus und nach und nach wieder ein, bis der Absturz zurückkommt.",
+          "Stürzt es weiter ab: Fehlerbericht mit der Datei SacredBild-crash-….dmp an den Entwickler schicken. Die Datei kann persönliche Daten enthalten, stell sie nicht öffentlich ein."
+        ]
+      },
+      "en": {
+        "titel": "Crash in Sacred Gear",
+        "was": "The game crashed in SacredGear.dll, the part that runs the mods. Often one particular mod caused it.",
+        "tun": [
+          "Update Sacred Gear and SacredBild.",
+          "Turn all mods off, then turn them back on a few at a time until the crash returns.",
+          "If it keeps crashing, send the developer a bug report with the file SacredBild-crash-….dmp. That file can hold personal data, so do not post it in public."
+        ]
+      }
+    },
+    {
+      "id": "absturz-bild",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 98,
+      "gruppe": "absturz",
+      "muster": "^CRASH: exception (?<code>[0-9a-fA-F]{8}) at (?<ort>ddraw\\.dll)",
+      "beispiel": "CRASH: exception c0000005 at ddraw.dll+12a40 (thread 30200); no dump written to <game>\\SacredBild-crash-20261220-201500.dmp",
+      "quelle": "sacred-bild src/bild/crash_dump.cpp",
+      "de": {
+        "titel": "Absturz in SacredBild",
+        "was": "Das Spiel ist in ddraw.dll abgestürzt. Das ist SacredBild, der Teil für Bild und Eingabe.",
+        "tun": [
+          "Bring SacredBild auf den neuesten Stand.",
+          "Benenne SacredBild.ini um und starte neu. Dann gelten wieder die Vorgaben.",
+          "Hilft das nicht: Fehlerbericht an den Entwickler von SacredBild."
+        ]
+      },
+      "en": {
+        "titel": "Crash in SacredBild",
+        "was": "The game crashed in ddraw.dll. That is SacredBild, the part that handles picture and input.",
+        "tun": [
+          "Update SacredBild.",
+          "Rename SacredBild.ini and start again, so that the defaults apply.",
+          "If that does not help, send a bug report to the SacredBild developer."
+        ]
+      }
+    },
+    {
+      "id": "absturz-spiel",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 97,
+      "gruppe": "absturz",
+      "muster": "^CRASH: exception (?<code>[0-9a-fA-F]{8}) at (?<ort>\\S+)",
+      "beispiel": "CRASH: exception c0000005 at Sacred.exe+13742f (thread 30200); dump written to <game>\\SacredBild-crash-20261220-201500.dmp",
+      "quelle": "sacred-bild src/bild/crash_dump.cpp",
+      "de": {
+        "titel": "Das Spiel ist abgestürzt",
+        "was": "Der Absturz passierte in {ort} (Kennung {code}). Die Stelle allein verrät noch nicht, wer schuld ist.",
+        "tun": [
+          "Steht hier noch ein anderer Fehler oder ein Mod mit Fehlern, kümmere dich zuerst darum.",
+          "Lade einen älteren Spielstand. Stürzt nur der eine Stand ab, liegt es am Stand.",
+          "Passiert es immer an derselben Stelle: Fehlerbericht mit Ort und Spielstand schicken."
+        ]
+      },
+      "en": {
+        "titel": "The game crashed",
+        "was": "The crash happened in {ort} (code {code}). The place alone does not say what caused it.",
+        "tun": [
+          "If another error or a mod with errors is listed here, take care of that first.",
+          "Load an older savegame. If only one save crashes, the save is the problem.",
+          "If it always happens at the same spot, send a bug report with the place and the savegame."
+        ]
+      }
+    },
+    {
+      "id": "exe-nicht-unterstuetzt",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 95,
+      "statt": [
+        "exe-unbekannt",
+        "adressen-fehlen-bild",
+        "bild-ohne-gear"
+      ],
+      "muster": "^Unsupported sacred\\.exe build: game hooks disabled",
+      "beispiel": "Unsupported sacred.exe build: game hooks disabled, ddraw is passed through",
+      "quelle": "sacred-bild src/bild/main.cpp",
+      "de": {
+        "titel": "SacredBild kennt deine Sacred.exe nicht",
+        "was": "SacredBild hat in deinem Spielprogramm nicht gefunden, was es braucht. Es läuft nur nebenher mit: keine höhere Auflösung, keine Verbesserungen, meist auch keine Mods.",
+        "tun": [
+          "Nimm die Sacred.exe Version 2.28 aus einer frischen GOG- oder Steam-Installation.",
+          "Willst du deutsche Texte, übernimm sie mit dem Sprachskript von SacredBild, statt die EXE durch einen Sprachpatch zu ersetzen.",
+          "PureHD und Sacred NL bringen eigene EXE-Dateien mit. Die laufen nicht mit SacredBild zusammen."
+        ]
+      },
+      "en": {
+        "titel": "SacredBild does not know your Sacred.exe",
+        "was": "SacredBild did not find what it needs in your game program. It only runs alongside: no higher resolution, no improvements and usually no mods.",
+        "tun": [
+          "Use the Sacred.exe version 2.28 from a fresh GOG or Steam install.",
+          "For another language, use the language script of SacredBild instead of a language patch that replaces the exe.",
+          "PureHD and Sacred NL bring their own exe files. Those do not run together with SacredBild."
+        ]
+      }
+    },
+    {
+      "id": "exe-purehd",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 94,
+      "statt": [
+        "exe-unbekannt"
+      ],
+      "muster": "^Host exe: timestamp=45462af0 ",
+      "beispiel": "Host exe: timestamp=45462af0 sizeOfImage=0199a000 (unknown build)",
+      "quelle": "sacred-bild src/bild/engine/build.cpp",
+      "de": {
+        "titel": "Das ist die EXE von PureHD oder Sacred NL",
+        "was": "Du hast nicht die normale Sacred.exe gestartet, sondern die von PureHD oder Sacred NL. Die hat eigene Änderungen für Auflösung und Bild. SacredBild ist für die normale EXE gebaut.",
+        "tun": [
+          "Entscheide dich für eins von beiden: PureHD/NL oder SacredBild mit Gear-Mods.",
+          "Für Gear-Mods: starte Sacred.exe, nicht pureHD.exe oder sacredNL.exe."
+        ]
+      },
+      "en": {
+        "titel": "This is the exe of PureHD or Sacred NL",
+        "was": "You did not start the normal Sacred.exe but the one from PureHD or Sacred NL. It has its own changes for resolution and picture. SacredBild is made for the normal exe.",
+        "tun": [
+          "Pick one of the two: PureHD/NL, or SacredBild with Gear mods.",
+          "For Gear mods start Sacred.exe, not pureHD.exe or sacredNL.exe."
+        ]
+      }
+    },
+    {
+      "id": "exe-unbekannt",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 70,
+      "muster": "^Host exe: timestamp=(?<stempel>\\w+) sizeOfImage=\\w+ \\(unknown build\\)",
+      "beispiel": "Host exe: timestamp=4a1b2c3d sizeOfImage=01999000 (unknown build)",
+      "quelle": "sacred-bild src/bild/engine/build.cpp",
+      "de": {
+        "titel": "Unbekannte Version von Sacred.exe",
+        "was": "Deine Sacred.exe ist weder die englische (GOG, Steam) noch die deutsche 2.28. Manches kann trotzdem gehen.",
+        "tun": [
+          "Wenn etwas nicht klappt, probiere zuerst die originale Sacred.exe 2.28.",
+          "Nenne diese Kennung in einem Fehlerbericht: {stempel}."
+        ]
+      },
+      "en": {
+        "titel": "Unknown version of Sacred.exe",
+        "was": "Your Sacred.exe is neither the English one (GOG, Steam) nor the German 2.28. Some things may still work.",
+        "tun": [
+          "If something fails, try the original Sacred.exe 2.28 first.",
+          "Give this code in a bug report: {stempel}."
+        ]
+      }
+    },
+    {
+      "id": "adressen-fehlen-bild",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 68,
+      "muster": "^(?<n>\\d+) of (?<von>\\d+) game addresses not found$",
+      "beispiel": "12 of 640 game addresses not found",
+      "quelle": "sacred-bild src/bild/engine/build.cpp",
+      "de": {
+        "titel": "SacredBild findet Teile des Spiels nicht",
+        "was": "{n} von {von} Stellen im Spielprogramm sehen anders aus als erwartet. Meist wurde die EXE durch einen Patch verändert.",
+        "tun": [
+          "Nimm die originale Sacred.exe 2.28.",
+          "Aktualisiere SacredBild."
+        ]
+      },
+      "en": {
+        "titel": "SacredBild cannot find parts of the game",
+        "was": "{n} of {von} places in the game program look different than expected. Usually a patch has changed the exe.",
+        "tun": [
+          "Use the original Sacred.exe 2.28.",
+          "Update SacredBild."
+        ]
+      }
+    },
+    {
+      "id": "sprache-abgeschaltet",
+      "wo": "bild",
+      "stufe": "hinweis",
+      "rang": 30,
+      "muster": "^(?<n>\\d+) optional addresses not found: the language setting stays off",
+      "beispiel": "3 optional addresses not found: the language setting stays off",
+      "quelle": "sacred-bild src/bild/engine/build.cpp",
+      "de": {
+        "titel": "Sprachwahl nicht möglich",
+        "was": "SacredBild kann bei dieser EXE die Sprache nicht umstellen. Das Spiel nimmt die Texte, die in der EXE stecken.",
+        "tun": [
+          "Spielst du ohnehin in dieser Sprache, musst du nichts tun."
+        ]
+      },
+      "en": {
+        "titel": "No language choice",
+        "was": "SacredBild cannot switch the language with this exe. The game uses the texts inside the exe.",
+        "tun": [
+          "If that is your language anyway, there is nothing to do."
+        ]
+      }
+    },
+    {
+      "id": "reborn-erkannt",
+      "wo": "bild",
+      "stufe": "hinweis",
+      "rang": 25,
+      "muster": "^Sacred ReBorn: it patched the resolution code itself",
+      "beispiel": "Sacred ReBorn: it patched the resolution code itself and loads the language files itself",
+      "quelle": "sacred-bild src/bild/engine/build.cpp",
+      "de": {
+        "titel": "Du spielst Sacred ReBorn",
+        "was": "ReBorn stellt Auflösung und Sprache selbst ein. SacredBild lässt diese Teile in Ruhe.",
+        "tun": [
+          "Auflösung ändern: SR_WIDTH und SR_HEIGHT in Settings.cfg."
+        ]
+      },
+      "en": {
+        "titel": "You are playing Sacred ReBorn",
+        "was": "ReBorn sets resolution and language itself. SacredBild leaves those parts alone.",
+        "tun": [
+          "To change the resolution, use SR_WIDTH and SR_HEIGHT in Settings.cfg."
+        ]
+      }
+    },
+    {
+      "id": "gear-gesperrt",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 96,
+      "statt": [
+        "bild-ohne-gear"
+      ],
+      "muster": "^Sacred Gear is blocked: (?<grund>.+?)\\. SacredGear\\.dll is not loaded\\.",
+      "beispiel": "Sacred Gear is blocked: the exe's file name marks a third-party build. SacredGear.dll is not loaded.",
+      "quelle": "sacred-bild src/bild/main.cpp",
+      "de": {
+        "titel": "Mods sind in diesem Programm gesperrt",
+        "was": "Du hast SacredClosedNet.exe (oder eine Kopie davon) gestartet. Sacred Gear läuft dort mit Absicht nie, weil die Macher keine Mods wollen.",
+        "tun": [
+          "Starte Sacred.exe, wenn du mit Mods spielen willst.",
+          "Im Closed Net spielst du ohne Mods."
+        ]
+      },
+      "en": {
+        "titel": "Mods are blocked in this program",
+        "was": "You started SacredClosedNet.exe (or a copy of it). Sacred Gear never runs there on purpose, because its makers do not want mods.",
+        "tun": [
+          "Start Sacred.exe if you want to play with mods.",
+          "On the closed net you play without mods."
+        ]
+      }
+    },
+    {
+      "id": "gear-verweigert",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 96,
+      "muster": "^Sacred Gear (?<v>[\\d.]+) refuses to load into this exe: (?<grund>.+)",
+      "beispiel": "Sacred Gear 0.32.2 refuses to load into this exe: the exe's code is a blocked build's",
+      "quelle": "sacred-bild src/gear/main.cpp",
+      "de": {
+        "titel": "Mods sind in diesem Programm gesperrt",
+        "was": "Sacred Gear hat sich geweigert, in diesem Spielprogramm zu starten. Das ist bei SacredClosedNet.exe Absicht.",
+        "tun": [
+          "Starte Sacred.exe, wenn du mit Mods spielen willst."
+        ]
+      },
+      "en": {
+        "titel": "Mods are blocked in this program",
+        "was": "Sacred Gear refused to start in this game program. With SacredClosedNet.exe that is on purpose.",
+        "tun": [
+          "Start Sacred.exe if you want to play with mods."
+        ]
+      }
+    },
+    {
+      "id": "gear-dll-schutz",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 93,
+      "gruppe": "gear-dll",
+      "muster": "^Sacred Gear: SacredGear\\.dll does not load: (?<n>5|225|1260|4551)$",
+      "beispiel": "Sacred Gear: SacredGear.dll does not load: 225",
+      "quelle": "sacred-bild src/bild/main.cpp",
+      "de": {
+        "titel": "Windows blockiert SacredGear.dll",
+        "was": "Windows oder dein Virenschutz lässt die Datei nicht zu (Fehler {n}). Ohne sie laufen keine Mods.",
+        "tun": [
+          "Lade Sacred Gear neu, nur von der Seite des Entwicklers oder über den Gear Mod Manager.",
+          "Sieh im Schutzverlauf von Windows-Sicherheit nach, ob SacredGear.dll dort steht.",
+          "Rechtsklick auf die Datei, Eigenschaften: Gibt es unten „Zulassen“, setz den Haken."
+        ]
+      },
+      "en": {
+        "titel": "Windows blocks SacredGear.dll",
+        "was": "Windows or your virus scanner does not allow the file (error {n}). Without it no mods run.",
+        "tun": [
+          "Download Sacred Gear again, only from the developer or through the Gear Mod Manager.",
+          "Look for SacredGear.dll in the protection history of Windows Security.",
+          "Right-click the file, Properties: if there is an “Unblock” box at the bottom, tick it."
+        ]
+      }
+    },
+    {
+      "id": "gear-dll-kaputt",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 92,
+      "gruppe": "gear-dll",
+      "muster": "^Sacred Gear: SacredGear\\.dll does not load: (?<n>\\d+)",
+      "beispiel": "Sacred Gear: SacredGear.dll does not load: 193",
+      "quelle": "sacred-bild src/bild/main.cpp",
+      "de": {
+        "titel": "SacredGear.dll lässt sich nicht laden",
+        "was": "Windows meldet Fehler {n}. Die Datei ist wahrscheinlich beschädigt oder unvollständig. Ohne sie laufen keine Mods.",
+        "tun": [
+          "Lösche SacredGear.dll und installiere Sacred Gear neu.",
+          "Kopiere immer alle Dateien aus dem Paket, nicht nur die DLL."
+        ]
+      },
+      "en": {
+        "titel": "SacredGear.dll does not load",
+        "was": "Windows reports error {n}. The file is probably damaged or incomplete. Without it no mods run.",
+        "tun": [
+          "Delete SacredGear.dll and install Sacred Gear again.",
+          "Always copy all files from the package, not just the DLL."
+        ]
+      }
+    },
+    {
+      "id": "gear-bleibt-aus",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 94,
+      "statt": [
+        "adressen-fehlen-gear"
+      ],
+      "muster": "^(?:The frame tick was not found|Hooks not installed): Sacred Gear stays off",
+      "beispiel": "The frame tick was not found: Sacred Gear stays off",
+      "quelle": "sacred-bild src/gear/main.cpp",
+      "de": {
+        "titel": "Sacred Gear hat sich abgeschaltet",
+        "was": "Gear passt nicht zu deiner Sacred.exe. Deshalb läuft kein einziger Mod.",
+        "tun": [
+          "Nimm die originale Sacred.exe 2.28 (englisch oder deutsch).",
+          "Aktualisiere Sacred Gear."
+        ]
+      },
+      "en": {
+        "titel": "Sacred Gear turned itself off",
+        "was": "Gear does not fit your Sacred.exe. That is why no mod runs at all.",
+        "tun": [
+          "Use the original Sacred.exe 2.28 (English or German).",
+          "Update Sacred Gear."
+        ]
+      }
+    },
+    {
+      "id": "gear-steam-ohne-bild",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 95,
+      "statt": [
+        "gear-bleibt-aus",
+        "adressen-fehlen-gear"
+      ],
+      "muster": "^The exe is wrapped \\(Steam\\): its code may still be encoded",
+      "beispiel": "The exe is wrapped (Steam): its code may still be encoded when Sacred Gear loads; load it through SacredBild, which waits for the game's own code",
+      "quelle": "sacred-bild src/gear/main.cpp",
+      "de": {
+        "titel": "Steam-Version: Gear braucht SacredBild",
+        "was": "Die Sacred.exe von Steam ist verpackt. Gear wurde zu früh gestartet und hat nichts gefunden.",
+        "tun": [
+          "Installiere SacredBild (ddraw.dll) dazu. Es wartet, bis das Spiel bereit ist, und startet Gear dann selbst.",
+          "Entferne andere Startprogramme, die SacredGear.dll laden."
+        ]
+      },
+      "en": {
+        "titel": "Steam version: Gear needs SacredBild",
+        "was": "The Sacred.exe from Steam is wrapped. Gear started too early and found nothing.",
+        "tun": [
+          "Install SacredBild (ddraw.dll) as well. It waits until the game is ready and then starts Gear.",
+          "Remove other loaders that load SacredGear.dll."
+        ]
+      }
+    },
+    {
+      "id": "adressen-fehlen-gear",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 66,
+      "muster": "^(?<n>\\d+) of (?<von>\\d+) game addresses not found; the features that need them stay off",
+      "beispiel": "4 of 512 game addresses not found; the features that need them stay off",
+      "quelle": "sacred-bild src/gear/main.cpp",
+      "de": {
+        "titel": "Gear findet Teile des Spiels nicht",
+        "was": "{n} von {von} Stellen fehlen. Einzelne Funktionen von Mods wirken dann nicht.",
+        "tun": [
+          "Nimm die originale Sacred.exe 2.28.",
+          "Aktualisiere Sacred Gear."
+        ]
+      },
+      "en": {
+        "titel": "Gear cannot find parts of the game",
+        "was": "{n} of {von} places are missing. Some mod features will have no effect.",
+        "tun": [
+          "Use the original Sacred.exe 2.28.",
+          "Update Sacred Gear."
+        ]
+      }
+    },
+    {
+      "id": "lua-kern-tot",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 93,
+      "muster": "^Lua: (?:the kernel resource is missing|cannot create the state|kernel does not compile|kernel failed)",
+      "beispiel": "Lua: the kernel resource is missing: mods are off",
+      "quelle": "sacred-bild src/gear/lua_host.cpp",
+      "de": {
+        "titel": "Der Mod-Teil von Gear startet nicht",
+        "was": "Gear läuft, aber der Teil, der Mods ausführt, nicht. Vermutlich ist SacredGear.dll beschädigt.",
+        "tun": [
+          "Installiere Sacred Gear neu."
+        ]
+      },
+      "en": {
+        "titel": "The mod part of Gear does not start",
+        "was": "Gear runs, but the part that executes mods does not. SacredGear.dll is probably damaged.",
+        "tun": [
+          "Install Sacred Gear again."
+        ]
+      }
+    },
+    {
+      "id": "lua-kern-fehler",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 60,
+      "je": "teil",
+      "muster": "^Lua: kernel\\.(?<teil>\\w+) failed: (?<text>.+)",
+      "beispiel": "Lua: kernel.damage failed: gear\\kernel_events.lua:88: attempt to index a nil value",
+      "quelle": "sacred-bild src/gear/lua_host.cpp",
+      "de": {
+        "titel": "Fehler in Gear selbst ({teil})",
+        "was": "Nicht ein Mod, sondern Gear hat einen Fehler gemeldet.",
+        "tun": [
+          "Aktualisiere Sacred Gear.",
+          "Bleibt der Fehler, schick den Kurzbericht unten an den Entwickler."
+        ]
+      },
+      "en": {
+        "titel": "Error in Gear itself ({teil})",
+        "was": "Not a mod but Gear itself reported an error.",
+        "tun": [
+          "Update Sacred Gear.",
+          "If it stays, send the short report below to the developer."
+        ]
+      }
+    },
+    {
+      "id": "mod-start-fehler",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 88,
+      "je": "mod",
+      "muster": "^mod (?<mod>[\\w-]+): main\\.lua failed: the mod is switched off",
+      "beispiel": "mod town-portal: main.lua failed: the mod is switched off",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "„{mod}“ ist beim Start gescheitert",
+        "was": "Der Mod hat gleich beim Laden einen Fehler gemacht und läuft nicht. Alles andere läuft weiter.",
+        "tun": [
+          "Aktualisiere den Mod und Sacred Gear.",
+          "Hast du Dateien des Mods geändert (config.lua), mach das rückgängig.",
+          "Hilft das nicht: schalte ihn aus und melde den Fehler dem Autor. Der Kurzbericht unten reicht."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” failed at start",
+        "was": "The mod made an error while loading and does not run. Everything else keeps running.",
+        "tun": [
+          "Update the mod and Sacred Gear.",
+          "If you changed files of the mod (config.lua), undo that.",
+          "If that does not help, turn it off and report the error to its author. The short report below is enough."
+        ]
+      }
+    },
+    {
+      "id": "mod-abgeschaltet",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 86,
+      "je": "mod",
+      "muster": "^\\[(?<mod>[^\\]]+)\\] (?<n>\\d+) errors: the mod is switched off until the game restarts",
+      "beispiel": "[companions] 10 errors: the mod is switched off until the game restarts",
+      "quelle": "sacred-bild src/gear/lua/kernel.lua",
+      "de": {
+        "titel": "„{mod}“ wurde wegen zu vieler Fehler abgeschaltet",
+        "was": "Nach {n} Fehlern schaltet Gear einen Mod bis zum nächsten Spielstart ab. Er war also anfangs an und hörte mitten im Spiel auf.",
+        "tun": [
+          "Aktualisiere den Mod und Sacred Gear.",
+          "Speichere lieber in einem neuen Platz, falls der Mod etwas an Held, Truhe oder Begleitern ändert.",
+          "Melde dem Autor den ersten Fehler. Er steht unten im Kurzbericht."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” was turned off after too many errors",
+        "was": "After {n} errors Gear turns a mod off until the next game start. So it worked at first and stopped in the middle of the game.",
+        "tun": [
+          "Update the mod and Sacred Gear.",
+          "Save to a new slot if the mod changes your hero, stash or companions.",
+          "Report the first error to the author. It is in the short report below."
+        ]
+      }
+    },
+    {
+      "id": "mod-fehler",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 76,
+      "je": "mod",
+      "muster": "^\\[(?<mod>[^\\]]+)\\] error in (?<wo>[^:]+): (?<text>.+)",
+      "beispiel": "[lootlog] error in frame: lootlog\\main.lua:212: attempt to index local 'item' (a nil value)",
+      "quelle": "sacred-bild src/gear/lua/kernel.lua",
+      "eins": {
+        "de": [
+          "„{mod}“ macht Fehler",
+          "Der Mod hat einmal einen Fehler gemeldet, bei „{wo}“. Er läuft weiter, aber etwas an ihm klappt nicht."
+        ],
+        "en": [
+          "“{mod}” makes errors",
+          "The mod reported an error once, in “{wo}”. It keeps running, but something in it does not work."
+        ]
+      },
+      "de": {
+        "titel": "„{mod}“ macht Fehler",
+        "was": "Der Mod hat {anzahl} Mal einen Fehler gemeldet, zuerst bei „{wo}“. Er läuft weiter, aber etwas an ihm klappt nicht.",
+        "tun": [
+          "Aktualisiere den Mod.",
+          "Stört es dich im Spiel, schalte ihn aus (F11).",
+          "Melde dem Autor den ersten Fehler aus dem Kurzbericht."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” makes errors",
+        "was": "The mod reported an error {anzahl} times, first in “{wo}”. It keeps running, but something in it does not work.",
+        "tun": [
+          "Update the mod.",
+          "If it bothers you in the game, turn it off (F11).",
+          "Report the first error from the short report to its author."
+        ]
+      }
+    },
+    {
+      "id": "mod-schreibfehler",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 87,
+      "je": "mod",
+      "muster": "^mod (?<mod>[\\w-]+): (?<text>.*main\\.lua:\\d+: .+)",
+      "beispiel": "mod my-mod: my-mod\\main.lua:41: '=' expected near 'then'",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "„{mod}“ hat einen Schreibfehler",
+        "was": "In der Datei main.lua steht etwas, das Gear nicht versteht. Der Mod startet nicht.",
+        "tun": [
+          "Installiere den Mod neu.",
+          "Bist du der Autor: Sieh dir die genannte Zeile an."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” has a typo in its code",
+        "was": "The file main.lua holds something Gear does not understand. The mod does not start.",
+        "tun": [
+          "Install the mod again.",
+          "If you are the author, look at the line named below."
+        ]
+      }
+    },
+    {
+      "id": "mod-datei-fehlt",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 85,
+      "je": "mod",
+      "muster": "^mod (?<mod>[\\w-]+): (?<text>cannot read the file|no source)$",
+      "beispiel": "mod lootfilter: cannot read the file",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua, sacred-bild src/gear/lua_host.cpp",
+      "de": {
+        "titel": "Bei „{mod}“ fehlt eine Datei",
+        "was": "Gear findet main.lua dieses Mods nicht. Der Mod wurde unvollständig kopiert.",
+        "tun": [
+          "Lösche den Ordner des Mods und installiere ihn neu.",
+          "Richtig ist: mods\\{mod}\\main.lua und mods\\{mod}\\mod.lua."
+        ]
+      },
+      "en": {
+        "titel": "A file of “{mod}” is missing",
+        "was": "Gear cannot find main.lua of this mod. The mod was copied incompletely.",
+        "tun": [
+          "Delete the mod folder and install it again.",
+          "It should be: mods\\{mod}\\main.lua and mods\\{mod}\\mod.lua."
+        ]
+      }
+    },
+    {
+      "id": "mod-lua-kaputt",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 84,
+      "je": "mod",
+      "muster": "^mods\\\\(?<mod>[^:]+): (?<text>.*mod\\.lua.*)",
+      "beispiel": "mods\\my-mod: mod.lua: id must be letters, digits, _ or -",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "Der Steckbrief von „{mod}“ ist kaputt",
+        "was": "Gear kann mod.lua dieses Mods nicht lesen und lässt ihn weg.",
+        "tun": [
+          "Installiere den Mod neu.",
+          "Bist du der Autor: Die Meldung im Kurzbericht nennt das falsche Feld."
+        ]
+      },
+      "en": {
+        "titel": "The manifest of “{mod}” is broken",
+        "was": "Gear cannot read mod.lua of this mod and leaves it out.",
+        "tun": [
+          "Install the mod again.",
+          "If you are the author, the message in the short report names the wrong field."
+        ]
+      }
+    },
+    {
+      "id": "mod-braucht-fehlt",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 90,
+      "je": "dazu",
+      "sammle": "mod",
+      "muster": "^mod (?<mod>[\\w-]+) requires (?<dazu>[\\w-]+), which is not installed: skipped",
+      "beispiel": "mod beastmaster requires sacred-theme, which is not installed: skipped",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "„{dazu}“ fehlt",
+        "was": "Ohne „{dazu}“ startet Gear diese Mods nicht: {liste}. Mit ihnen selbst ist alles in Ordnung.",
+        "tun": [
+          "Installiere „{dazu}“ und starte das Spiel neu.",
+          "Der Gear Mod Manager holt solche Mods von selbst dazu."
+        ]
+      },
+      "en": {
+        "titel": "“{dazu}” is missing",
+        "was": "Without “{dazu}” Gear does not start these mods: {liste}. Nothing is wrong with them.",
+        "tun": [
+          "Install “{dazu}” and restart the game.",
+          "The Gear Mod Manager fetches such mods by itself."
+        ]
+      }
+    },
+    {
+      "id": "mod-braucht-aus",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 89,
+      "je": "dazu",
+      "sammle": "mod",
+      "muster": "^mod (?<mod>[\\w-]+) requires (?<dazu>[\\w-]+), which is off: skipped",
+      "beispiel": "mod town-portal requires sacred-theme, which is off: skipped",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "„{dazu}“ ist ausgeschaltet",
+        "was": "Diese Mods brauchen „{dazu}“ und bleiben deshalb auch aus: {liste}.",
+        "tun": [
+          "Schalte „{dazu}“ ein (im Spiel mit F11 oder im Gear Mod Manager)."
+        ]
+      },
+      "en": {
+        "titel": "“{dazu}” is turned off",
+        "was": "These mods need “{dazu}” and therefore stay off as well: {liste}.",
+        "tun": [
+          "Turn “{dazu}” on (F11 in the game, or in the Gear Mod Manager)."
+        ]
+      }
+    },
+    {
+      "id": "mod-braucht-gescheitert",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 75,
+      "je": "mod",
+      "muster": "^mod (?<mod>[\\w-]+): requirement (?<dazu>[\\w-]+) failed: skipped",
+      "beispiel": "mod twi_sacred: requirement twitch_integration failed: skipped",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "„{mod}“ wartet auf „{dazu}“",
+        "was": "Nicht dieser Mod ist schuld: „{dazu}“ konnte nicht starten, und „{mod}“ braucht ihn.",
+        "tun": [
+          "Behebe zuerst das Problem mit „{dazu}“."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” is waiting for “{dazu}”",
+        "was": "This mod is not to blame: “{dazu}” could not start, and “{mod}” needs it.",
+        "tun": [
+          "Fix the problem with “{dazu}” first."
+        ]
+      }
+    },
+    {
+      "id": "mod-kreis",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 74,
+      "je": "mod",
+      "muster": "^mod (?<mod>[\\w-]+): circular requirement \\((?<kette>.+)\\)",
+      "beispiel": "mod a-mod: circular requirement (a-mod -> b-mod)",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "Zwei Mods warten aufeinander",
+        "was": "Diese Mods verlangen sich gegenseitig: {kette}. So kann keiner von beiden starten.",
+        "tun": [
+          "Aktualisiere beide.",
+          "Bleibt es dabei, ist das ein Fehler der Autoren. Schalte einen von beiden aus."
+        ]
+      },
+      "en": {
+        "titel": "Two mods are waiting for each other",
+        "was": "These mods require each other: {kette}. That way neither can start.",
+        "tun": [
+          "Update both.",
+          "If it stays, it is a mistake by the authors. Turn one of them off."
+        ]
+      }
+    },
+    {
+      "id": "mod-doppelt",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 72,
+      "je": "mod",
+      "muster": "^mod (?<mod>[\\w-]+) in mods\\\\(?<ordner>[^:]+): the same id as mods\\\\(?<erster>[^:]+): skipped",
+      "beispiel": "mod lootfilter in mods\\lootfilter - Kopie: the same id as mods\\lootfilter: skipped",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "„{mod}“ ist doppelt vorhanden",
+        "was": "Der Mod liegt in zwei Ordnern: „{erster}“ und „{ordner}“. Gear nimmt nur den ersten. Das kann die alte Version sein.",
+        "tun": [
+          "Lösche den Ordner mit der älteren Version aus mods.",
+          "Lege Sicherungskopien nicht in den Ordner mods, sondern woanders hin."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” is there twice",
+        "was": "The mod sits in two folders: “{erster}” and “{ordner}”. Gear only takes the first one, which may be the old version.",
+        "tun": [
+          "Delete the folder with the older version from mods.",
+          "Keep backup copies somewhere else, not inside mods."
+        ]
+      }
+    },
+    {
+      "id": "mod-config-ignoriert",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 58,
+      "je": "mod",
+      "muster": "^mod (?<mod>[\\w-]+): config\\.lua ignored: (?<text>.+)",
+      "beispiel": "mod spawn-rate: config.lua ignored: spawn-rate\\config.lua:3: '}' expected near '='",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "Deine config.lua von „{mod}“ gilt nicht",
+        "was": "In der Datei ist ein Schreibfehler. Der Mod läuft, aber mit den Vorgaben.",
+        "tun": [
+          "Prüfe Kommas und Klammern in der genannten Zeile.",
+          "Oder lösche config.lua und stell die Werte im Spiel mit F11 ein."
+        ]
+      },
+      "en": {
+        "titel": "Your config.lua of “{mod}” is ignored",
+        "was": "There is a typo in the file. The mod runs, but with the default values.",
+        "tun": [
+          "Check commas and brackets in the line named below.",
+          "Or delete config.lua and set the values in the game with F11."
+        ]
+      }
+    },
+    {
+      "id": "mod-fenster-fehlt",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 56,
+      "je": "mod",
+      "muster": "^\\[(?<mod>[^\\]]+)\\] .*?(?<datei>[\\w/]+\\.rml) failed: (?<text>.+)",
+      "beispiel": "[lootfilter] loot filter: ui/filter.rml failed: cannot read the file",
+      "quelle": "sacred-gear-mods src/lootfilter/main.lua",
+      "de": {
+        "titel": "Das Fenster von „{mod}“ öffnet sich nicht",
+        "was": "Der Mod läuft, aber sein Fenster lässt sich nicht aufbauen. Meist fehlt eine Datei oder Mod und Gear passen nicht zusammen.",
+        "tun": [
+          "Installiere den Mod neu und aktualisiere Sacred Gear."
+        ]
+      },
+      "en": {
+        "titel": "The window of “{mod}” does not open",
+        "was": "The mod runs, but its window cannot be built. Usually a file is missing, or the mod and Gear do not match.",
+        "tun": [
+          "Install the mod again and update Sacred Gear."
+        ]
+      }
+    },
+    {
+      "id": "mod-item-nummer",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 57,
+      "je": "mod",
+      "muster": "^\\[(?<mod>town-portal|item-effects|weapon-veils)\\] .*could not define (?<text>.+)",
+      "beispiel": "[town-portal] town-portal: could not define the scroll type: the type record is taken by the game",
+      "quelle": "sacred-gear-mods src/town-portal/main.lua",
+      "de": {
+        "titel": "„{mod}“ konnte seinen Gegenstand nicht anlegen",
+        "was": "Mods dürfen eigene Gegenstände nur mit den Nummern 6150 bis 6199 anlegen. Hier hat das nicht geklappt. Möglich ist, dass zwei Mods dieselbe Nummer benutzen.",
+        "tun": [
+          "Schalte andere Mods aus, die neue Gegenstände mitbringen, und probiere es noch einmal.",
+          "Aktualisiere Sacred Gear."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” could not create its item",
+        "was": "Mods can only create items with the numbers 6150 to 6199. That failed here. Two mods may be using the same number.",
+        "tun": [
+          "Turn off other mods that bring new items and try again.",
+          "Update Sacred Gear."
+        ]
+      }
+    },
+    {
+      "id": "auktionshaus-datei",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 55,
+      "muster": "^\\[auction-house\\] .*market\\.json (?:cannot be read|was missing)",
+      "beispiel": "[auction-house] market.json was missing: using market.bak.json",
+      "quelle": "sacred-gear-mods src/auction-house/main.lua",
+      "de": {
+        "titel": "Das Auktionshaus nutzt seine Sicherung",
+        "was": "Die Datei mit den Angeboten war weg oder beschädigt. Der Mod hat die letzte Sicherung genommen. Das neueste Angebot kann fehlen.",
+        "tun": [
+          "Sieh nach, ob deine Angebote noch stimmen.",
+          "Beende das Spiel immer über das Menü und nicht über den Taskmanager."
+        ]
+      },
+      "en": {
+        "titel": "The auction house uses its backup",
+        "was": "The file with the offers was gone or damaged. The mod took the last backup. The newest offer may be missing.",
+        "tun": [
+          "Check whether your offers are still right.",
+          "Always quit through the menu, not with the task manager."
+        ]
+      }
+    },
+    {
+      "id": "modliste-kaputt",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 83,
+      "gruppe": "modliste",
+      "muster": "^gear_mods\\.json cannot be read \\((?<text>.+)\\): it is kept as gear_mods\\.json\\.bak",
+      "beispiel": "gear_mods.json cannot be read (expected ',' at 812): it is kept as gear_mods.json.bak, the defaults apply",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "Deine Mod-Liste war beschädigt",
+        "was": "Gear konnte gear_mods.json nicht lesen. Es gelten wieder die Vorgaben: An, aus, Einstellungen und Tasten sind zurückgesetzt.",
+        "tun": [
+          "Stell deine Mods mit F11 neu ein.",
+          "Die alte Datei liegt als gear_mods.json.bak im Ordner mods. Wer sich auskennt, kann sie dort reparieren."
+        ]
+      },
+      "en": {
+        "titel": "Your mod list was damaged",
+        "was": "Gear could not read gear_mods.json. The defaults apply again: on, off, settings and keys are reset.",
+        "tun": [
+          "Set up your mods again with F11.",
+          "The old file is in the mods folder as gear_mods.json.bak. If you know your way around, you can repair it there."
+        ]
+      }
+    },
+    {
+      "id": "modliste-schreibschutz",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 82,
+      "muster": "^gear_(?:mods|realms)\\.json: the file cannot be written",
+      "beispiel": "gear_mods.json: the file cannot be written",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "Gear darf nichts speichern",
+        "was": "Gear kann in den Ordner mods nicht schreiben. An, aus, Einstellungen und Tasten sind nach jedem Start wieder weg.",
+        "tun": [
+          "Liegt das Spiel unter „Programme“ (C:\\Program Files)? Verschiebe es in einen eigenen Ordner, zum Beispiel C:\\Spiele\\Sacred Gold.",
+          "Sieh nach, ob gear_mods.json schreibgeschützt ist (Rechtsklick, Eigenschaften)."
+        ]
+      },
+      "en": {
+        "titel": "Gear is not allowed to save",
+        "was": "Gear cannot write to the mods folder. On, off, settings and keys are gone after every start.",
+        "tun": [
+          "Is the game under “Program Files”? Move it to a folder of its own, for example C:\\Games\\Sacred Gold.",
+          "Check whether gear_mods.json is read-only (right-click, Properties)."
+        ]
+      }
+    },
+    {
+      "id": "serverliste-kaputt",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 45,
+      "muster": "^gear_realms\\.json cannot be read",
+      "beispiel": "gear_realms.json cannot be read (expected ',' at 40): it is kept as gear_realms.json.bak, the defaults apply",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "Deine Serverliste war beschädigt",
+        "was": "Gear konnte gear_realms.json nicht lesen und nimmt wieder den Server aus Settings.cfg.",
+        "tun": [
+          "Trage deine Server im Spiel neu ein."
+        ]
+      },
+      "en": {
+        "titel": "Your server list was damaged",
+        "was": "Gear could not read gear_realms.json and uses the server from Settings.cfg again.",
+        "tun": [
+          "Add your servers again in the game."
+        ]
+      }
+    },
+    {
+      "id": "erster-start",
+      "wo": "gear",
+      "stufe": "hinweis",
+      "rang": 50,
+      "muster": "^first start \\(no gear_mods\\.json\\)",
+      "beispiel": "first start (no gear_mods.json): only sacred-theme, key-bindings and better-saveload are switched on",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "Erster Start: Die meisten Mods sind noch aus",
+        "was": "Beim allerersten Start schaltet Gear nur drei Mods ein: sacred-theme, key-bindings und better-saveload. Das ist so gewollt.",
+        "tun": [
+          "Drück im Spiel F11 und schalte ein, was du haben willst."
+        ]
+      },
+      "en": {
+        "titel": "First start: most mods are still off",
+        "was": "On the very first start Gear only turns on three mods: sacred-theme, key-bindings and better-saveload. That is intended.",
+        "tun": [
+          "Press F11 in the game and turn on what you want."
+        ]
+      }
+    },
+    {
+      "id": "overlay-doppelte-datei",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 73,
+      "je": "mod",
+      "muster": "^Overlay: (?<mod>[^:]+): (?<datei>\\S+) is also (?<anderer>.+?)'s: .+ is used",
+      "beispiel": "Overlay: my-mod: pak\\items07.pak is also other-mod's: other-mod's is used",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "„{mod}“ und „{anderer}“ benutzen dieselbe Datei",
+        "was": "Beide bringen {datei} mit. Es kann nur eine gelten, und das ist die von „{anderer}“. In „{mod}“ fehlen dadurch Gegenstände, Figuren oder Bilder.",
+        "tun": [
+          "Schalte einen von beiden aus.",
+          "Sag den Autoren Bescheid: Einer braucht eine andere Nummer zwischen 00 und 15. Freie Nummern zeigt die Baustelle Ancaria."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” and “{anderer}” use the same file",
+        "was": "Both bring {datei}. Only one can count, and that is the one from “{anderer}”. So items, characters or pictures are missing in “{mod}”.",
+        "tun": [
+          "Turn one of them off.",
+          "Tell the authors: one of them needs another number between 00 and 15. The Ancaria building site shows free ones."
+        ]
+      }
+    },
+    {
+      "id": "overlay-spiel-hat-datei",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 71,
+      "je": "mod",
+      "muster": "^Overlay: (?<mod>[^:]+): the game has its own (?<datei>\\S+): the mod's is not used",
+      "beispiel": "Overlay: my-mod: the game has its own pak\\items03.pak: the mod's is not used (give the mod another add-on number)",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Daten von „{mod}“ werden nicht benutzt",
+        "was": "Im Spielordner liegt schon eine {datei}. Deshalb lässt Gear die Datei des Mods weg.",
+        "tun": [
+          "Hast du früher von Hand eine Mod-Datei nach PAK kopiert, nimm sie dort wieder heraus.",
+          "Sonst muss der Autor eine andere Nummer wählen."
+        ]
+      },
+      "en": {
+        "titel": "Data of “{mod}” is not used",
+        "was": "There is already a {datei} in the game folder. That is why Gear leaves out the file of the mod.",
+        "tun": [
+          "If you once copied a mod file into PAK by hand, take it out again.",
+          "Otherwise the author has to pick another number."
+        ]
+      }
+    },
+    {
+      "id": "overlay-mehrere",
+      "wo": "gear",
+      "stufe": "hinweis",
+      "rang": 48,
+      "je": "datei",
+      "muster": "^Overlay: (?<datei>\\S+) merged from (?<mods>[^()]+, [^()]+) \\(",
+      "beispiel": "Overlay: pak\\weapon.pak merged from mod-a, mod-b (1259902 bytes)",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Mehrere Mods ändern {datei}",
+        "was": "Beteiligt sind: {mods}. Meist verträgt sich das. Ändern zwei davon aber denselben Eintrag, gilt ohne jede Meldung nur der zuletzt geladene.",
+        "tun": [
+          "Fehlt etwas aus einem dieser Mods, ändere die Reihenfolge im Gear Mod Manager oder schalte einen aus."
+        ]
+      },
+      "en": {
+        "titel": "Several mods change {datei}",
+        "was": "Involved: {mods}. Usually that is fine. But if two of them change the same entry, only the last one loaded counts, without any message.",
+        "tun": [
+          "If something from one of these mods is missing, change the order in the Gear Mod Manager or turn one off."
+        ]
+      }
+    },
+    {
+      "id": "overlay-patch-passt-nicht",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 69,
+      "je": "mod",
+      "muster": "^Overlay: (?<mod>[^:]+): patch (?<datei>\\S+) not applied: (?<text>.+)",
+      "beispiel": "Overlay: my-mod: patch bin\\balance.bin not applied: the game's file is not the one the patch was made for (size or crc32 differs)",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Eine Änderung von „{mod}“ passt nicht zu deinem Spiel",
+        "was": "Der Mod wollte {datei} ändern, aber deine Datei sieht anders aus als die des Autors. Gear hat deine Datei unverändert gelassen.",
+        "tun": [
+          "Nimm die Originaldatei der Version 2.28 zurück. Sprachpatches und alte Mods ersetzen solche Dateien oft.",
+          "Bei GOG hilft „Installation überprüfen und reparieren“. Danach musst du SacredBild und Gear neu installieren."
+        ]
+      },
+      "en": {
+        "titel": "A change by “{mod}” does not fit your game",
+        "was": "The mod wanted to change {datei}, but your file differs from the author’s. Gear left your file unchanged.",
+        "tun": [
+          "Restore the original file of version 2.28. Language patches and old mods often replace such files.",
+          "With GOG, “Verify / Repair” helps. After that you have to install SacredBild and Gear again."
+        ]
+      }
+    },
+    {
+      "id": "overlay-nicht-gemischt",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 67,
+      "je": "mod",
+      "muster": "^Overlay: (?<mod>[^:]+): (?:script set )?(?<datei>\\S+) not merged: (?<text>.+)",
+      "beispiel": "Overlay: my-mod: pak\\creature.pak not merged: not a Creature.pak",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Eine Datei von „{mod}“ ist fehlerhaft",
+        "was": "Gear konnte {datei} aus dem Mod nicht einmischen. Damit fallen auch die Änderungen der anderen Mods an dieser Datei weg.",
+        "tun": [
+          "Schalte „{mod}“ aus oder aktualisiere ihn.",
+          "Melde dem Autor die Zeile aus dem Kurzbericht."
+        ]
+      },
+      "en": {
+        "titel": "A file of “{mod}” is faulty",
+        "was": "Gear could not merge {datei} from the mod. The changes of the other mods to this file are lost as well.",
+        "tun": [
+          "Turn “{mod}” off or update it.",
+          "Report the line from the short report to its author."
+        ]
+      }
+    },
+    {
+      "id": "overlay-schreibschutz",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 81,
+      "muster": "^Overlay: cannot write ",
+      "beispiel": "Overlay: cannot write E:\\Games\\Sacred Gold\\SacredGear-native\\pak\\weapon.pak: the mods' records and texts for pak\\weapon.pak are not used",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Gear kann seine Zwischendateien nicht anlegen",
+        "was": "Mods mit eigenen Gegenständen, Texten oder Quests brauchen einen Ordner SacredGear-native. Gear darf ihn nicht beschreiben oder die Platte ist voll.",
+        "tun": [
+          "Sieh nach, ob auf der Festplatte noch Platz ist.",
+          "Verschiebe das Spiel aus „Programme“ in einen eigenen Ordner."
+        ]
+      },
+      "en": {
+        "titel": "Gear cannot create its working files",
+        "was": "Mods with their own items, texts or quests need a folder SacredGear-native. Gear is not allowed to write there, or the disk is full.",
+        "tun": [
+          "Check whether there is still free space on the disk.",
+          "Move the game out of “Program Files” into a folder of its own."
+        ]
+      }
+    },
+    {
+      "id": "overlay-aus",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 80,
+      "muster": "^Overlay: the game's file functions are not imported as expected: overlay off",
+      "beispiel": "Overlay: the game's file functions are not imported as expected: overlay off",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Mods mit eigenen Spieldaten gehen hier nicht",
+        "was": "Gear kann bei dieser Sacred.exe keine Spieldateien ersetzen. Neue Gegenstände, Quests und Texte aus Mods fehlen.",
+        "tun": [
+          "Nimm die originale Sacred.exe 2.28."
+        ]
+      },
+      "en": {
+        "titel": "Mods with their own game data do not work here",
+        "was": "Gear cannot replace game files with this Sacred.exe. New items, quests and texts from mods are missing.",
+        "tun": [
+          "Use the original Sacred.exe 2.28."
+        ]
+      }
+    },
+    {
+      "id": "overlay-original-fehlt",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 66,
+      "je": "datei",
+      "muster": "^Overlay: cannot read the game's (?!\\S*global\\.res)(?<datei>\\S+): the mods' records and texts for it are not used",
+      "beispiel": "Overlay: cannot read the game's pak\\weapon.pak: the mods' records and texts for it are not used",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Die Spieldatei {datei} ist nicht lesbar",
+        "was": "Ein Mod will etwas an dieser Datei ändern, aber Gear kann das Original nicht lesen. Es fehlt oder ist beschädigt.",
+        "tun": [
+          "Lass die Installation prüfen und reparieren (GOG Galaxy oder Steam).",
+          "Danach SacredBild und Gear neu installieren."
+        ]
+      },
+      "en": {
+        "titel": "The game file {datei} cannot be read",
+        "was": "A mod wants to change something in this file, but Gear cannot read the original. It is missing or damaged.",
+        "tun": [
+          "Have the install verified and repaired (GOG Galaxy or Steam).",
+          "Then install SacredBild and Gear again."
+        ]
+      }
+    },
+    {
+      "id": "overlay-welt",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 62,
+      "muster": "^Overlay: (?:the world of (?<mod>.+?) is not used|the world: (?:new )?sector \\d+ .*left out|cannot (?:read|copy|write) the .*: the world of)",
+      "beispiel": "Overlay: the world: new sector 6051 on map cell 71, 20 is not the next id or not on an empty cell; left out",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Ein Kartenteil aus einem Mod fehlt",
+        "was": "Gear hat einen Teil der Karte weggelassen, weil die Stelle nicht frei war oder die Datei nicht passt. Zwei Karten-Mods am selben Fleck vertragen sich nicht.",
+        "tun": [
+          "Schalte andere Karten-Mods aus.",
+          "Lade einen Spielstand, in dem du nicht in diesem Gebiet stehst.",
+          "Bist du der Autor: Auf der Baustelle Ancaria siehst du, welche Stellen frei sind."
+        ]
+      },
+      "en": {
+        "titel": "A piece of map from a mod is missing",
+        "was": "Gear left out a part of the map because the spot was not free or the file does not fit. Two map mods on the same spot do not get along.",
+        "tun": [
+          "Turn off other map mods.",
+          "Load a savegame in which you are not standing in that area.",
+          "If you are the author, the Ancaria building site shows which spots are free."
+        ]
+      }
+    },
+    {
+      "id": "overlay-txt",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 44,
+      "je": "mod",
+      "muster": "^Overlay: (?<mod>[^:\\\\]+)\\\\overlay\\.txt:(?<n>\\d+): (?<text>.+)",
+      "beispiel": "Overlay: my-mod\\overlay.txt:4: no '=': pak\\weapon.pak data\\weapon.pak",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Schreibfehler in overlay.txt von „{mod}“",
+        "was": "Zeile {n} dieser Datei wird übergangen. Das muss der Autor des Mods beheben.",
+        "tun": [
+          "Aktualisiere den Mod oder melde es dem Autor."
+        ]
+      },
+      "en": {
+        "titel": "Typo in overlay.txt of “{mod}”",
+        "was": "Line {n} of this file is skipped. The author of the mod has to fix it.",
+        "tun": [
+          "Update the mod or tell the author."
+        ]
+      }
+    },
+    {
+      "id": "klaenge-aus",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 35,
+      "muster": "^Sounds: this Sacred\\.exe is not known: the mods' (?<n>\\d+) sound\\(s\\) are not used",
+      "beispiel": "Sounds: this Sacred.exe is not known: the mods' 12 sound(s) are not used",
+      "quelle": "sacred-bild src/gear/sounds.cpp",
+      "de": {
+        "titel": "Klänge aus Mods bleiben stumm",
+        "was": "Gear kennt diese Sacred.exe nicht gut genug, um {n} eigene Klänge von Mods abzuspielen.",
+        "tun": [
+          "Sonst läuft alles normal. Wenn du die Klänge willst, nimm die originale Sacred.exe 2.28."
+        ]
+      },
+      "en": {
+        "titel": "Sounds from mods stay silent",
+        "was": "Gear does not know this Sacred.exe well enough to play {n} sounds from mods.",
+        "tun": [
+          "Everything else works as usual. If you want the sounds, use the original Sacred.exe 2.28."
+        ]
+      }
+    },
+    {
+      "id": "haken-deutsch",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 20,
+      "nurExe": [
+        "deutsch",
+        "reborn"
+      ],
+      "gruppe": "haken",
+      "muster": "^Site hook (?<haken>.+?) at \\w+: the code is not the expected (?:load|block): not installed",
+      "beispiel": "Site hook hit.effect_scale[0] at 00505279: the code is not the expected load: not installed",
+      "quelle": "sacred-bild src/gear/sitehook.cpp",
+      "de": {
+        "titel": "„Site hook … not installed“ ({anzahl} Mal)",
+        "was": "Normal bei der deutschen Sacred.exe. Betroffen sind nur Mods, die an den Formeln für Stufe, Trefferwirkung oder Schwierigkeit drehen. Von den veröffentlichten Mods nutzt das keiner (Stand Dezember 2026).",
+        "tun": []
+      },
+      "en": {
+        "titel": "“Site hook … not installed” ({anzahl} times)",
+        "was": "Normal with the German Sacred.exe. Only mods that change the formulas for level, hit effect or difficulty are affected. None of the published mods use that (as of December 2026).",
+        "tun": []
+      }
+    },
+    {
+      "id": "haken-fehlen",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 52,
+      "gruppe": "haken",
+      "nichtExe": [
+        "deutsch",
+        "reborn"
+      ],
+      "muster": "^Site hook (?<haken>.+?)(?: at \\w+)?: .*not installed",
+      "beispiel": "Site hook level.factor at 0051ca70: the code is not the expected block: not installed",
+      "quelle": "sacred-bild src/gear/sitehook.cpp",
+      "de": {
+        "titel": "Einige Eingriffe von Gear passen nicht",
+        "was": "Gear konnte {anzahl} Stellen im Spiel nicht ändern. Mods, die an Schaden, Stufen oder Fertigkeiten drehen, wirken dann teilweise nicht.",
+        "tun": [
+          "Nimm die originale Sacred.exe 2.28.",
+          "Aktualisiere Sacred Gear."
+        ]
+      },
+      "en": {
+        "titel": "Some of Gear’s changes do not fit",
+        "was": "Gear could not change {anzahl} places in the game. Mods that change damage, levels or skills may partly have no effect.",
+        "tun": [
+          "Use the original Sacred.exe 2.28.",
+          "Update Sacred Gear."
+        ]
+      }
+    },
+    {
+      "id": "haken-weitere",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 52,
+      "gruppe": "haken",
+      "muster": "^Site hook (?!level\\.factor|hit\\.|difficulty\\.|scale\\.)(?<haken>.+?)(?: at \\w+)?: .*not installed",
+      "beispiel": "Site hook creature.ability[3] at 0052a1f0: the code is not the expected instruction: not installed",
+      "quelle": "sacred-bild src/gear/sitehook.cpp",
+      "de": {
+        "titel": "Einige Eingriffe von Gear passen nicht",
+        "was": "Gear konnte {anzahl} Stellen im Spiel nicht ändern. Mods, die an Schaden, Stufen oder Fertigkeiten drehen, wirken dann teilweise nicht.",
+        "tun": [
+          "Nimm die originale Sacred.exe 2.28.",
+          "Aktualisiere Sacred Gear."
+        ]
+      },
+      "en": {
+        "titel": "Some of Gear’s changes do not fit",
+        "was": "Gear could not change {anzahl} places in the game. Mods that change damage, levels or skills may partly have no effect.",
+        "tun": [
+          "Use the original Sacred.exe 2.28.",
+          "Update Sacred Gear."
+        ]
+      }
+    },
+    {
+      "id": "gear-baustein-fehlt",
+      "wo": "gear",
+      "stufe": "hinweis",
+      "rang": 40,
+      "je": "teil",
+      "muster": "^(?<teil>Drops|Pickup|Chat|Zones|Weather|Party|Buffs|Classes|Savegames|NetMsg|Master|World|Realm|ItemTip): .*(?:was|were) not found",
+      "beispiel": "Drops: the loot code was not found: drop hooks are off",
+      "quelle": "sacred-bild src/gear/items/drops.cpp, sacred-bild src/gear/chat.cpp",
+      "de": {
+        "titel": "Ein Baustein von Gear fehlt: {teil}",
+        "was": "Gear hat diesen Teil in deiner Sacred.exe nicht gefunden. Mods, die ihn brauchen, tun dort nichts.",
+        "tun": [
+          "Aktualisiere Sacred Gear oder nimm die originale Sacred.exe 2.28."
+        ]
+      },
+      "en": {
+        "titel": "A part of Gear is missing: {teil}",
+        "was": "Gear did not find this part in your Sacred.exe. Mods that need it do nothing there.",
+        "tun": [
+          "Update Sacred Gear or use the original Sacred.exe 2.28."
+        ]
+      }
+    },
+    {
+      "id": "mods-zeichnen-nicht",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 79,
+      "muster": "^UI: the UI pass was not found: mods cannot draw",
+      "beispiel": "UI: the UI pass was not found: mods cannot draw",
+      "quelle": "sacred-bild src/gear/ui/ui.cpp",
+      "de": {
+        "titel": "Mods können nichts anzeigen",
+        "was": "Gear findet die Stelle nicht, an der das Spiel seine Oberfläche zeichnet. Fenster und Leisten von Mods bleiben unsichtbar.",
+        "tun": [
+          "Nimm die originale Sacred.exe 2.28 und das neueste Sacred Gear."
+        ]
+      },
+      "en": {
+        "titel": "Mods cannot show anything",
+        "was": "Gear cannot find the place where the game draws its interface. Windows and bars of mods stay invisible.",
+        "tun": [
+          "Use the original Sacred.exe 2.28 and the newest Sacred Gear."
+        ]
+      }
+    },
+    {
+      "id": "texturliste-fehlt",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 42,
+      "muster": "^UI: PAK\\\\Texture\\.TMP not found: no texture images",
+      "beispiel": "UI: PAK\\Texture.TMP not found: no texture images",
+      "quelle": "sacred-bild src/gear/ui/ui.cpp",
+      "de": {
+        "titel": "Symbole in Mod-Fenstern fehlen",
+        "was": "Die Datei PAK\\Texture.TMP gibt es noch nicht. Das Spiel legt sie beim ersten Start selbst an.",
+        "tun": [
+          "Starte das Spiel noch einmal.",
+          "Fehlt sie dann immer noch, darf das Spiel in seinen Ordner nicht schreiben."
+        ]
+      },
+      "en": {
+        "titel": "Icons are missing in mod windows",
+        "was": "The file PAK\\Texture.TMP does not exist yet. The game creates it on its first start.",
+        "tun": [
+          "Start the game once more.",
+          "If it is still missing, the game is not allowed to write to its folder."
+        ]
+      }
+    },
+    {
+      "id": "modfenster-einfach",
+      "wo": "gear",
+      "stufe": "hinweis",
+      "rang": 28,
+      "muster": "^\\[gear-mods\\] mod manager: RmlUi screen unavailable",
+      "beispiel": "[gear-mods] mod manager: RmlUi screen unavailable (no document): using the basic screen",
+      "quelle": "sacred-bild src/gear/lua/modmanager.lua",
+      "de": {
+        "titel": "F11 zeigt nur das einfache Fenster",
+        "was": "Die schöne Fassung der Mod-Liste ließ sich nicht laden. Die einfache kann aber dasselbe.",
+        "tun": [
+          "Aktualisiere Sacred Gear, wenn dich das stört."
+        ]
+      },
+      "en": {
+        "titel": "F11 only shows the basic window",
+        "was": "The nice version of the mod list did not load. The basic one can do the same.",
+        "tun": [
+          "Update Sacred Gear if that bothers you."
+        ]
+      }
+    },
+    {
+      "id": "ddraw-kette-fehlt",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 78,
+      "muster": "^Chain ddraw .+: not found",
+      "beispiel": "Chain ddraw SacredBild\\DDrawCompat.dll: not found",
+      "quelle": "sacred-bild src/bild/proxy.cpp",
+      "de": {
+        "titel": "DDrawCompat fehlt",
+        "was": "In SacredBild.ini steht Backend=chain. Dafür braucht es die Datei SacredBild\\DDrawCompat.dll, und die ist nicht da.",
+        "tun": [
+          "Stell in SacredBild.ini unter [DDraw] Backend=d3d9 ein. Das ist die Vorgabe."
+        ]
+      },
+      "en": {
+        "titel": "DDrawCompat is missing",
+        "was": "SacredBild.ini says Backend=chain. That needs the file SacredBild\\DDrawCompat.dll, which is not there.",
+        "tun": [
+          "Set Backend=d3d9 under [DDraw] in SacredBild.ini. That is the default."
+        ]
+      }
+    },
+    {
+      "id": "ddraw-system",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 78,
+      "muster": "^ERROR: cannot load ",
+      "beispiel": "ERROR: cannot load C:\\Windows\\system32\\ddraw.dll",
+      "quelle": "sacred-bild src/bild/proxy.cpp",
+      "de": {
+        "titel": "DirectDraw von Windows lädt nicht",
+        "was": "SacredBild braucht auch die ddraw.dll von Windows, und die ließ sich nicht laden.",
+        "tun": [
+          "Starte den PC neu und probiere es noch einmal.",
+          "Bleibt der Fehler, lass Windows seine Systemdateien reparieren (sfc /scannow als Administrator)."
+        ]
+      },
+      "en": {
+        "titel": "DirectDraw of Windows does not load",
+        "was": "SacredBild also needs the ddraw.dll of Windows, and that did not load.",
+        "tun": [
+          "Restart the PC and try again.",
+          "If the error stays, let Windows repair its system files (sfc /scannow as administrator)."
+        ]
+      }
+    },
+    {
+      "id": "d3d9-geraet",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 77,
+      "muster": "^Direct3D 9: (?:CreateDeviceEx failed|\\S+: (?:Direct3DCreate9Ex failed|no Direct3DCreate9Ex))",
+      "beispiel": "Direct3D 9: CreateDeviceEx failed (8876086c)",
+      "quelle": "sacred-bild src/bild/ddraw9/gpu.cpp",
+      "de": {
+        "titel": "Die Grafikkarte macht nicht mit",
+        "was": "SacredBild konnte kein Bild über DirectX 9 aufbauen.",
+        "tun": [
+          "Installiere den neuesten Grafiktreiber.",
+          "Liegt eine fremde d3d9.dll im Spielordner (ReShade, DXVK, ENB), nimm sie zum Testen heraus.",
+          "Stell eine kleinere Auflösung oder den Fenstermodus ein."
+        ]
+      },
+      "en": {
+        "titel": "The graphics card refuses",
+        "was": "SacredBild could not set up a picture through DirectX 9.",
+        "tun": [
+          "Install the newest graphics driver.",
+          "If there is a foreign d3d9.dll in the game folder (ReShade, DXVK, ENB), take it out for a test.",
+          "Try a smaller resolution or windowed mode."
+        ]
+      }
+    },
+    {
+      "id": "d3d9-fremd",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 54,
+      "muster": "^Direct3D 9: (?<datei>.+) not loaded \\((?<n>\\d+)\\)",
+      "beispiel": "Direct3D 9: dxvk\\d3d9.dll not loaded (126)",
+      "quelle": "sacred-bild src/bild/ddraw9/gpu.cpp",
+      "de": {
+        "titel": "Die eingestellte d3d9.dll lädt nicht",
+        "was": "In SacredBild.ini ist eine eigene d3d9.dll eingetragen, die Windows nicht laden kann (Fehler {n}). SacredBild nimmt stattdessen die von Windows.",
+        "tun": [
+          "Sacred braucht die 32-Bit-Fassung, zum Beispiel aus dem x32-Ordner von DXVK.",
+          "Oder lass den Eintrag [DDraw] D3D9 leer."
+        ]
+      },
+      "en": {
+        "titel": "The chosen d3d9.dll does not load",
+        "was": "SacredBild.ini names a d3d9.dll of its own that Windows cannot load (error {n}). SacredBild uses the one from Windows instead.",
+        "tun": [
+          "Sacred needs the 32-bit version, for example from the x32 folder of DXVK.",
+          "Or leave the entry [DDraw] D3D9 empty."
+        ]
+      }
+    },
+    {
+      "id": "d3d9-ausgabe",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 53,
+      "muster": "^Direct3D 9: presenting failed \\((?<code>\\w+)\\)",
+      "beispiel": "Direct3D 9: presenting failed (88760868)",
+      "quelle": "sacred-bild src/bild/ddraw9/gpu.cpp",
+      "de": {
+        "titel": "Das Bild ist ausgefallen",
+        "was": "Die Grafikkarte hat ein fertiges Bild nicht angenommen (Kennung {code}). Das passiert zum Beispiel, wenn der Treiber neu startet oder der Rechner aus dem Schlaf kommt.",
+        "tun": [
+          "Einmal ist kein Problem. Passiert es oft: Grafiktreiber aktualisieren, Übertaktung zurücknehmen."
+        ]
+      },
+      "en": {
+        "titel": "The picture failed",
+        "was": "The graphics card did not accept a finished picture (code {code}). That happens for example when the driver restarts or the PC wakes from sleep.",
+        "tun": [
+          "Once is no problem. If it happens often, update the graphics driver and undo overclocking."
+        ]
+      }
+    },
+    {
+      "id": "nvrhi-wechsel",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 51,
+      "muster": "^NVRHI backend: (?<erst>Vulkan|Direct3D 12) failed, trying (?<dann>.+)",
+      "beispiel": "NVRHI backend: Vulkan failed, trying Direct3D 12",
+      "quelle": "sacred-bild src/bild/ddrawrhi/context.cpp",
+      "de": {
+        "titel": "{erst} ging nicht, jetzt läuft {dann}",
+        "was": "Du nutzt den neuen Zeichenweg von SacredBild (Backend=nvrhi), der noch als Versuch gilt.",
+        "tun": [
+          "Läuft alles, lass es so.",
+          "Bei Bildfehlern: Backend=d3d9 in SacredBild.ini."
+        ]
+      },
+      "en": {
+        "titel": "{erst} did not work, now using {dann}",
+        "was": "You use the new renderer of SacredBild (Backend=nvrhi), which is still experimental.",
+        "tun": [
+          "If all is well, leave it.",
+          "If you see picture errors, set Backend=d3d9 in SacredBild.ini."
+        ]
+      }
+    },
+    {
+      "id": "d3d12-ausfall",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 77,
+      "muster": "^RHI: (?:Direct3D 12: Present failed|Vulkan: \\w+ failed)",
+      "beispiel": "RHI: Direct3D 12: Present failed (887a0005)",
+      "quelle": "sacred-bild src/bild/rhi/rhi_d3d12.cpp",
+      "de": {
+        "titel": "Der neue Zeichenweg ist ausgefallen",
+        "was": "Die Grafikkarte hat die Verbindung zum Spiel verloren. Das betrifft nur Backend=nvrhi.",
+        "tun": [
+          "Stell in SacredBild.ini Backend=d3d9 ein. Das ist die erprobte Vorgabe.",
+          "Aktualisiere den Grafiktreiber und SacredBild."
+        ]
+      },
+      "en": {
+        "titel": "The new renderer failed",
+        "was": "The graphics card lost its connection to the game. This only concerns Backend=nvrhi.",
+        "tun": [
+          "Set Backend=d3d9 in SacredBild.ini. That is the proven default.",
+          "Update the graphics driver and SacredBild."
+        ]
+      }
+    },
+    {
+      "id": "skinning-aus",
+      "wo": "bild",
+      "stufe": "hinweis",
+      "rang": 26,
+      "muster": "^(?:GPU skinning: the device can't skin|Direct3D 9: GPU skinning off|Direct3D 9: ground buffers off)",
+      "beispiel": "GPU skinning: the device can't skin (not the Direct3D 9 backend, or no vs_2_0): Granny skins on the CPU",
+      "quelle": "sacred-bild src/bild/ddraw9/device_skin.cpp, sacred-bild src/bild/ddraw9/device_ground.cpp",
+      "de": {
+        "titel": "Deine Grafikkarte kann nicht alles beschleunigen",
+        "was": "Figuren oder Boden berechnet jetzt der Prozessor. Das Bild sieht gleich aus, kann aber langsamer sein.",
+        "tun": [
+          "Hast du zwei Grafikchips (Laptop), wähle in den Windows-Grafikeinstellungen für Sacred.exe „Hohe Leistung“."
+        ]
+      },
+      "en": {
+        "titel": "Your graphics card cannot speed up everything",
+        "was": "The processor now handles characters or ground. The picture looks the same but may be slower.",
+        "tun": [
+          "If you have two graphics chips (laptop), choose “High performance” for Sacred.exe in the Windows graphics settings."
+        ]
+      }
+    },
+    {
+      "id": "speicher-knapp",
+      "wo": "bild",
+      "stufe": "fehler",
+      "rang": 101,
+      "gruppe": "speicher",
+      "muster": "the game's address space is running out",
+      "beispiel": "Atlas: no further 8192x8192 page, the game's address space is running out (private 1720 MB, address space 1980 MB used, largest free 61 MB); pages are reused instead",
+      "quelle": "sacred-bild src/bild/render/atlas.cpp",
+      "de": {
+        "titel": "Dem Spiel geht der Speicher aus",
+        "was": "Sacred ist ein altes 32-Bit-Programm und kann nur etwa 2 GB nutzen, egal wie viel dein PC hat. Hier war das fast voll. Dann drohen Abstürze.",
+        "tun": [
+          "Speichere öfter und starte das Spiel nach langen Runden neu.",
+          "Nimm große Textur-Pakete heraus und stell „spawn-rate“ niedriger.",
+          "Aktualisiere SacredBild. Neuere Versionen brauchen weniger Speicher."
+        ]
+      },
+      "en": {
+        "titel": "The game is running out of memory",
+        "was": "Sacred is an old 32-bit program and can only use about 2 GB, no matter how much your PC has. Here it was almost full. Crashes may follow.",
+        "tun": [
+          "Save more often and restart the game after long sessions.",
+          "Remove large texture packs and lower “spawn-rate”.",
+          "Update SacredBild. Newer versions need less memory."
+        ]
+      }
+    },
+    {
+      "id": "speicher-luecke",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 64,
+      "wert": {
+        "gruppe": "frei",
+        "unter": 100
+      },
+      "gruppe": "speicher",
+      "muster": "^Memory: private (?<belegt>\\d+) MB, address space (?<adr>\\d+) MB used, largest free (?<frei>\\d+) MB",
+      "beispiel": "Memory: private 1650 MB, address space 1930 MB used, largest free 74 MB",
+      "quelle": "sacred-bild src/bild/diag/d3d_stats.cpp",
+      "de": {
+        "titel": "Der Speicher wurde knapp",
+        "was": "Der größte freie Block war zeitweise nur noch {frei} MB groß. Unter 100 MB wird es für Sacred eng, dann kann es beim Laden neuer Gebiete abstürzen.",
+        "tun": [
+          "Starte das Spiel nach langen Runden neu.",
+          "Nimm große Textur-Pakete heraus oder senke die Zahl der Zusatzmonster."
+        ]
+      },
+      "en": {
+        "titel": "Memory was getting short",
+        "was": "At times the largest free block was only {frei} MB. Below 100 MB it gets tight for Sacred, and loading new areas may crash.",
+        "tun": [
+          "Restart the game after long sessions.",
+          "Remove large texture packs or lower the number of extra monsters."
+        ]
+      }
+    },
+    {
+      "id": "fremder-haken",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 59,
+      "muster": "^Signature (?<stelle>.+): warning, the code at \\w+ is patched in memory .*another module hooked it first",
+      "beispiel": "Signature cEngine_updateZoom: warning, the code at 0061A2B0 is patched in memory (first changed byte +0): another module hooked it first",
+      "quelle": "sacred-bild src/core/sig.cpp",
+      "de": {
+        "titel": "Ein anderes Programm greift ins Spiel ein",
+        "was": "Vor SacredBild hat schon etwas anderes das laufende Spiel verändert. Das kann ein Trainer sein, ein Overlay oder ein zweiter Mod-Lader.",
+        "tun": [
+          "Schalte Trainer, Cheat-Programme und Overlays aus.",
+          "Sieh im Spielordner nach fremden DLL-Dateien wie version.dll, dinput8.dll oder winmm.dll."
+        ]
+      },
+      "en": {
+        "titel": "Another program changes the game",
+        "was": "Something else had already changed the running game before SacredBild. It may be a trainer, an overlay or a second mod loader.",
+        "tun": [
+          "Turn off trainers, cheat programs and overlays.",
+          "Look in the game folder for foreign DLL files such as version.dll, dinput8.dll or winmm.dll."
+        ]
+      }
+    },
+    {
+      "id": "haken-verweigert",
+      "wo": "egal",
+      "stufe": "warnung",
+      "rang": 49,
+      "muster": "^Patch: Detour(?:Attach\\(.+\\)|TransactionCommit) failed",
+      "beispiel": "Patch: DetourAttach(cEngine_render) failed: 9",
+      "quelle": "sacred-bild src/core/patch.cpp",
+      "de": {
+        "titel": "Ein Eingriff ins Spiel wurde abgelehnt",
+        "was": "SacredBild oder Gear durfte eine Stelle im Spiel nicht ändern. Oft steckt ein Schutzprogramm oder ein anderer Mod-Lader dahinter.",
+        "tun": [
+          "Trage den Spielordner in deinem Virenschutz als Ausnahme ein, wenn du den Dateien vertraust.",
+          "Schalte andere Mod-Lader aus."
+        ]
+      },
+      "en": {
+        "titel": "A change to the game was refused",
+        "was": "SacredBild or Gear was not allowed to change a place in the game. Often a protection program or another mod loader is behind it.",
+        "tun": [
+          "Add the game folder as an exception in your virus scanner if you trust the files.",
+          "Turn off other mod loaders."
+        ]
+      }
+    },
+    {
+      "id": "profiler-an",
+      "wo": "bild",
+      "stufe": "hinweis",
+      "rang": 24,
+      "ohneVergleich": true,
+      "muster": "^Config: .*(?:Profiler=true|D3DStats=true|UiTrace=true|SkinCheck=true|AnimationCheck=true)",
+      "beispiel": "Config: HideSettingsWindow=false Backend=d3d9 D3D9='' D3DStats=true Profiler=true (500 us) UiTrace=false CrashDump=1",
+      "quelle": "sacred-bild src/bild/settings/config.cpp",
+      "de": {
+        "titel": "Messfunktionen sind eingeschaltet",
+        "was": "In SacredBild.ini ist unter [Debug] etwas zum Messen an. Das bremst das Spiel und macht das Log riesig.",
+        "tun": [
+          "Zum normalen Spielen: [Debug] D3DStats, Profiler und die Checks auf 0 stellen."
+        ]
+      },
+      "en": {
+        "titel": "Measuring functions are on",
+        "was": "Something for measuring is on under [Debug] in SacredBild.ini. That slows the game down and makes the log huge.",
+        "tun": [
+          "For normal play set [Debug] D3DStats, Profiler and the checks to 0."
+        ]
+      }
+    },
+    {
+      "id": "ini-schreibschutz",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 47,
+      "muster": "^(?:Settings window: writing \\[.+\\] .+ failed|Controller: settings and bindings could not all be written to SacredBild\\.ini)",
+      "beispiel": "Settings window: writing [Display] Width failed: 5",
+      "quelle": "sacred-bild src/bild/settings/settings_window.cpp, sacred-bild src/bild/controller/options_screen.cpp",
+      "de": {
+        "titel": "Einstellungen werden nicht gespeichert",
+        "was": "SacredBild kann SacredBild.ini nicht ändern.",
+        "tun": [
+          "Entferne den Schreibschutz der Datei (Rechtsklick, Eigenschaften).",
+          "Liegt das Spiel unter „Programme“, verschiebe es in einen eigenen Ordner."
+        ]
+      },
+      "en": {
+        "titel": "Settings are not saved",
+        "was": "SacredBild cannot change SacredBild.ini.",
+        "tun": [
+          "Remove the read-only mark of the file (right-click, Properties).",
+          "If the game is under “Program Files”, move it to a folder of its own."
+        ]
+      }
+    },
+    {
+      "id": "foto-fehlt",
+      "wo": "bild",
+      "stufe": "hinweis",
+      "rang": 22,
+      "muster": "^Screenshot: writing (?<datei>.+) failed",
+      "beispiel": "Screenshot: writing capture01.png failed (80070005)",
+      "quelle": "sacred-bild src/bild/game/screenshot.cpp",
+      "de": {
+        "titel": "Ein Bildschirmfoto ließ sich nicht speichern",
+        "was": "Das Spiel darf in seinen Ordner Capture nicht schreiben, oder die Platte ist voll.",
+        "tun": [
+          "Prüfe freien Platz und Schreibrechte."
+        ]
+      },
+      "en": {
+        "titel": "A screenshot could not be saved",
+        "was": "The game may not write to its Capture folder, or the disk is full.",
+        "tun": [
+          "Check free space and write permission."
+        ]
+      }
+    },
+    {
+      "id": "film-geht-nicht",
+      "wo": "bild",
+      "stufe": "hinweis",
+      "rang": 34,
+      "muster": "^Movie: (?:Media Foundation's Media Engine is not available|DirectShow can't play it|Media Foundation can't play it)",
+      "beispiel": "Movie: Media Foundation's Media Engine is not available",
+      "quelle": "sacred-bild src/bild/game/movie.cpp",
+      "de": {
+        "titel": "Filme laufen nicht richtig",
+        "was": "Windows kann die Zwischenfilme nicht abspielen. Bei den „N“-Ausgaben von Windows fehlt der Medienteil.",
+        "tun": [
+          "Windows N: In den Einstellungen unter „Optionale Features“ das Media Feature Pack hinzufügen.",
+          "Das Spiel selbst läuft auch ohne Filme."
+        ]
+      },
+      "en": {
+        "titel": "Movies do not play properly",
+        "was": "Windows cannot play the cutscenes. The “N” editions of Windows lack the media part.",
+        "tun": [
+          "Windows N: add the Media Feature Pack under “Optional features” in the Settings.",
+          "The game itself also runs without movies."
+        ]
+      }
+    },
+    {
+      "id": "sprache-ungueltig",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 46,
+      "muster": "^Language: settings\\.cfg has LANGUAGE : (?<wert>.+?), which is not one of the game's codes",
+      "beispiel": "Language: settings.cfg has LANGUAGE : Deutsch, which is not one of the game's codes (US DE FR SP IT PL HU JP VC RU CZ, in upper case); the game uses US",
+      "quelle": "sacred-bild src/bild/game/language.cpp",
+      "de": {
+        "titel": "„{wert}“ ist keine gültige Sprache",
+        "was": "In settings.cfg steht bei LANGUAGE ein Wert, den das Spiel nicht kennt.",
+        "tun": [
+          "Trage dort ein Kürzel in Großbuchstaben ein, zum Beispiel LANGUAGE : DE oder LANGUAGE : US."
+        ]
+      },
+      "en": {
+        "titel": "“{wert}” is not a valid language",
+        "was": "settings.cfg has a value for LANGUAGE that the game does not know.",
+        "tun": [
+          "Enter a code in capital letters there, for example LANGUAGE : US or LANGUAGE : DE."
+        ]
+      }
+    },
+    {
+      "id": "sprachtext-fehlt",
+      "wo": "bild",
+      "stufe": "warnung",
+      "rang": 43,
+      "muster": "^Language: (?:no (?<datei>\\S+global\\.res)|can't read .+?|.+? is not a text file the game can read).*using the exe's own text",
+      "beispiel": "Language: no .\\SCRIPTS\\DE\\global.res, using the exe's own text",
+      "quelle": "sacred-bild src/bild/game/language.cpp",
+      "de": {
+        "titel": "Die Texte deiner Sprache fehlen",
+        "was": "SacredBild findet die Textdatei für die eingestellte Sprache nicht. Das Spiel nimmt die Texte, die in der EXE stecken.",
+        "tun": [
+          "Hol die Texte mit dem Sprachskript von SacredBild (import-language.ps1) aus einer Installation in deiner Sprache.",
+          "Stimmt die Sprache im Spiel, musst du nichts tun."
+        ]
+      },
+      "en": {
+        "titel": "The texts of your language are missing",
+        "was": "SacredBild cannot find the text file for the chosen language. The game uses the texts inside the exe.",
+        "tun": [
+          "Fetch the texts with the language script of SacredBild (import-language.ps1) from an install in your language.",
+          "If the language in the game is right, there is nothing to do."
+        ]
+      }
+    },
+    {
+      "id": "beitritt-andere-daten",
+      "wo": "gear",
+      "stufe": "fehler",
+      "rang": 91,
+      "muster": "^NetMsg: the server refused the join: different data files",
+      "beispiel": "NetMsg: the server refused the join: different data files (mask 0000002)",
+      "quelle": "sacred-bild src/gear/netmsg.cpp",
+      "de": {
+        "titel": "Du konntest nicht beitreten: andere Spieldaten",
+        "was": "Dein Spiel und das des Gastgebers haben unterschiedliche Dateien. Meist hat einer einen Mod mit eigenen Gegenständen, Werten oder Texten mehr.",
+        "tun": [
+          "Alle brauchen dieselben Mods in denselben Versionen mit denselben Einstellungen.",
+          "Vergleicht die Zeile „mod set …“ am Anfang von SacredGear.log. Sie muss bei allen gleich sein.",
+          "Oder schaltet zum Spielen zu zweit diese Mods aus und startet neu."
+        ]
+      },
+      "en": {
+        "titel": "You could not join: different game data",
+        "was": "Your game and the host’s have different files. Usually one of you has an extra mod with its own items, values or texts.",
+        "tun": [
+          "Everyone needs the same mods in the same versions with the same settings.",
+          "Compare the line “mod set …” near the top of SacredGear.log. It must be the same for everyone.",
+          "Or turn these mods off for playing together and restart."
+        ]
+      }
+    },
+    {
+      "id": "beitritt-datei",
+      "wo": "gear",
+      "stufe": "hinweis",
+      "rang": 65,
+      "je": "text",
+      "muster": "^\\[gear-mods\\] join refused: (?<text>.+)",
+      "beispiel": "[gear-mods] join refused: Weapon.pak: changed on this computer by my-mod.",
+      "quelle": "sacred-bild src/gear/lua/modmanager.lua",
+      "de": {
+        "titel": "Diese Datei passte nicht",
+        "was": "{text}",
+        "tun": [
+          "Gleiche genau diesen Mod mit deinen Mitspielern ab."
+        ]
+      },
+      "en": {
+        "titel": "This file did not match",
+        "was": "{text}",
+        "tun": [
+          "Compare exactly this mod with the other players."
+        ]
+      }
+    },
+    {
+      "id": "lan-port",
+      "wo": "egal",
+      "stufe": "warnung",
+      "rang": 61,
+      "je": "port",
+      "muster": "^(?:LAN relay: UDP|UDP endpoint: (?:IPv4|IPv6)) port (?<port>\\d+) is not available",
+      "beispiel": "UDP endpoint: IPv4 port 2105 is not available (10048)",
+      "quelle": "sacred-bild src/bild/net/udp_endpoint.cpp",
+      "de": {
+        "titel": "Netzwerk-Anschluss {port} ist belegt",
+        "was": "Ein anderes Programm benutzt diesen Anschluss, vielleicht ein zweites Sacred oder ein hängen gebliebenes gameserver.exe. Mitspieler sehen dein Spiel dann nicht.",
+        "tun": [
+          "Beende gameserver.exe im Taskmanager oder starte den PC neu.",
+          "Oder trag in SacredBild.ini unter [Net] einen anderen Port ein, bei allen Mitspielern denselben."
+        ]
+      },
+      "en": {
+        "titel": "Network port {port} is taken",
+        "was": "Another program uses this port, maybe a second Sacred or a stuck gameserver.exe. Other players will not see your game.",
+        "tun": [
+          "End gameserver.exe in the task manager or restart the PC.",
+          "Or set another port in SacredBild.ini under [Net], the same one for all players."
+        ]
+      }
+    },
+    {
+      "id": "udp-keine-verbindung",
+      "wo": "egal",
+      "stufe": "fehler",
+      "rang": 78,
+      "muster": "^UDP: no connection to the gameserver at (?<ziel>.+?) \\((?<grund>[^()]*)\\): (?<folge>.+)",
+      "beispiel": "UDP: no connection to the gameserver at 203.0.113.7:2105 (no answer): connecting over TCP",
+      "quelle": "sacred-bild src/bild/net/udp_transport.cpp",
+      "de": {
+        "titel": "Keine Verbindung zum Gastgeber",
+        "was": "Der Rechner des Gastgebers hat nicht geantwortet. SacredBild versucht es dann auf dem alten Weg.",
+        "tun": [
+          "Der Gastgeber muss gameserver.exe in seiner Firewall erlauben.",
+          "Beide brauchen Udp=1 und denselben Matchmaker in SacredBild.ini.",
+          "Hilft das nicht, nehmt ein VPN wie ZeroTier oder Radmin VPN und spielt darüber im LAN."
+        ]
+      },
+      "en": {
+        "titel": "No connection to the host",
+        "was": "The host’s PC did not answer. SacredBild then tries the old way.",
+        "tun": [
+          "The host has to allow gameserver.exe in the firewall.",
+          "Both need Udp=1 and the same matchmaker in SacredBild.ini.",
+          "If that does not help, use a VPN such as ZeroTier or Radmin VPN and play over LAN through it."
+        ]
+      }
+    },
+    {
+      "id": "udp-abbruch",
+      "wo": "egal",
+      "stufe": "warnung",
+      "rang": 63,
+      "muster": "^UDP: nothing from .+ for (?<n>\\d+) s: connection lost",
+      "beispiel": "UDP: nothing from 203.0.113.7:2105 for 30 s: connection lost",
+      "quelle": "sacred-bild src/bild/net/udp_transport.cpp",
+      "de": {
+        "titel": "Die Verbindung ist abgerissen",
+        "was": "Vom anderen Rechner kam {n} Sekunden lang nichts mehr. Er war weg, abgestürzt oder das Internet hing.",
+        "tun": [
+          "Frag nach, ob beim anderen das Spiel noch lief.",
+          "Spielt über Kabel statt WLAN, wenn es öfter passiert."
+        ]
+      },
+      "en": {
+        "titel": "The connection broke off",
+        "was": "Nothing came from the other PC for {n} seconds. It was gone, had crashed, or the internet was stuck.",
+        "tun": [
+          "Ask whether the game was still running on the other side.",
+          "Use a cable instead of Wi-Fi if it happens often."
+        ]
+      }
+    },
+    {
+      "id": "matchmaker-weg",
+      "wo": "egal",
+      "stufe": "warnung",
+      "rang": 57,
+      "muster": "^Matchmaker: (?<ziel>.+) not found$",
+      "beispiel": "Matchmaker: spiele.example.org:2107 not found",
+      "quelle": "sacred-bild src/bild/net/matchmaker.cpp",
+      "de": {
+        "titel": "Der Vermittlungsserver ist nicht erreichbar",
+        "was": "Unter dem Namen aus SacredBild.ini ([Net] Matchmaker) gibt es keinen Server.",
+        "tun": [
+          "Prüfe die Schreibweise.",
+          "Frag den Betreiber, ob der Server noch läuft."
+        ]
+      },
+      "en": {
+        "titel": "The matchmaker cannot be reached",
+        "was": "There is no server under the name in SacredBild.ini ([Net] Matchmaker).",
+        "tun": [
+          "Check the spelling.",
+          "Ask its operator whether the server is still running."
+        ]
+      }
+    },
+    {
+      "id": "server-ohne-bild",
+      "wo": "egal",
+      "stufe": "warnung",
+      "rang": 55,
+      "muster": "^(?:Starting (?<app>.+) with SacredBild failed|Unsupported gameserver\\.exe build: no patches|Overlay: starting .+ with Sacred Gear failed)",
+      "beispiel": "Unsupported gameserver.exe build: no patches",
+      "quelle": "sacred-bild src/bild/net/lan_client.cpp, sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "Der Spielserver läuft ohne Verbesserungen",
+        "was": "Wenn du ein Spiel eröffnest, startet Sacred das Programm gameserver.exe. SacredBild konnte dort nicht mit hinein. Mitspieler über VPN sehen dein Spiel dann vielleicht nicht.",
+        "tun": [
+          "Nimm die originale gameserver.exe aus derselben Installation wie Sacred.exe.",
+          "Prüfe, ob dein Virenschutz gameserver.exe blockiert."
+        ]
+      },
+      "en": {
+        "titel": "The game server runs without improvements",
+        "was": "When you host a game, Sacred starts the program gameserver.exe. SacredBild could not get into it. Players over a VPN may not see your game.",
+        "tun": [
+          "Use the original gameserver.exe from the same install as Sacred.exe.",
+          "Check whether your virus scanner blocks gameserver.exe."
+        ]
+      }
+    },
+    {
+      "id": "realm-nicht-gesetzt",
+      "wo": "gear",
+      "stufe": "warnung",
+      "rang": 41,
+      "muster": "^Realm: not applied: (?<text>.+)",
+      "beispiel": "Realm: not applied: no network object",
+      "quelle": "sacred-bild src/gear/realm.cpp",
+      "de": {
+        "titel": "Der gewählte Server wurde nicht übernommen",
+        "was": "Das Spiel verbindet sich weiter mit dem Server aus Settings.cfg.",
+        "tun": [
+          "Wähle den Server im Netzwerkmenü noch einmal aus und öffne „Internet“ neu."
+        ]
+      },
+      "en": {
+        "titel": "The chosen server was not applied",
+        "was": "The game still connects to the server from Settings.cfg.",
+        "tun": [
+          "Choose the server again in the network menu and reopen “Internet”."
+        ]
+      }
+    },
+    {
+      "id": "controller-aus",
+      "wo": "bild",
+      "stufe": "hinweis",
+      "rang": 23,
+      "muster": "^Controller: (?:SDL could not start|no thread for the controllers|SDL didn't stop)",
+      "beispiel": "Controller: SDL could not start (No available video device); no controllers",
+      "quelle": "sacred-bild src/bild/controller/gamepad.cpp",
+      "de": {
+        "titel": "Gamepads gehen gerade nicht",
+        "was": "Die Gamepad-Unterstützung ist nicht gestartet. Maus und Tastatur sind nicht betroffen.",
+        "tun": [
+          "Steck das Gamepad vor dem Spielstart ein und starte neu."
+        ]
+      },
+      "en": {
+        "titel": "Gamepads do not work right now",
+        "was": "Controller support did not start. Mouse and keyboard are not affected.",
+        "tun": [
+          "Plug in the controller before starting the game and restart."
+        ]
+      }
+    },
+    {
+      "id": "bericht-fremde-ddraw",
+      "wo": "bericht",
+      "stufe": "fehler",
+      "rang": 92,
+      "muster": "^\\| Sacred-Bild \\| ddraw\\.dll is not SacredBild \\((?<was>.+)\\) \\|",
+      "beispiel": "| Sacred-Bild | ddraw.dll is not SacredBild (dgVoodoo 2.8.2) |",
+      "quelle": "sacred-mod-manager src/SacredModManager.Core/App/BugReport.cs",
+      "de": {
+        "titel": "Eine fremde ddraw.dll sitzt auf dem Platz von SacredBild",
+        "was": "Im Spielordner liegt ddraw.dll von einem anderen Programm: {was}. Es kann nur eine geben, also läuft SacredBild nicht.",
+        "tun": [
+          "Willst du SacredBild: ersetze ddraw.dll durch die aus dem SacredBild-Paket.",
+          "dgVoodoo und SacredBild gehen nicht gleichzeitig. DDrawCompat gehört nach SacredBild\\DDrawCompat.dll."
+        ]
+      },
+      "en": {
+        "titel": "A foreign ddraw.dll sits in the place of SacredBild",
+        "was": "The ddraw.dll in the game folder belongs to another program: {was}. There can only be one, so SacredBild does not run.",
+        "tun": [
+          "If you want SacredBild, replace ddraw.dll with the one from the SacredBild package.",
+          "dgVoodoo and SacredBild do not work at the same time. DDrawCompat belongs in SacredBild\\DDrawCompat.dll."
+        ]
+      }
+    },
+    {
+      "id": "bericht-gear-fehlt",
+      "wo": "bericht",
+      "stufe": "fehler",
+      "rang": 90,
+      "muster": "^\\| Sacred Gear \\| not found \\|",
+      "beispiel": "| Sacred Gear | not found |",
+      "quelle": "sacred-mod-manager src/SacredModManager.Core/App/BugReport.cs",
+      "de": {
+        "titel": "Sacred Gear ist nicht installiert",
+        "was": "Ohne Sacred Gear laufen keine Mods, auch wenn sie im Ordner mods liegen.",
+        "tun": [
+          "Installiere „Sacred Gear“ im Gear Mod Manager."
+        ]
+      },
+      "en": {
+        "titel": "Sacred Gear is not installed",
+        "was": "Without Sacred Gear no mods run, even if they are in the mods folder.",
+        "tun": [
+          "Install “Sacred Gear” in the Gear Mod Manager."
+        ]
+      }
+    },
+    {
+      "id": "bericht-bild-fehlt",
+      "wo": "bericht",
+      "stufe": "hinweis",
+      "rang": 36,
+      "muster": "^\\| Sacred-Bild \\| not found \\|",
+      "beispiel": "| Sacred-Bild | not found |",
+      "quelle": "sacred-mod-manager src/SacredModManager.Core/App/BugReport.cs",
+      "de": {
+        "titel": "SacredBild ist nicht installiert",
+        "was": "Gear läuft auch ohne SacredBild, wenn ein anderes Programm es lädt. Mit SacredBild gibt es höhere Auflösungen und weniger Ruckler.",
+        "tun": [
+          "Willst du das, installiere „SacredBild“ im Gear Mod Manager."
+        ]
+      },
+      "en": {
+        "titel": "SacredBild is not installed",
+        "was": "Gear can run without SacredBild if another program loads it. SacredBild adds higher resolutions and smoother play.",
+        "tun": [
+          "If you want that, install “SacredBild” in the Gear Mod Manager."
+        ]
+      }
+    },
+    {
+      "id": "bericht-version-gemischt",
+      "wo": "bericht",
+      "stufe": "warnung",
+      "rang": 56,
+      "je": "teil",
+      "muster": "^\\| (?<teil>Sacred-Bild|Sacred Gear) \\| (?<v>\\S+) \\(from .+?; (?<rest>.+)\\) \\|",
+      "beispiel": "| Sacred Gear | 0.32.2 (from SacredGear.dll; manager installed 0.31.1) |",
+      "quelle": "sacred-mod-manager src/SacredModManager.Core/App/BugReport.cs",
+      "de": {
+        "titel": "{teil}: Die Versionen passen nicht zusammen",
+        "was": "Die Datei sagt {v}, daneben steht aber: {rest}. Jemand hat von Hand Dateien ausgetauscht.",
+        "tun": [
+          "Installiere {teil} im Gear Mod Manager neu, damit alles aus einem Paket stammt."
+        ]
+      },
+      "en": {
+        "titel": "{teil}: the versions do not match",
+        "was": "The file says {v}, but next to it: {rest}. Someone replaced files by hand.",
+        "tun": [
+          "Install {teil} again in the Gear Mod Manager so that everything comes from one package."
+        ]
+      }
+    },
+    {
+      "id": "bericht-veraendert",
+      "wo": "bericht",
+      "stufe": "warnung",
+      "rang": 54,
+      "je": "mod",
+      "muster": "^\\| [^|]+ \\| (?:mod|plugin) \\| (?<name>[^|]+) \\| (?<mod>[^|]+) \\| [^|]+ \\| TOUCHED: (?<was>[^|]+) \\|",
+      "beispiel": "| 3 | mod | Loot filter | lootfilter | 0.3.5 | TOUCHED: 1 changed, 1 missing |",
+      "quelle": "sacred-mod-manager src/SacredModManager.Core/App/BugReport.cs",
+      "de": {
+        "titel": "Dateien von „{mod}“ wurden verändert",
+        "was": "Seit der Installation hat sich etwas geändert ({was}). Hast du das nicht selbst gemacht, ist die Installation beschädigt.",
+        "tun": [
+          "Installiere den Mod im Gear Mod Manager neu."
+        ]
+      },
+      "en": {
+        "titel": "Files of “{mod}” were changed",
+        "was": "Something changed since the install ({was}). If you did not do that yourself, the install is damaged.",
+        "tun": [
+          "Install the mod again in the Gear Mod Manager."
+        ]
+      }
+    },
+    {
+      "id": "harmlos-import",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^Patch: import \\S+ not found",
+      "beispiel": "Patch: import USER32.dll!GetKeyState not found",
+      "quelle": "sacred-bild src/core/patch.cpp",
+      "de": {
+        "titel": "„Patch: import … not found“",
+        "was": "Das Spiel benutzt diese Windows-Funktionen gar nicht. Gear fragt nur vorsorglich nach.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“Patch: import … not found”",
+        "was": "The game does not use these Windows functions at all. Gear only asks to be sure.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-reborn",
+      "wo": "bild",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^Signature ReBorn marker \\(only in ReBorn\\): 0 matches",
+      "beispiel": "Signature ReBorn marker (only in ReBorn): 0 matches",
+      "quelle": "sacred-bild src/core/sig.cpp",
+      "de": {
+        "titel": "„ReBorn marker: 0 matches“",
+        "was": "SacredBild prüft, ob du Sacred ReBorn spielst. Du tust es nicht. Das ist alles.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“ReBorn marker: 0 matches”",
+        "was": "SacredBild checks whether you play Sacred ReBorn. You do not. That is all.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-keyblock",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^KeyBlock: .*not imported",
+      "beispiel": "KeyBlock: GetAsyncKeyState hooked, GetKeyState not imported, GetKeyboardState hooked",
+      "quelle": "sacred-bild src/gear/ui/keyblock.cpp",
+      "de": {
+        "titel": "„KeyBlock: … not imported“",
+        "was": "Eine Tastaturabfrage, die Sacred nicht benutzt. Mod-Tasten gehen trotzdem.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“KeyBlock: … not imported”",
+        "was": "A keyboard function that Sacred does not use. Mod keys work anyway.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-rmlui",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^RmlUi warning: Could not get value from data variable",
+      "beispiel": "RmlUi warning: Could not get value from data variable 'mods[9].dim'.",
+      "quelle": "sacred-bild src/gear/ui/rml.cpp",
+      "de": {
+        "titel": "„RmlUi warning: Could not get value …“",
+        "was": "Das F11-Fenster fragt beim Aufbau kurz Werte ab, die es noch nicht gibt. Du siehst davon nichts.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“RmlUi warning: Could not get value …”",
+        "was": "While it opens, the F11 window briefly asks for values that do not exist yet. You will not notice.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-testlauf",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^mod \\S+: not in -gear-mods: skipped",
+      "beispiel": "mod achievements: not in -gear-mods: skipped",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "„not in -gear-mods: skipped“",
+        "was": "Das war ein Teststart, bei dem absichtlich nur bestimmte Mods geladen wurden.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“not in -gear-mods: skipped”",
+        "was": "This was a test start that loads only certain mods on purpose.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-mod-aus",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^mod (?<mod>\\S+) \\(mods\\\\.+\\) is disabled",
+      "beispiel": "mod npc-example (mods\\npc-example) is disabled",
+      "quelle": "sacred-bild src/gear/lua/kernel_mods.lua",
+      "de": {
+        "titel": "„mod … is disabled“",
+        "was": "Dieser Mod ist vom Autor her ausgeschaltet. Mit F11 kannst du ihn einschalten.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“mod … is disabled”",
+        "was": "The author ships this mod switched off. You can turn it on with F11.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-overlay-aus",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^Overlay: mod .+ is switched off: no file rules, saves untouched",
+      "beispiel": "Overlay: mod balance-editor is switched off: no file rules, saves untouched",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "„Overlay: mod … is switched off“",
+        "was": "Ein ausgeschalteter Mod ändert auch keine Spieldateien. Genau so soll es sein.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“Overlay: mod … is switched off”",
+        "was": "A mod that is off does not change game files either. Exactly as it should be.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-fremdsprache",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^Overlay: cannot read the game's (?<datei>\\S*global\\.res): the mods' records and texts for it are not used",
+      "beispiel": "Overlay: cannot read the game's scripts\\de\\global.res: the mods' records and texts for it are not used",
+      "quelle": "sacred-bild src/gear/overlay.cpp",
+      "de": {
+        "titel": "„cannot read the game's scripts\\…\\global.res“",
+        "was": "Ein Mod bringt Texte für eine Sprache mit, die in deinem Spiel nicht installiert ist. Die Texte deiner Sprache sind davon nicht betroffen.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“cannot read the game's scripts\\…\\global.res”",
+        "was": "A mod brings texts for a language that is not installed in your game. The texts of your language are not affected.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-sprachausgabe",
+      "wo": "bild",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^Language: no \\S*SOUND\\.\\w+\\.PAK, speech from ",
+      "beispiel": "Language: no .\\PAK\\SOUND.US.PAK, speech from .\\PAK\\SOUND.PAK",
+      "quelle": "sacred-bild src/bild/game/language.cpp",
+      "de": {
+        "titel": "„Language: no … SOUND.US.PAK“",
+        "was": "Es gibt keine zusätzliche Sprachausgabe, also nimmt das Spiel die normale Tondatei.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“Language: no … SOUND.US.PAK”",
+        "was": "There is no extra speech file, so the game uses the normal sound file.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-steam",
+      "wo": "bild",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^Wrapped exe",
+      "beispiel": "Wrapped exe (Steam): SacredBild starts when the game's own code runs",
+      "quelle": "sacred-bild src/bild/main.cpp",
+      "de": {
+        "titel": "„Wrapped exe (Steam)“",
+        "was": "Du spielst die Steam-Version. SacredBild wartet kurz, bis das Spiel ausgepackt ist.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“Wrapped exe (Steam)”",
+        "was": "You play the Steam version. SacredBild waits a moment until the game is unwrapped.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-hello",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^gear\\.net: no answer to HELLO",
+      "beispiel": "gear.net: no answer to HELLO: the custom message types stay off, the chat carrier is used",
+      "quelle": "sacred-bild src/gear/lua/kernel_net.lua",
+      "de": {
+        "titel": "„gear.net: no answer to HELLO“",
+        "was": "Der Spielserver kennt die Zusatznachrichten von Gear nicht. Das ist beim Originalserver normal.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“gear.net: no answer to HELLO”",
+        "was": "The game server does not know Gear’s extra messages. That is normal with the original server.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-anzeige",
+      "wo": "bild",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^Display mode \\S+ is not enumerated, using a synthetic mode",
+      "beispiel": "Display mode 3440x1440x32 is not enumerated, using a synthetic mode",
+      "quelle": "sacred-bild src/bild/display/resolution.cpp",
+      "de": {
+        "titel": "„Display mode … is not enumerated“",
+        "was": "Die Auflösung steht nicht in der Liste der Grafikkarte. SacredBild kommt damit zurecht.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“Display mode … is not enumerated”",
+        "was": "The resolution is not in the list of the graphics card. SacredBild copes with that.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-pipe",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^Pipe .+: no server yet, retrying",
+      "beispiel": "Pipe twitch: no server yet, retrying every 5 s",
+      "quelle": "sacred-bild src/gear/pipe.cpp",
+      "de": {
+        "titel": "„Pipe …: no server yet“",
+        "was": "Ein Mod wartet auf ein Begleitprogramm, zum Beispiel für Twitch. Ohne das Programm passiert einfach nichts.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“Pipe …: no server yet”",
+        "was": "A mod waits for a companion program, for example for Twitch. Without it nothing happens.",
+        "tun": []
+      }
+    },
+    {
+      "id": "harmlos-hotreload",
+      "wo": "gear",
+      "stufe": "harmlos",
+      "rang": 10,
+      "muster": "^RmlUi hot reload:",
+      "beispiel": "RmlUi hot reload: E:\\Games\\Sacred Gold\\mods\\my-mod\\ui\\main.rml",
+      "quelle": "sacred-bild src/gear/ui/rml.cpp",
+      "de": {
+        "titel": "„RmlUi hot reload“",
+        "was": "Jemand hat ein Mod-Fenster bei laufendem Spiel geändert. Das machen nur Mod-Bastler.",
+        "tun": []
+      },
+      "en": {
+        "titel": "“RmlUi hot reload”",
+        "was": "Someone changed a mod window while the game was running. Only mod makers do that.",
+        "tun": []
+      }
+    },
+    {
+      "id": "gear-veraltet",
+      "wo": "berechnet",
+      "stufe": "warnung",
+      "rang": 48,
+      "de": {
+        "titel": "Sacred Gear ist veraltet",
+        "was": "Du hast {v}, neuer ist {neu}. Seitdem wurden Fehler behoben, die vielleicht genau dein Problem sind.",
+        "tun": [
+          "Aktualisiere „Sacred Gear“ im Gear Mod Manager.",
+          "Sichere vorher deinen Ordner Save."
+        ]
+      },
+      "en": {
+        "titel": "Sacred Gear is out of date",
+        "was": "You have {v}, the newer one is {neu}. Bugs have been fixed since then, maybe exactly yours.",
+        "tun": [
+          "Update “Sacred Gear” in the Gear Mod Manager.",
+          "Back up your Save folder first."
+        ]
+      }
+    },
+    {
+      "id": "bild-veraltet",
+      "wo": "berechnet",
+      "stufe": "hinweis",
+      "rang": 46,
+      "de": {
+        "titel": "SacredBild ist veraltet",
+        "was": "Du hast {v}, neuer ist {neu}.",
+        "tun": [
+          "Aktualisiere „SacredBild“ im Gear Mod Manager."
+        ]
+      },
+      "en": {
+        "titel": "SacredBild is out of date",
+        "was": "You have {v}, the newer one is {neu}.",
+        "tun": [
+          "Update “SacredBild” in the Gear Mod Manager."
+        ]
+      }
+    },
+    {
+      "id": "mods-veraltet",
+      "wo": "berechnet",
+      "stufe": "hinweis",
+      "rang": 44,
+      "eins": {
+        "de": [
+          "1 Mod ist nicht aktuell",
+          "Für diesen Mod gibt es eine neuere Version: {liste}."
+        ],
+        "en": [
+          "1 mod is not up to date",
+          "There is a newer version of this mod: {liste}."
+        ]
+      },
+      "de": {
+        "titel": "{anzahl} Mods sind nicht aktuell",
+        "was": "Für diese Mods gibt es neuere Versionen: {liste}.",
+        "tun": [
+          "Im Gear Mod Manager alle Updates einspielen."
+        ]
+      },
+      "en": {
+        "titel": "{anzahl} mods are not up to date",
+        "was": "There are newer versions of these mods: {liste}.",
+        "tun": [
+          "Install all updates in the Gear Mod Manager."
+        ]
+      }
+    },
+    {
+      "id": "mod-braucht-gear",
+      "wo": "berechnet",
+      "stufe": "fehler",
+      "rang": 85,
+      "je": "mod",
+      "de": {
+        "titel": "„{mod}“ braucht ein neueres Sacred Gear",
+        "was": "Dieser Mod verlangt mindestens Gear {min}. Du hast {v}. Er startet vielleicht, macht dann aber Fehler.",
+        "tun": [
+          "Aktualisiere Sacred Gear."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” needs a newer Sacred Gear",
+        "was": "This mod asks for Gear {min} or later. You have {v}. It may start, but then makes errors.",
+        "tun": [
+          "Update Sacred Gear."
+        ]
+      }
+    },
+    {
+      "id": "taste-doppelt",
+      "wo": "berechnet",
+      "stufe": "warnung",
+      "rang": 43,
+      "je": "taste",
+      "de": {
+        "titel": "Taste {taste} ist doppelt vergeben",
+        "was": "Diese Mods hören beide darauf: {liste}. Ein Druck löst beide aus.",
+        "tun": [
+          "Gib einem davon im F11-Fenster unter „Keys“ eine andere Taste."
+        ]
+      },
+      "en": {
+        "titel": "Key {taste} is used twice",
+        "was": "These mods both listen to it: {liste}. One press triggers both.",
+        "tun": [
+          "Give one of them another key in the F11 window under “Keys”."
+        ]
+      }
+    },
+    {
+      "id": "bild-ohne-gear",
+      "wo": "berechnet",
+      "stufe": "hinweis",
+      "rang": 45,
+      "de": {
+        "titel": "SacredBild läuft, aber Sacred Gear fehlt",
+        "was": "SacredBild hat keine SacredGear.dll im Spielordner gefunden. Ohne sie gibt es keine Mods.",
+        "tun": [
+          "Willst du Mods, installiere „Sacred Gear“. SacredGear.dll gehört neben Sacred.exe."
+        ]
+      },
+      "en": {
+        "titel": "SacredBild runs, but Sacred Gear is missing",
+        "was": "SacredBild found no SacredGear.dll in the game folder. Without it there are no mods.",
+        "tun": [
+          "If you want mods, install “Sacred Gear”. SacredGear.dll belongs next to Sacred.exe."
+        ]
+      }
+    },
+    {
+      "id": "mod-nicht-gefunden",
+      "wo": "berechnet",
+      "stufe": "warnung",
+      "rang": 65,
+      "je": "mod",
+      "de": {
+        "titel": "„{mod}“ ist eingeschaltet, aber Gear findet ihn nicht",
+        "was": "In deiner Mod-Liste steht er auf „an“. Im Log taucht er nicht auf. Meist liegt der Ordner eine Ebene zu tief.",
+        "tun": [
+          "Richtig ist mods\\{mod}\\mod.lua. Falsch ist mods\\{mod}\\{mod}\\mod.lua.",
+          "Hast du den Mod gelöscht, kannst du das ignorieren."
+        ]
+      },
+      "en": {
+        "titel": "“{mod}” is turned on, but Gear cannot find it",
+        "was": "Your mod list says “on”, but it does not show up in the log. Usually the folder sits one level too deep.",
+        "tun": [
+          "Right is mods\\{mod}\\mod.lua. Wrong is mods\\{mod}\\{mod}\\mod.lua.",
+          "If you deleted the mod, you can ignore this."
+        ]
+      }
+    },
+    {
+      "id": "log-bricht-ab",
+      "wo": "berechnet",
+      "stufe": "hinweis",
+      "rang": 35,
+      "de": {
+        "titel": "Das Log hört mittendrin auf",
+        "was": "Beim normalen Beenden schreibt SacredBild am Schluss „Unloading“. Das fehlt hier. Entweder lief das Spiel noch, als du die Datei geholt hast, oder es wurde hart beendet.",
+        "tun": [
+          "Lief es noch: Beende das Spiel und lade die Datei neu.",
+          "Ist es eingefroren, schreib in den Fehlerbericht, was du gerade gemacht hast."
+        ]
+      },
+      "en": {
+        "titel": "The log stops in the middle",
+        "was": "When the game quits normally, SacredBild writes “Unloading” at the end. That is missing here. Either the game was still running when you took the file, or it was ended the hard way.",
+        "tun": [
+          "If it was still running, quit the game and load the file again.",
+          "If it froze, write in the bug report what you were doing at that moment."
+        ]
+      }
+    },
+    {
+      "id": "modliste-unlesbar",
+      "wo": "berechnet",
+      "stufe": "fehler",
+      "rang": 82,
+      "gruppe": "modliste",
+      "de": {
+        "titel": "Deine Mod-Liste ist beschädigt",
+        "was": "gear_mods.json ist leer oder bricht mittendrin ab. Beim nächsten Start setzt Gear die Liste zurück: An, aus, Einstellungen und Tasten sind dann wieder wie am Anfang.",
+        "tun": [
+          "Hast du eine ältere gear_mods.json gesichert, kopier sie zurück in den Ordner mods.",
+          "Sonst starte das Spiel und stell deine Mods mit F11 neu ein."
+        ]
+      },
+      "en": {
+        "titel": "Your mod list is damaged",
+        "was": "gear_mods.json is empty or stops in the middle. At the next start Gear resets the list: on, off, settings and keys are then as they were at the beginning.",
+        "tun": [
+          "If you saved an older gear_mods.json, copy it back to the mods folder.",
+          "Otherwise start the game and set up your mods again with F11."
+        ]
+      }
+    },
+    {
+      "id": "keine-mods",
+      "wo": "berechnet",
+      "stufe": "hinweis",
+      "rang": 33,
+      "de": {
+        "titel": "Es ist kein Mod aktiv",
+        "was": "Gear läuft, aber alle Mods sind aus oder es ist keiner installiert.",
+        "tun": [
+          "Drück im Spiel F11 und schalte ein, was du haben willst."
+        ]
+      },
+      "en": {
+        "titel": "No mod is active",
+        "was": "Gear runs, but all mods are off or none is installed.",
+        "tun": [
+          "Press F11 in the game and turn on what you want."
+        ]
+      }
+    },
+    {
+      "id": "teststart",
+      "wo": "berechnet",
+      "stufe": "harmlos",
+      "rang": 12,
+      "de": {
+        "titel": "Das war ein automatischer Testlauf",
+        "was": "Das Spiel wurde mit -gear-auto gestartet, zum Beispiel von einem Mod-Entwickler. Vorzeitiges Ende ist dabei normal.",
+        "tun": []
+      },
+      "en": {
+        "titel": "This was an automatic test run",
+        "was": "The game was started with -gear-auto, for example by a mod developer. An early end is normal then.",
+        "tun": []
+      }
+    }
+  ]
+}

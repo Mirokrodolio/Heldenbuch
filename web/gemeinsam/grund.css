@@ -1,0 +1,243 @@
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-weight: 400;
+  font-display: swap;
+  src: url({{schrift:AlegreyaSans-Regular}}) format('woff2');
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-weight: 500;
+  font-display: swap;
+  src: url({{schrift:AlegreyaSans-Medium}}) format('woff2');
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-weight: 700;
+  font-display: swap;
+  src: url({{schrift:AlegreyaSans-Bold}}) format('woff2');
+}
+@font-face {
+  font-family: Almendra;
+  unicode-range: U+0-2F, U+3A-FFFF;
+  font-weight: 400;
+  font-display: swap;
+  src: url({{schrift:Almendra-Regular}}) format('woff2');
+}
+@font-face {
+  font-family: Almendra;
+  unicode-range: U+0-2F, U+3A-FFFF;
+  font-weight: 700;
+  font-display: swap;
+  src: url({{schrift:Almendra-Bold}}) format('woff2');
+}
+:root {
+  color-scheme: dark;
+  --bg: #061719;
+  --pan: #0c2629;
+  --deep: #03100f;
+  --line: #23514f;
+  --ink: #e9f1ec;
+  --dim: #a3c1bb;
+  --teal: #3fd0c0;
+  --red: #d9452f;
+  --rot-hell: #ffab97;
+  --gold: #e8b765;
+  --gruen: #8fe0a6;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    17px/1.55 'Alegreya Sans',
+    'Segoe UI',
+    sans-serif;
+  font-variant-numeric: lining-nums;
+  overflow-x: clip;
+}
+h1,
+h2,
+h3,
+.f {
+  font-family: Almendra, 'Alegreya Sans', Georgia, serif;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(38px, 6vw, 60px);
+  margin: 0 0 14px;
+}
+h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin: 0 0 10px;
+}
+h3 {
+  font-size: 25px;
+  margin: 0 0 8px;
+}
+p {
+  margin: 0 0 12px;
+  max-width: 68ch;
+}
+a {
+  color: var(--teal);
+}
+.w {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+section {
+  padding: 56px 0;
+}
+.dim {
+  color: var(--dim);
+}
+.band {
+  background: var(--pan);
+}
+button,
+.knopf {
+  font:
+    500 16px/1.1 'Alegreya Sans',
+    'Segoe UI',
+    sans-serif;
+  min-height: 44px;
+  padding: 0 18px;
+  color: var(--ink);
+  background: var(--deep);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+}
+button:hover,
+.knopf:hover {
+  border-color: var(--teal);
+}
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+button[aria-pressed='true'] {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #042321;
+  font-weight: 700;
+}
+.haupt {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+  font-weight: 700;
+}
+.haupt:hover {
+  border-color: var(--ink);
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+  border-color: var(--line);
+}
+input,
+select,
+textarea {
+  font:
+    16px/1.45 'Alegreya Sans',
+    'Segoe UI',
+    sans-serif;
+  color: var(--ink);
+  background: var(--deep);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  min-height: 44px;
+  padding: 8px 12px;
+  width: 100%;
+}
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: var(--teal);
+}
+button,
+.knopf,
+input,
+select,
+textarea {
+  font-variant-numeric: lining-nums;
+}
+::placeholder {
+  color: #7fa19b;
+  opacity: 1;
+}
+code,
+pre,
+.mono {
+  font:
+    14px/1.5 Consolas,
+    'Cascadia Mono',
+    monospace;
+  overflow-wrap: anywhere;
+}
+summary {
+  cursor: pointer;
+}
+summary::marker {
+  color: var(--teal);
+}
+.sprache {
+  display: flex;
+  gap: 0;
+}
+.sprache button {
+  min-height: 44px;
+  min-width: 52px;
+  padding: 0 12px;
+}
+.sprache button:first-child {
+  border-radius: 4px 0 0 4px;
+  border-right: 0;
+}
+.sprache button:last-child {
+  border-radius: 0 4px 4px 0;
+}
+[hidden] {
+  display: none !important;
+}
+.nur-leser {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  section {
+    padding: 42px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

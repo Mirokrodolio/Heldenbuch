@@ -1,0 +1,35 @@
+{
+  "mod": "spawn-rate", "version": "1.1.2", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["ff07cc4e65d6e50eea9d7376e11ee28077db2f561ba36b7ee1af32b47c63c436"],
+      "code": [
+        {"suche": "tostring(gear.game.config('LANGUAGE') or 'EN'):lower()", "ersetze": "'de'"}
+      ],
+      "texte": [
+        {"k": "a9dbae84be0f", "en": "Jede feindliche Kreatu..", "de": "Jede feindliche Kreatur in deiner Nähe bringt weitere ihrer Art mit: Bei 10x erscheinen neun zusätzliche um sie herum. Das gilt für Kreaturen, die das Spiel erzeugt (Gebiete, die sich bei deiner Ankunft füllen, Wellen aus Skripten), und, wenn „Schon vorhandene Kreaturen“ an ist, auch für die aus einem Spielstand oder einem schon besuchten Gebiet: Jede Kreatur wird einmal vervielfacht, wenn der Mod sie zum ersten Mal sieht, ein geladener Spielstand nicht noch einmal. Zusätzliche Kreaturen kommen nicht in den Spielstand; nach dem Laden entstehen die noch lebenden neu neben ihrem Original. Die nächsten Kreaturen kommen zuerst. Vervielfacht werden nur Kreaturen, die deinem Helden feindlich sind (keine Kaninchen, Tauben, Vögel und andere harmlose Tiere). Zusätzliche Kreaturen werden nicht noch einmal vervielfacht. Sind sie in deiner Nähe, greifen sie dich an, so wie dich auch die Kreaturen des Spiels bemerken würden. Ein höherer Wert bedeutet eine vollere Welt und mehr Kämpfe, aber auch mehr Rechenarbeit: Die Schutzwerte unten halten die Bildrate oben.", "wo": ["how="]},
+        {"k": "cb651da617fb", "en": "Die Rate ist 1x: Die M..", "de": "Der Wert ist 1x: Der Mod tut nichts.", "wo": ["off="]},
+        {"k": "f375a58026b7", "en": "Im Netzwerkspiel nicht..", "de": "Netzwerkspiel: Jeder Rechner vervielfacht die Kreaturen, die er selbst berechnet. Der Mod muss also auf allen laufen (der Host hat die meisten Kreaturen).", "wo": ["net="]},
+        {"k": "1a3e1e452c74", "en": "Spawn-Rate jetzt", "de": "Gegnermenge jetzt", "wo": ["rows{}"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["ee1e4a679772b782b1f184cdee1c97a40e7099ea350ce18fda36b00f9659877c"],
+      "texte": [
+        {"k": "0157029257cf", "en": "Spawn rate", "de": "Gegnermenge", "wo": ["name="]},
+        {"k": "39f67f5929c9", "en": "Multiplies the creatur..", "de": "Vervielfacht die Kreaturen, die das Spiel erscheinen lässt, von 1x (wie im Original) bis 100x. Jede feindliche Kreatur in deiner Nähe, ob neu oder schon da, bringt weitere ihrer Art mit. Geht auch in Netzwerkspielen (LAN, offenes Internet), wenn jeder Spieler den Mod hat: Jeder Rechner vervielfacht die Kreaturen, die er berechnet. Schutzwerte halten die Bildrate oben.", "wo": ["description="]},
+        {"k": "051dcccf4cb5", "en": "Spawn rate (x)", "de": "Gegnermenge (x)", "wo": ["label="]},
+        {"k": "e2a6ff2c78fd", "en": "How many", "de": "Wie viele", "wo": ["section="]},
+        {"k": "215c34eb5c23", "en": "1 is the game as it is..", "de": "1 ist das Spiel, wie es ist. 10 heißt: zehn Kreaturen, wo das Spiel eine setzt; neun weitere derselben Art erscheinen daneben. Gilt für Kreaturen, die deinem Helden feindlich sind; im Netzwerkspiel vervielfacht jeder Rechner, was er berechnet", "wo": ["tooltip="]},
+        {"k": "1d32fa77846b", "en": "Creatures already there", "de": "Schon vorhandene Kreaturen", "wo": ["label="]},
+        {"k": "7a1ad3ada751", "en": "On: the hostile creatu..", "de": "An: Auch feindliche Kreaturen aus einem Spielstand oder einem schon besuchten Gebiet werden vervielfacht, jede einmal (das Spiel erzeugt sie nicht neu, es liest sie). Aus: nur, was beim Spielen neu erscheint (neue Gebiete, Wellen aus Skripten)", "wo": ["tooltip="]},
+        {"k": "efe4af83e908", "en": "Most extra creatures a..", "de": "Höchstens so viele zusätzliche zugleich", "wo": ["label="]},
+        {"k": "965f30ac4467", "en": "Safeguards", "de": "Schutzwerte", "wo": ["section="]},
+        {"k": "9b04cccbb063", "en": "The extra creatures al..", "de": "Mehr zusätzliche Kreaturen leben nie gleichzeitig (0 = keine Grenze, nicht empfohlen). Sterben oder verschwinden welche, ist wieder Platz für neue", "wo": ["tooltip="]},
+        {"k": "36028da46563", "en": "Extra creatures per fr..", "de": "Zusätzliche Kreaturen je Bild", "wo": ["label="]},
+        {"k": "81f9acc1e911", "en": "How many extra creatur..", "de": "So viele zusätzliche Kreaturen entstehen höchstens in einem Bild. Der Rest wartet, damit das Spiel in einem vollen Gebiet nicht stockt. Bei niedriger Bildrate macht der Mod weniger", "wo": ["tooltip="]}
+      ]
+    }
+  }
+}

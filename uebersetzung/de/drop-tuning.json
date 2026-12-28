@@ -1,0 +1,73 @@
+{
+  "mod": "drop-tuning", "version": "1.4.0", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["9fc19df33150577a5d1e69823b43c0aadd5c450887021ea1ac9cf24225a3e33c"],
+      "texte": [
+        {"k": "32006403741a", "en": "The rarity table is no..", "de": "Die Tabelle der Seltenheit ist noch nicht geladen (starte ein Spiel).", "wo": ["line#0"]},
+        {"k": "1b2c08a8733d", "en": "Quality", "de": "Qualität", "wo": ["row#0"]},
+        {"k": "49145d608f98", "en": "Weight (game)", "de": "Gewicht (Spiel)", "wo": ["row#1"]},
+        {"k": "c405fa248f56", "en": "Weight now", "de": "Gewicht jetzt", "wo": ["row#2"]},
+        {"k": "9ede9465b942", "en": "Icon Set at level %d: ..", "de": "Icon-Set auf Stufe %d: %.3f%% der gefallenen Ausrüstung wird ein Teil davon", "wo": ["line#0"]},
+        {"k": "8b9856be2c1f", "en": "about one piece in %d ..", "de": "etwa ein Teil auf %d Ausrüstungsstücke (ein bestimmtes Teil: eins auf %d)", "wo": ["line#0"]},
+        {"k": "910c07d9a61a", "en": "The game alone: set we..", "de": "Das Spiel allein: Set-Gewicht 9 (x10 von 10000), 60% gehen den Set-Weg, dann eins von bis zu 65 Sets: rund 0,01% oder weniger", "wo": ["line#0"]},
+        {"k": "9c9cafad9834", "en": "X-MAS set (%s) at leve..", "de": "X-MAS-Set (%s) auf Stufe %d: %.3f%% der gefallenen Ausrüstung wird ein Teil davon, etwa eins auf %d (ein bestimmtes Teil: eins auf %d)", "wo": ["line#0"]},
+        {"k": "6c2fb55644ec", "en": "X-MAS set: there is no..", "de": "X-MAS-Set: Für die Klasse %s gibt es kein Set", "wo": ["line#0"]},
+        {"k": "9f806554b2ad", "en": "X-MAS set: off (give i..", "de": "X-MAS-Set: aus (gib ihm ein Gewicht, damit Kreaturen Teile des X-MAS-Sets deiner Klasse fallen lassen)", "wo": ["line#0"]},
+        {"k": "13479998e17d", "en": "The game alone: the X-..", "de": "Das Spiel allein: In einem Test mit 823 gefallenen Set-Teilen kam nie ein X-MAS-Teil vor (und das Spiel fragt dafür kein Datum ab), die Chance liegt also bei etwa 0%", "wo": ["line#0"]},
+        {"k": "88decf0f122d", "en": "Carried gear: %d%% cha..", "de": "Getragene Ausrüstung: %d%% Chance (%s); %d Stücke bei sterbenden Kreaturen gesehen, %d gefallen", "wo": ["line#0"]},
+        {"k": "0efa1a699de2", "en": "all equipment", "de": "alle Ausrüstung", "wo": ["format#1andor"]},
+        {"k": "841807accdc8", "en": "set and unique items", "de": "nur Set und einzigartig", "wo": ["format#1or"]},
+        {"k": "60ffe2401b0e", "en": "Carried gear: off (giv..", "de": "Getragene Ausrüstung: aus (gib ihr eine Chance, damit Kreaturen fallen lassen, was du ihnen sonst nur durch Entwaffnen abnimmst)", "wo": ["line#0"]},
+        {"k": "6206ae4384ae", "en": "Loot rolls %d (%d auth..", "de": "Beutewürfe %d (%d vorgegeben), Ausrüstung gewählt %d, Seltenheit gewürfelt %d", "wo": ["line#0"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["2f7bb101390ed53e8d1fa6e2901b19c490bb6c4954e1ef320f74266c36739d65"],
+      "texte": [
+        {"k": "0c9bd53f7903", "en": "Drop tuning", "de": "Beute anpassen", "wo": ["name="]},
+        {"k": "e302da26e64f", "en": "Makes creature drops m..", "de": "Macht Beute häufiger oder seltener, verschiebt die Seltenheit der Ausrüstung, kann die Zufallszahlen des Spiels gegen faire tauschen, kann Teile des Icon-Sets und des X-MAS-Sets deiner Klasse auf jeder Stufe fallen lassen und kann Kreaturen die Ausrüstung fallen lassen, die du ihnen sonst nur mit der Fertigkeit Entwaffnen abnehmen könntest.", "wo": ["description="]},
+        {"k": "6a0a4f1771ca", "en": "Drop chance (x)", "de": "Beutechance (x)", "wo": ["label="]},
+        {"k": "7710cdf12996", "en": "How often", "de": "Wie oft", "wo": ["section="]},
+        {"k": "fb0a61fcd962", "en": "1 is the game as it is..", "de": "1 ist das Spiel, wie es ist, 2 verdoppelt die Chance bei jedem Beutewurf von Kreaturen, 0 schaltet zufällige Beute ab", "wo": ["tooltip="]},
+        {"k": "38bffead3d8f", "en": "Effect of magic find (x)", "de": "Wirkung von „Besondere Gegenstände finden“ (x)", "wo": ["label="]},
+        {"k": "ca76a3acde14", "en": "How strongly the rarit..", "de": "Wie stark der Bonus auf Seltenheit (deiner und der einer Kreatur) die Chance auf seltenere Ausrüstung erhöht", "wo": ["tooltip="]},
+        {"k": "8c3794abe2d0", "en": "Set and unique drops (x)", "de": "Set und einzigartig (x)", "wo": ["label="]},
+        {"k": "04e9d3a977ef", "en": "Rarity weights", "de": "Gewicht der Seltenheit", "wo": ["section="]},
+        {"k": "b61e90c632ba", "en": "The two rows of the ra..", "de": "Die beiden Zeilen der Seltenheitstabelle, die zu Set- und einzigartigen Gegenständen führen", "wo": ["tooltip="]},
+        {"k": "e952093f013f", "en": "Qualities 1 to 4 (x)", "de": "Qualität 1 bis 4 (x)", "wo": ["label="]},
+        {"k": "a675dbc4f577", "en": "Qualities 5 to 9 (x)", "de": "Qualität 5 bis 9 (x)", "wo": ["label="]},
+        {"k": "802cfe983730", "en": "Qualities 10 to 14 (x)", "de": "Qualität 10 bis 14 (x)", "wo": ["label="]},
+        {"k": "24430ce268e7", "en": "The rarest tiers: the ..", "de": "Die seltensten Stufen: die Chance auf die besten Gegenstände", "wo": ["tooltip="]},
+        {"k": "fba17add91ec", "en": "Random numbers", "de": "Zufallszahlen", "wo": ["label="]},
+        {"k": "64afedc44de8", "en": "Randomness", "de": "Zufall", "wo": ["section="]},
+        {"k": "ade96231d4d4", "en": "The game's own", "de": "Die des Spiels", "wo": ["label="]},
+        {"k": "1be3ae4508fb", "en": "Fair (no modulo bias)", "de": "Faire (gleichmäßig)", "wo": ["label="]},
+        {"k": "e5e96f78a369", "en": "Fair, same drops every..", "de": "Faire, immer gleich", "wo": ["label="]},
+        {"k": "24605cb81bb7", "en": "The game's rarity roll..", "de": "Der Seltenheitswurf des Spiels bevorzugt den Anfang seines Bereichs; der faire Zufall tut das nicht", "wo": ["tooltip="]},
+        {"k": "367ef06b8fbf", "en": "Seed", "de": "Startzahl", "wo": ["label="]},
+        {"k": "1c99e402be39", "en": "Used by \"Fair, same dr..", "de": "Für „Faire, immer gleich“: jedes Mal dieselbe Beute", "wo": ["tooltip="]},
+        {"k": "3d8c186bf272", "en": "Carried gear: chance (%)", "de": "Getragene Ausrüstung: Chance (%)", "wo": ["label="]},
+        {"k": "d420ead1b724", "en": "Carried gear", "de": "Getragene Ausrüstung", "wo": ["section="]},
+        {"k": "c39f1f4de6b0", "en": "Creatures carry the it..", "de": "Kreaturen tragen die Stücke, die ihnen die Fertigkeit Entwaffnen abnimmt (Khrags Rüstung, das X-MAS-Schwert, Schilde der Eiselfen ...). Das ist die Chance, dass jedes solche Stück beim Tod der Kreatur fällt; du brauchst die Fertigkeit dann nicht. 0 = aus, wie im Original. Nur im Einzelspieler (der Spielserver kann die Stücke nicht erzeugen)", "wo": ["tooltip="]},
+        {"k": "96e876e3edfe", "en": "Carried gear: which it..", "de": "Getragene Ausrüstung: welche Stücke", "wo": ["label="]},
+        {"k": "faf9a666b534", "en": "Set and unique items", "de": "Nur Set und einzigartig", "wo": ["label="]},
+        {"k": "b79c25a2b82c", "en": "All equipment", "de": "Alle Ausrüstung", "wo": ["label="]},
+        {"k": "0ba85db5c3b1", "en": "Only the special items..", "de": "Nur die besonderen Stücke oder auch die einfachen Waffen und Rüstungen von Orks, Goblins und Ähnlichen. Es fällt ein neues Stück derselben Art neben den Leichnam, wie beim Entwaffnen: mit eigener fester Stufe und niedrigster Qualität, nicht mit der Stufe der Kreatur", "wo": ["tooltip="]},
+        {"k": "10944f467d2d", "en": "Icon Set weight (of 10..", "de": "Icon-Set: Gewicht (von 10000 Stücken)", "wo": ["label="]},
+        {"k": "2d4a58ff906d", "en": "Icon Set", "de": "Icon-Set", "wo": ["section="]},
+        {"k": "b36c8a0ad871", "en": "The six Icon Set piece..", "de": "Die sechs Teile des Icon-Sets (Flammenfüße) sind Set-Gegenstände der Stufe 1, die auf höheren Stufen fast nie fallen. Von 10000 zufälligen Ausrüstungsstücken einer Kreatur werden so viele zu einem davon (10 = 0,1%; 0 = aus, wie im Original). Der Reiter „Mehr“ zeigt den Anteil auf der Stufe deines Helden", "wo": ["tooltip="]},
+        {"k": "9471cf8aaf68", "en": "Icon Set: lowest creat..", "de": "Icon-Set: niedrigste Stufe der Kreatur", "wo": ["label="]},
+        {"k": "550b61776cdc", "en": "Creatures below this l..", "de": "Kreaturen unter dieser Stufe lassen durch diese Einstellung nie ein Teil fallen", "wo": ["tooltip="]},
+        {"k": "f66c4eef4465", "en": "Icon Set: extra weight..", "de": "Icon-Set: Zusatzgewicht je Stufe", "wo": ["label="]},
+        {"k": "a81382857625", "en": "Added to the weight fo..", "de": "Kommt für jede Stufe der Kreatur über der niedrigsten Stufe zum Gewicht dazu", "wo": ["tooltip="]},
+        {"k": "58e1350e2681", "en": "X-MAS set weight (of 1..", "de": "X-MAS-Set: Gewicht (von 10000 Stücken)", "wo": ["label="]},
+        {"k": "f0719d4fc610", "en": "X-MAS set", "de": "X-MAS-Set", "wo": ["section="]},
+        {"k": "8c228fa95f8f", "en": "The X-MAS set of your ..", "de": "Das X-MAS-Set der Klasse deines Helden (Seraphim, Gladiator, Kampfmagier, Dunkelelf, Waldelfin, Vampirin) lässt das Spiel nie von selbst fallen, zu keiner Jahreszeit (es fragt kein Datum ab). Von 10000 zufälligen Ausrüstungsstücken einer Kreatur werden so viele zu einem seiner Teile (10 = 0,1%; 0 = aus, wie im Original). Der Reiter „Mehr“ zeigt den Anteil auf der Stufe deines Helden", "wo": ["tooltip="]},
+        {"k": "38aa6538c85c", "en": "X-MAS set: lowest crea..", "de": "X-MAS-Set: niedrigste Stufe der Kreatur", "wo": ["label="]},
+        {"k": "938209774384", "en": "X-MAS set: extra weigh..", "de": "X-MAS-Set: Zusatzgewicht je Stufe", "wo": ["label="]}
+      ]
+    }
+  }
+}

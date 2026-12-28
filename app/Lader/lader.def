@@ -1,0 +1,24 @@
+LIBRARY ddraw
+EXPORTS
+    AcquireDDThreadLock = Eingang0
+    CompleteCreateSysmemSurface = Eingang1
+    D3DParseUnknownCommand = Eingang2
+    DDGetAttachedSurfaceLcl = Eingang3
+    DDInternalLock = Eingang4
+    DDInternalUnlock = Eingang5
+    DSoundHelp = Eingang6
+    DirectDrawCreate = Eingang7
+    DirectDrawCreateClipper = Eingang8
+    DirectDrawCreateEx = Eingang9
+    DirectDrawEnumerateA = Eingang10
+    DirectDrawEnumerateExA = Eingang11
+    DirectDrawEnumerateExW = Eingang12
+    DirectDrawEnumerateW = Eingang13
+    DllCanUnloadNow = Eingang14 PRIVATE
+    DllGetClassObject = Eingang15 PRIVATE
+    GetDDSurfaceLocal = Eingang16
+    GetOLEThunkData = Eingang17
+    GetSurfaceFromDC = Eingang18
+    RegisterSpecialCase = Eingang19
+    ReleaseDDThreadLock = Eingang20
+    SetAppCompatData = Eingang21

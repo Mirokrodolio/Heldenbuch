@@ -1,0 +1,277 @@
+{
+  "mod": "bounty", "version": "0.6.1", "sprache": "de",
+  "gleich": ["01c97f863266", "03494afd4248", "087d65aa90ed", "0fe34f4b8505", "102359cae2ca", "10813088a0d7", "1b4fd9f1cceb", "2738b9fe6f9c", "3acd4f53ea45", "3bd019c69d29", "3fbf0de21a97", "47124ce7a622", "4ddb3e96801a", "4f56ebdfe961", "5835ea24d8d4", "5c42b72e02f4", "5d28a90f4498", "5d502c48bd1d", "60d40d9b2a83", "6249df4367d0", "649155205792", "721152d9d7ea", "7f787ee659ac", "821dc67d1e8b", "82be0dbfa3e0", "8dda3fe0abd7", "92d74f9e6835", "945888aba85f", "a41aa3193e45", "a53a4fd396df", "a72ca85f6a52", "a9f3a90887ac", "b5f90a96e680", "bb424f934552", "bb69bb715580", "cb27eb21fd98", "dc020aa5c19f", "debda1577517", "dfb02ca9363b", "e465110b2bcb"],
+  "dateien": {
+    "bounty-rows.lua": {
+      "sha256": ["5156fa0044fba334f99189fb80a5eb420a716e9293822cc9d9ce37a6de7189cd"],
+      "texte": [
+        {"k": "2170037d990c", "en": " (level ", "de": " (Stufe ", "wo": ["text#0.."]},
+        {"k": "bcbc793322d3", "en": "Reward: ", "de": "Belohnung: ", "wo": ["reward=.."]}
+      ]
+    },
+    "creatures.lua": {
+      "sha256": ["5c4876089c2bca591a4d7caa610663d88effaa8bc09aa4d12cf22b6ff1bde35a"],
+      "texte": [
+        {"k": "72514f1ca1c6", "en": "Orcs", "de": "Orks", "wo": ["label="]},
+        {"k": "a5bb60663911", "en": "Undead", "de": "Untote", "wo": ["label="]},
+        {"k": "cb61a2042c86", "en": "Spiders", "de": "Spinnen", "wo": ["label="]},
+        {"k": "192e17d9d6a5", "en": "Thieves and pirates", "de": "Diebe und Piraten", "wo": ["label="]},
+        {"k": "31b84ed8b609", "en": "Wolves, bears and boars", "de": "Wölfe, Bären und Keiler", "wo": ["label="]},
+        {"k": "9173ef2e581a", "en": "Trolls and ogres", "de": "Trolle und Oger", "wo": ["label="]},
+        {"k": "12b8b68cac89", "en": "Demons and golems", "de": "Dämonen und Golems", "wo": ["label="]},
+        {"k": "d56cb32034fe", "en": "Dragons", "de": "Drachen", "wo": ["label="]},
+        {"k": "748d2430050c", "en": "Scorpions and snakes", "de": "Skorpione und Schlangen", "wo": ["label="]},
+        {"k": "77d340c2993d", "en": "+ Add a creature...", "de": "+ Kreatur hinzufügen ...", "wo": ["entries{}"]},
+        {"k": "211d03a9c0eb", "en": "[Group] ", "de": "[Gruppe] ", "wo": ["[]=.."]},
+        {"k": "965b516df3ba", "en": "Nothing matches", "de": "Nichts gefunden", "wo": ["[]="]},
+        {"k": "88c910268161", "en": "type ", "de": "Art ", "wo": ["#0.."]}
+      ]
+    },
+    "customs.lua": {
+      "sha256": ["e47da3325fd526ed2a12fb939c8eac91305688d1fc7a99a1759f7f3c37eca8a2"],
+      "texte": [
+        {"k": "5c7923185f70", "en": "any monster", "de": "Monster aller Art", "wo": ["what=or"]},
+        {"k": "d142ef4190e3", "en": " gold", "de": " Gold", "wo": ["[]=.."]},
+        {"k": "45a2383273cb", "en": " chosen items", "de": " gewählte Gegenstände", "wo": ["[]#0.."]},
+        {"k": "aa21ab00213d", "en": "class loot", "de": "Beute für die Klasse", "wo": ["[]=andor"]},
+        {"k": "886d18c3a5e7", "en": "random loot", "de": "zufällige Beute", "wo": ["[]=or"]},
+        {"k": "409a14887e09", "en": "glory", "de": "Ruhm", "wo": ["format#2or"]}
+      ]
+    },
+    "editor.lua": {
+      "sha256": ["0d95c120ba0f886d7c2cdb183a9680f70ac0bb1b61640e743cfae4f8d1f67ff2"],
+      "texte": [
+        {"k": "beaca4c077f5", "en": "No item", "de": "Kein Gegenstand", "wo": ["ITEM_MODES{}"]},
+        {"k": "b0497b76ed74", "en": "Random item", "de": "Zufälliger Gegenstand", "wo": ["ITEM_MODES{}"]},
+        {"k": "f485fd320915", "en": "Random item for my class", "de": "Zufällig für meine Klasse", "wo": ["ITEM_MODES{}"]},
+        {"k": "9bce4affce6a", "en": "Chosen items", "de": "Ausgewählte Gegenstände", "wo": ["ITEM_MODES{}"]},
+        {"k": "c939327ca16d", "en": "Good", "de": "Gut", "wo": ["TIERS{}"]},
+        {"k": "291d2a97565f", "en": "Rare", "de": "Selten", "wo": ["TIERS{}"]},
+        {"k": "c47d21c643c0", "en": "Best", "de": "Am besten", "wo": ["TIERS{}"]},
+        {"k": "4c29eee8fd05", "en": "My bounty", "de": "Mein Kopfgeld", "wo": ["title="]},
+        {"k": "5cbe624a420d", "en": "Drops one of: ", "de": "Eins davon fällt: ", "wo": ["items_line#0.."]},
+        {"k": "e4608b66da46", "en": "No item chosen yet: se..", "de": "Noch kein Gegenstand gewählt: suchen und „Hinzufügen“ drücken.", "wo": ["items_line=or"]},
+        {"k": "5de8fbf78a93", "en": "auto: ready in ", "de": "von selbst: bereit in ", "wo": ["[]#0.."]},
+        {"k": "1680470009bf", "en": "auto: ", "de": "von selbst: ", "wo": ["[]#0.."]},
+        {"k": "f283bba8d114", "en": " kills", "de": " Siege", "wo": ["[]#0.."]},
+        {"k": "42c6418d72d5", "en": "running %d/%d", "de": "läuft %d/%d", "wo": ["[]#0"]},
+        {"k": "cae7d57bc067", "en": "Stop", "de": "Beenden", "wo": ["go=andor"]},
+        {"k": "e4bb9f1ece9a", "en": "Start", "de": "Starten", "wo": ["go=or"]},
+        {"k": "a090949f8199", "en": "Find an item", "de": "Gegenstand suchen", "wo": ["title="]},
+        {"k": "b5c120b316c2", "en": "Saved", "de": "Gespeichert", "wo": ["text="]}
+      ]
+    },
+    "localboard.lua": {
+      "sha256": ["a241823157de44415a104139684cf0a7e6bda5d4b618f0ebc1f310752d744341"],
+      "code": [
+        {"suche": "parts[#parts + 1] = w end", "ersetze": "parts[#parts + 1] = ({orc = 'Orks', skeleton = 'Skelette', zombie = 'Zombies', mummy = 'Mumien', ghost = 'Geister', spider = 'Spinnen', thief = 'Diebe', pirate = 'Piraten', wolf = 'Wölfe', bear = 'Bären', boar = 'Keiler', troll = 'Trolle', ogre = 'Oger', minotaur = 'Minotauren', demon = 'Dämonen', gargoyle = 'Gargoyles', golem = 'Golems', dragon = 'Drachen', scorpion = 'Skorpione', snake = 'Schlangen'})[w] or w end"},
+        {"suche": "return 'Defeat ' .. b.target .. ' ' .. (what ~= '' and what .. ' ' or '') .. 'creatures'", "ersetze": "return 'Besiege ' .. b.target .. ' Kreaturen' .. (what ~= '' and ': ' .. what or '')"}
+      ],
+      "texte": [
+        {"k": "6581acdc4902", "en": "Orc slayer", "de": "Orkschlächter", "wo": ["title="]},
+        {"k": "6add38ad655b", "en": "Grave watch", "de": "Grabwache", "wo": ["title="]},
+        {"k": "3ef92a5a3681", "en": "Web cleaner", "de": "Netze wegfegen", "wo": ["title="]},
+        {"k": "a9b1aa0d388c", "en": "Road safety", "de": "Sichere Straßen", "wo": ["title="]},
+        {"k": "ba471fb7b186", "en": "Beast hunter", "de": "Bestienjäger", "wo": ["title="]},
+        {"k": "228d2697713c", "en": "Troll bridge", "de": "Trollbrücke", "wo": ["title="]},
+        {"k": "af94837296c6", "en": "Demon watch", "de": "Dämonenwache", "wo": ["title="]},
+        {"k": "6e30c59b3263", "en": "Dragon hunter", "de": "Drachenjäger", "wo": ["title="]},
+        {"k": "88c910268161", "en": "type ", "de": "Art ", "wo": ["[]#0.."]},
+        {"k": "d142ef4190e3", "en": " gold", "de": " Gold", "wo": ["[]=.."]},
+        {"k": "8e88abb0cb04", "en": "one of ", "de": "eins von ", "wo": ["what#0or.."]},
+        {"k": "0f12f4b3ec61", "en": " items", "de": " Gegenständen", "wo": ["what#0.."]},
+        {"k": "b25108f83b7f", "en": "an item for your class", "de": "ein Gegenstand für deine Klasse", "wo": ["what=andor"]},
+        {"k": "5d14d08deb37", "en": "an item", "de": "ein Gegenstand", "wo": ["what=or"]},
+        {"k": "e3ee915a8e8c", "en": " and ", "de": " und ", "wo": ["concat#1"]},
+        {"k": "409a14887e09", "en": "glory", "de": "Ruhm", "wo": ["or"]}
+      ]
+    },
+    "main.lua": {
+      "sha256": ["1e62977e1017bcfb5ab283b100acdde943697cf67813201f47493a6a3995dffd"],
+      "texte": [
+        {"k": "d142ef4190e3", "en": " gold", "de": " Gold", "wo": ["[]=.."]},
+        {"k": "9bcc406484be", "en": "Bounty reward", "de": "Belohnung für das Kopfgeld", "wo": ["toast#0andor"]},
+        {"k": "efb40dc64f95", "en": "Bounty reward failed", "de": "Belohnung fehlgeschlagen", "wo": ["toast#0or"]},
+        {"k": "6197facdc1df", "en": "An item dropped at you..", "de": "Ein Gegenstand liegt zu deinen Füßen", "wo": ["toast#1andor"]},
+        {"k": "6b6ad8104bfc", "en": "No item could be made", "de": "Es konnte kein Gegenstand entstehen", "wo": ["toast#1or"]},
+        {"k": "5d14d08deb37", "en": "an item", "de": "ein Gegenstand", "wo": ["[]="]},
+        {"k": "afcba2e21b48", "en": "Bounty complete: ", "de": "Kopfgeld erledigt: ", "wo": ["toast#0.."]},
+        {"k": "bcbc793322d3", "en": "Reward: ", "de": "Belohnung: ", "wo": ["toast#0.."]},
+        {"k": "e3ee915a8e8c", "en": " and ", "de": " und ", "wo": ["concat#1"]},
+        {"k": "5d0632d3e6f5", "en": "Bounty started: ", "de": "Kopfgeld begonnen: ", "wo": ["toast#0.."]},
+        {"k": "4d9dbbcb74e8", "en": "Bounty ended", "de": "Kopfgeld beendet", "wo": ["toast#0"]},
+        {"k": "9109b56fb867", "en": "New bounty", "de": "Neues Kopfgeld", "wo": ["toast#0"]},
+        {"k": "9c74f08e6146", "en": "Bounty board", "de": "Kopfgeldtafel", "wo": ["title=.."]},
+        {"k": "a3151e2fc41b", "en": "This server has no bou..", "de": "Dieser Server hat keine Kopfgeldtafel (er braucht den Sacred-Gear-Spielserver mit bounty_board.lua).", "wo": ["msg="]},
+        {"k": "ac62e3d9f352", "en": "Looking for your hero...", "de": "Suche deinen Helden ...", "wo": ["msg=andor"]},
+        {"k": "e815a49015b3", "en": "Waiting for the server..", "de": "Warte auf den Server ...", "wo": ["msg=or"]},
+        {"k": "d09aafe1324a", "en": "The board is empty.", "de": "Die Tafel ist leer.", "wo": ["msg="]},
+        {"k": "a4c3ed04a95a", "en": "done", "de": "erledigt", "wo": ["state=andor"]},
+        {"k": "b53557b24e11", "en": "no limit", "de": "ohne Zeitgrenze", "wo": ["state#0andor"]},
+        {"k": "e851ee49f0da", "en": "Single player: your ow..", "de": "Einzelspieler: deine eigene Tafel. Bisher erledigt: %d", "wo": ["own_line#0"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["eb19aa4cab0e98d7cd8ba66b8320c8a7a003f4f8aa1f1226192c8db8ce63ef59"],
+      "texte": [
+        {"k": "9c74f08e6146", "en": "Bounty board", "de": "Kopfgeldtafel", "wo": ["name="]},
+        {"k": "40f4f20f15fc", "en": "Bounties to hunt, plus..", "de": "Kopfgelder zum Jagen, dazu tägliche und wöchentliche Quests mit Belohnung für Serien: Im Einzelspieler stellt, zählt und bezahlt der Mod sie selbst, im Netzwerkspiel zeigt er die ", "wo": ["description=.."]},
+        {"k": "33c9c0512a42", "en": "board of a Sacred.Game..", "de": "Tafel eines Sacred.GameServer mit scripts-examples/bounty_board.lua. Fenster und kleine Anzeige.", "wo": ["description=.."]},
+        {"k": "071ece9a4dea", "en": "Own board in single pl..", "de": "Eigene Tafel im Einzelspieler", "wo": ["label="]},
+        {"k": "181a70fb9602", "en": "Single player: the mod..", "de": "Einzelspieler: Der Mod stellt Kopfgelder für deinen Helden auf, zählt die Siege und zahlt die Belohnung. Aus: ohne Server keine Tafel", "wo": ["tooltip="]},
+        {"k": "c64148c91644", "en": "Pool bounties", "de": "Fertige Kopfgelder", "wo": ["label="]},
+        {"k": "c6ee4cd7881c", "en": "Single player: post bo..", "de": "Einzelspieler: Kopfgelder aus der eingebauten Liste aufstellen. Aus: nur deine eigenen aus dem Editor", "wo": ["tooltip="]},
+        {"k": "1d87e1c4de97", "en": "Tracker", "de": "Anzeige am Rand", "wo": ["label="]},
+        {"k": "2c5649aca502", "en": "A few lines with the p..", "de": "Ein paar Zeilen mit dem Stand deiner offenen Kopfgelder, oben rechts", "wo": ["tooltip="]},
+        {"k": "e6a7861954f9", "en": "Daily and weekly quests", "de": "Tägliche und wöchentliche Quests", "wo": ["label="]},
+        {"k": "7ee9dad154a1", "en": "New quests every day a..", "de": "Jeden Tag und jeden Montag neue Quests, mit einem Bonus für mehrere Tage oder Wochen in Folge. Einzelspieler: hier gezählt; Netzwerk: der Spielserver zählt", "wo": ["tooltip="]},
+        {"k": "e95e9d688b69", "en": "Pay quest rewards at o..", "de": "Belohnungen für Quests sofort auszahlen", "wo": ["label="]},
+        {"k": "a5bffc2e1518", "en": "Off: finished quests a..", "de": "Aus: Fertige Quests und Serienboni warten, bis du im Questfenster „Belohnungen abholen“ drückst", "wo": ["tooltip="]},
+        {"k": "edc6716fbf3f", "en": "Quest tracker", "de": "Quest-Anzeige am Rand", "wo": ["label="]},
+        {"k": "ddf6bf9a9b55", "en": "A few lines with the o..", "de": "Ein paar Zeilen mit den offenen täglichen und wöchentlichen Quests (T / W), unter der Kopfgeld-Anzeige", "wo": ["tooltip="]},
+        {"k": "eb8b07369aa3", "en": "Open the bounty editor", "de": "Kopfgeld-Editor öffnen", "wo": ["label="]},
+        {"k": "36fea75d9a1c", "en": "Open the bounty board", "de": "Kopfgeldtafel öffnen", "wo": ["label="]},
+        {"k": "237a79397833", "en": "Open the daily and wee..", "de": "Tägliche und wöchentliche Quests öffnen", "wo": ["label="]}
+      ]
+    },
+    "quests.lua": {
+      "sha256": ["79cb7845d023a8547372aad14696ea98a4371efebc3935d306cb882990e3b268"],
+      "code": [
+        {"suche": "return 'Defeat ' .. q.target .. ' ' .. (#q.names > 0 and table.concat(q.names, '/') .. ' ' or '') .. 'creatures'", "ersetze": "local n = {} for i, w in ipairs(q.names) do n[i] = ({orc = 'Orks', skeleton = 'Skelette', zombie = 'Zombies', mummy = 'Mumien', ghost = 'Geister', spider = 'Spinnen', thief = 'Diebe', pirate = 'Piraten', wolf = 'Wölfe', bear = 'Bären', boar = 'Keiler', troll = 'Trolle', ogre = 'Oger', minotaur = 'Minotauren', demon = 'Dämonen', gargoyle = 'Gargoyles', golem = 'Golems', dragon = 'Drachen'})[w] or w end return 'Besiege ' .. q.target .. ' Kreaturen' .. (#n > 0 and ': ' .. table.concat(n, '/') or '')"}
+      ],
+      "texte": [
+        {"k": "d06ff60bdfd8", "en": "Orc patrol", "de": "Orkpatrouille", "wo": ["title="]},
+        {"k": "00a40505b7a6", "en": "Grave walk", "de": "Grabgang", "wo": ["title="]},
+        {"k": "4dd60da73e9c", "en": "Cobwebs", "de": "Spinnweben", "wo": ["title="]},
+        {"k": "8bc360551a19", "en": "Roadside trouble", "de": "Ärger am Straßenrand", "wo": ["title="]},
+        {"k": "e085d5b87aaf", "en": "Wild beasts", "de": "Wilde Tiere", "wo": ["title="]},
+        {"k": "9cb66bc6aa25", "en": "Under the bridge", "de": "Unter der Brücke", "wo": ["title="]},
+        {"k": "e0e891169124", "en": "Demon sighting", "de": "Dämon gesichtet", "wo": ["title="]},
+        {"k": "f4638458ff51", "en": "Dragon scare", "de": "Drachenalarm", "wo": ["title="]},
+        {"k": "10fa202e7e3c", "en": "Monster hunt", "de": "Monsterjagd", "wo": ["title="]},
+        {"k": "160a03cfe450", "en": "Orc campaign", "de": "Feldzug gegen die Orks", "wo": ["title="]},
+        {"k": "38eb33c0ea57", "en": "Cleanse the crypts", "de": "Säubere die Grüfte", "wo": ["title="]},
+        {"k": "a1d5c341e1e2", "en": "Spider season", "de": "Spinnenzeit", "wo": ["title="]},
+        {"k": "31553efc7686", "en": "Clear the roads", "de": "Räume die Straßen", "wo": ["title="]},
+        {"k": "ecd2f9262124", "en": "The great hunt", "de": "Die große Jagd", "wo": ["title="]},
+        {"k": "dfe49d7e81f7", "en": "Bridge keeper", "de": "Brückenwächter", "wo": ["title="]},
+        {"k": "424542fdd37f", "en": "Demon purge", "de": "Dämonenaustreibung", "wo": ["title="]},
+        {"k": "f045c87411a9", "en": "Dragon slayer", "de": "Drachentöter", "wo": ["title="]},
+        {"k": "4cf92935c62f", "en": "Relentless", "de": "Unermüdlich", "wo": ["title="]},
+        {"k": "d142ef4190e3", "en": " gold", "de": " Gold", "wo": ["[]=.."]},
+        {"k": "8e88abb0cb04", "en": "one of ", "de": "eins von ", "wo": ["[]#0.."]},
+        {"k": "0f12f4b3ec61", "en": " items", "de": " Gegenständen", "wo": ["[]#0.."]},
+        {"k": "b25108f83b7f", "en": "an item for your class", "de": "ein Gegenstand für deine Klasse", "wo": ["[]=andor"]},
+        {"k": "5d14d08deb37", "en": "an item", "de": "ein Gegenstand", "wo": ["[]=or"]},
+        {"k": "e3ee915a8e8c", "en": " and ", "de": " und ", "wo": ["concat#1"]},
+        {"k": "409a14887e09", "en": "glory", "de": "Ruhm", "wo": ["or"]},
+        {"k": "b1c503166f16", "en": " days", "de": " Tage", "wo": ["title#0..or"]},
+        {"k": "8941244dd89b", "en": " weeks", "de": " Wochen", "wo": ["title#0.."]},
+        {"k": "80be59cf123b", "en": " in a row", "de": " in Folge", "wo": ["title=.."]}
+      ]
+    },
+    "questsmain.lua": {
+      "sha256": ["34d0a8b6c4526fa27094cbe047ee3346107b15633b439f58da94a2db0777ffbc"],
+      "code": [
+        {"suche": "'New ' .. period .. ' quests'", "ersetze": "'Neue Quests (' .. (period == 'daily' and 'täglich' or 'wöchentlich') .. ')'"},
+        {"suche": "period == 'daily' and 'D' or 'W'", "ersetze": "period == 'daily' and 'T' or 'W'"}
+      ],
+      "texte": [
+        {"k": "b36c2611dcdf", "en": "Daily", "de": "Tägliche", "wo": ["daily="]},
+        {"k": "2975132481a7", "en": "Weekly", "de": "Wöchentliche", "wo": ["weekly="]},
+        {"k": "5d1d43cba6d7", "en": "Quest complete: ", "de": "Quest erledigt: ", "wo": ["toast#0.."]},
+        {"k": "bcbc793322d3", "en": "Reward: ", "de": "Belohnung: ", "wo": ["toast#1.."]},
+        {"k": "c0ce956d7caf", "en": " quests done", "de": " Quests erledigt", "wo": ["toast#0.."]},
+        {"k": "d72a8e68f2ee", "en": "Every quest of the ", "de": "Alle Quests für ", "wo": ["toast#1.."]},
+        {"k": "944c27e5b97a", "en": "day", "de": "diesen Tag", "wo": ["toast#0andor", "units=andor", "empty#0andor"]},
+        {"k": "6df37daaa46c", "en": "week", "de": "diese Woche", "wo": ["toast#0or", "units=or", "empty#0or"]},
+        {"k": "5455fe21a0ec", "en": " is finished", "de": " sind erledigt", "wo": ["toast#1.."]},
+        {"k": "c14d767d0e21", "en": " streak: ", "de": " Serie: ", "wo": ["toast#0...."]},
+        {"k": "ab51004e9d71", "en": "days", "de": "Tage", "wo": ["unit=andor", "andor"]},
+        {"k": "eb0d2375b518", "en": "weeks", "de": "Wochen", "wo": ["unit=or", "or"]},
+        {"k": "12366c530657", "en": "Streak bonus on its way", "de": "Der Serienbonus kommt", "wo": ["toast#1andor"]},
+        {"k": "2d9aecb9ce2d", "en": " streak lost", "de": " Serie vorbei", "wo": ["toast#0.."]},
+        {"k": "9739ef7e102b", "en": "It was ", "de": "Es waren ", "wo": ["toast#1.."]},
+        {"k": "80be59cf123b", "en": " in a row", "de": " in Folge", "wo": ["toast#1.."]},
+        {"k": "6b1d16f80cba", "en": " quests are up", "de": " Quests sind da", "wo": ["toast#1.."]},
+        {"k": "3704c061fac8", "en": "Streak bonus: ", "de": "Serienbonus: ", "wo": ["toast#0.."]},
+        {"k": "8d43cab446ad", "en": "Quest reward failed", "de": "Belohnung fehlgeschlagen", "wo": ["toast#0"]},
+        {"k": "6b6ad8104bfc", "en": "No item could be made", "de": "Es konnte kein Gegenstand entstehen", "wo": ["toast#1"]},
+        {"k": "1de1147c3d96", "en": "Streak: %d %s in a row..", "de": "Serie: %d %s in Folge (beste %d)%s", "wo": ["line#0"]},
+        {"k": "5d9a022f1af1", "en": " - done ", "de": " - erledigt für ", "wo": ["format#3and.."]},
+        {"k": "e0f4f767ac88", "en": "today", "de": "heute", "wo": ["format#0andor"]},
+        {"k": "7d76655e727c", "en": "this week", "de": "diese Woche", "wo": ["format#0or"]},
+        {"k": "bda78de39fd0", "en": "Bonus in %d %s: %s", "de": "Noch %d %s bis zum Bonus: %s", "wo": ["second#0"]},
+        {"k": "4d0640364b15", "en": "a reward", "de": "eine Belohnung", "wo": ["format#2or"]},
+        {"k": "163733428563", "en": "Daily quests", "de": "Tägliche Quests", "wo": ["head#0andor"]},
+        {"k": "5c7cccd70f67", "en": "Weekly quests", "de": "Wöchentliche Quests", "wo": ["head#0or"]},
+        {"k": "a2c6f62bb774", "en": "new in ", "de": "neue in ", "wo": ["left=.."]},
+        {"k": "5d1a700b89fb", "en": "No quests for this ", "de": "Keine Quests für ", "wo": ["empty=.."]},
+        {"k": "268ad70eb5bc", "en": "paid", "de": "bezahlt", "wo": ["state#0andor"]},
+        {"k": "cedbcdb08f0c", "en": "reward waiting", "de": "Belohnung wartet", "wo": ["state#0or"]},
+        {"k": "e6a7861954f9", "en": "Daily and weekly quests", "de": "Tägliche und wöchentliche Quests", "wo": ["title=..", "menu_item#1"]},
+        {"k": "6ce9d3db38ee", "en": "Quests are off (settin..", "de": "Quests sind aus (Einstellung „Tägliche und wöchentliche Quests“).", "wo": ["msg="]},
+        {"k": "ac62e3d9f352", "en": "Looking for your hero...", "de": "Suche deinen Helden ...", "wo": ["msg=andor"]},
+        {"k": "bc61d02e6b8c", "en": "This server has no dai..", "de": "Dieser Server hat keine täglichen Quests (er braucht den Sacred-Gear-Spielserver mit daily_quests.lua).", "wo": ["msg#0andor"]},
+        {"k": "e815a49015b3", "en": "Waiting for the server..", "de": "Warte auf den Server ...", "wo": ["msg#0or"]},
+        {"k": "992219809bc9", "en": "Rewards waiting: %d", "de": "Wartende Belohnungen: %d", "wo": ["own_line#0"]},
+        {"k": "a0b912b291bf", "en": "Single player: your ow..", "de": "Einzelspieler: deine eigenen Quests, jeden Tag und jeden Montag neue.", "wo": ["own_line=or"]}
+      ]
+    },
+    "ui/board.rml": {
+      "sha256": ["5bb7063fbe3ba72d76262e5022462f2a928f6272fb5573ccecc4ddc257a66c7d"],
+      "texte": [
+        {"k": "9c74f08e6146", "en": "Bounty board", "de": "Kopfgeldtafel", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "5a27bd984a7f", "en": "Bounty tracker", "de": "Kopfgeld-Anzeige", "wo": ["rml:div@data-title"]},
+        {"k": "314b92e83a11", "en": "Bounties", "de": "Kopfgelder", "wo": ["rml:div"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "7a80bc68e3cd", "en": "Make your own bounties..", "de": "Eigene Kopfgelder anlegen, starten und beenden", "wo": ["rml:button@title"]},
+        {"k": "f3db88114671", "en": "Editor...", "de": "Editor ...", "wo": ["rml:span"]}
+      ]
+    },
+    "ui/editor.rml": {
+      "sha256": ["05d01cdf6dba8f5fd438319c4b90fd7379401072ab2d8b786a1b5cba71982c36"],
+      "texte": [
+        {"k": "ed7c7e7a47b3", "en": "Bounty editor", "de": "Kopfgeld-Editor", "wo": ["rml:title", "rml:div@data-title", "rml:button"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "9109b56fb867", "en": "New bounty", "de": "Neues Kopfgeld", "wo": ["rml:span"]},
+        {"k": "52441e890c52", "en": "Read custom.json again..", "de": "custom.json neu lesen, wenn du sie von Hand bearbeitet hast", "wo": ["rml:button@title"]},
+        {"k": "7e2434b62963", "en": "Reload file", "de": "Datei neu laden", "wo": ["rml:span"]},
+        {"k": "6255ba075571", "en": "No bounties of your ow..", "de": "Noch keine eigenen Kopfgelder. „Neues Kopfgeld“ legt eins an: Wähle die Kreaturen, wie viele und die Belohnung. Starte es hier oder lass es nach einer Zahl von Siegen von selbst beginnen. Gut für Herausforderungen im Stream.", "wo": ["rml:p"]},
+        {"k": "464c4ffd019e", "en": "Edit", "de": "Bearbeiten", "wo": ["rml:span"]},
+        {"k": "e2d0a54968ea", "en": "Delete", "de": "Löschen", "wo": ["rml:span"]},
+        {"k": "7e8cd2056da7", "en": "Title", "de": "Titel", "wo": ["rml:span"]},
+        {"k": "9915bdfb4d7c", "en": "Creatures", "de": "Kreaturen", "wo": ["rml:span"]},
+        {"k": "3d15fb020f4d", "en": "Any monster", "de": "Monster aller Art", "wo": ["rml:span"]},
+        {"k": "82e24c181731", "en": "Click to remove", "de": "Klicken zum Entfernen", "wo": ["rml:button@title"]},
+        {"k": "13285ded01f7", "en": "Type part of a creatur..", "de": "Teil eines Kreaturnamens tippen, um die Liste zu kürzen", "wo": ["rml:input@placeholder"]},
+        {"k": "e2a6ff2c78fd", "en": "How many", "de": "Wie viele", "wo": ["rml:span"]},
+        {"k": "75891e8236e4", "en": "Time limit (0 = none)", "de": "Zeitgrenze (0 = keine)", "wo": ["rml:span"]},
+        {"k": "b7bfe49aa148", "en": "Minimum level", "de": "Mindeststufe", "wo": ["rml:span"]},
+        {"k": "652bcc3a4784", "en": "Item", "de": "Gegenstand", "wo": ["rml:span"]},
+        {"k": "fb8e7a1a3cb7", "en": "Items", "de": "Gegenstände", "wo": ["rml:span"]},
+        {"k": "c63e6bd39448", "en": "Search by the name of ..", "de": "Nach dem Namen des Gegenstands suchen; Tippfehler sind kein Problem", "wo": ["rml:button@title"]},
+        {"k": "bb3cc46b507b", "en": "Find an item...", "de": "Gegenstand suchen ...", "wo": ["rml:span"]},
+        {"k": "83b12c2216ef", "en": "Clear", "de": "Leeren", "wo": ["rml:span"]},
+        {"k": "cd3043619db6", "en": "Counts kills of the cr..", "de": "Zählt Siege über die Kreaturen darunter; ist die Zahl erreicht, beginnt das Kopfgeld, wenn es nicht schon läuft", "wo": ["rml:span@title"]},
+        {"k": "66034512f1bd", "en": "Start automatically af..", "de": "Nach Siegen von selbst starten", "wo": ["rml:span"]},
+        {"k": "775c7de536a7", "en": "Trigger creatures", "de": "Kreaturen dafür", "wo": ["rml:span"]},
+        {"k": "e3c34801351b", "en": "(empty: as the bounty)", "de": "(leer: wie beim Kopfgeld)", "wo": ["rml:span"]},
+        {"k": "ee84ccfb98f6", "en": "Kills to start", "de": "Siege bis zum Start", "wo": ["rml:span"]},
+        {"k": "93d076bcbba4", "en": "Cooldown (min)", "de": "Pause (Min.)", "wo": ["rml:span"]},
+        {"k": "1509f561f241", "en": "Save", "de": "Speichern", "wo": ["rml:span"]},
+        {"k": "19766ed6ccb2", "en": "Cancel", "de": "Abbrechen", "wo": ["rml:span"]}
+      ]
+    },
+    "ui/quests.rml": {
+      "sha256": ["6b9e1f915e9cd2570a38b97ec5628a556db109b2bd13e47c63600269a344f249"],
+      "texte": [
+        {"k": "edc6716fbf3f", "en": "Quest tracker", "de": "Quest-Anzeige", "wo": ["rml:div@data-title"]},
+        {"k": "e6a7861954f9", "en": "Daily and weekly quests", "de": "Tägliche und wöchentliche Quests", "wo": ["rml:div@data-title"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "8b4ea802abeb", "en": "Pay the rewards of fin..", "de": "Belohnungen für fertige Quests und Serienboni jetzt auszahlen", "wo": ["rml:button@title"]},
+        {"k": "593d8601b255", "en": "Claim rewards", "de": "Belohnungen abholen", "wo": ["rml:span"]}
+      ]
+    }
+  }
+}

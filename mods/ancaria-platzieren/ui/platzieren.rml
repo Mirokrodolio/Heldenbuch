@@ -1,0 +1,69 @@
+<rml>
+<head>
+    <title>Figuren aufstellen</title>
+    <link type="text/rcss" href="platzieren.rcss"/>
+</head>
+<body data-model="model">
+<div id="platz" class="window" data-class-klein="ist_ort || spielt || benennt" data-panel="platzieren" data-title="Figuren aufstellen">
+    <div class="titlebar"><button id="zu" class="ibtn titlex" data-no-padkey=""><span class="icon icon-close"></span></button>{{ t.titel }}</div>
+    <div class="body">
+        <div class="tabbar" data-if="!ist_ort &amp;&amp; !spielt &amp;&amp; !im_weg &amp;&amp; !benennt">
+            <a id="tab-wahl" class="link tab" data-class-on="seite == 'wahl'">{{ t.tab_wahl }}</a>
+            <a id="tab-da" class="link tab" data-class-on="seite == 'da'">{{ t.tab_da }} ({{ anzahl }})</a>
+        </div>
+        <div class="zustand" data-class-aktiv="in_hand || wahl || ist_ort || im_weg || spielt || benennt">
+            <div id="zbild" data-if="hat_bild"></div>
+            <div class="zwort"><div class="zname" data-if="z_name != ''">{{ z_name }}</div><div>{{ z_text }}</div></div>
+        </div>
+        <div class="knoepfe" data-if="in_hand"><button id="k_letzte" class="k" data-if="kann_letzte">{{ t.k_letzte }}</button><button id="k_ablegen" class="k letzter">{{ t.k_ablegen }}</button></div>
+        <div class="knoepfe unten" data-if="spielt"><button id="k_bauen" class="k haupt letzter">{{ t.k_bauen }}</button></div>
+        <div data-if="wahl">
+            <div class="knoepfe"><button id="k_schieben" class="k">{{ t.k_schieben }}</button><button id="k_weg" class="k letzter">{{ t.k_weg }}</button></div>
+            <div class="knoepfe"><button id="k_links" class="k">{{ t.k_links }}</button><button id="k_rechts" class="k letzter">{{ t.k_rechts }}</button><button id="k_hin" class="k letzter" data-if="fern">{{ t.k_hin }}</button></div>
+        </div>
+        <div class="fuell einstell" data-if="wahl">
+            <div class="zeile"><div class="zl">{{ t.l_name }}</div><input type="text" id="f_name" class="field" data-value="e_name" maxlength="40" data-attr-placeholder="e_ohne"/></div>
+            <div class="zeile hoch" data-if="ist_figur"><div class="zl">{{ t.l_spruch }}</div><textarea id="f_spruch" class="field" data-value="e_spruch" maxlength="400" data-attr-placeholder="t.spruch_leer"></textarea></div>
+            <div data-if="ist_gegner">
+                <div class="zeile"><div class="zl">{{ t.l_stufe }}</div><button id="s_1" class="art eng">-10</button><button id="s_2" class="art eng">-1</button><button id="s_held" class="art" data-class-an="!fest">{{ stufe }}</button><button id="s_3" class="art eng">+1</button><button id="s_4" class="art eng letzter">+10</button></div>
+                <div class="zeile"><div class="zl">{{ t.l_staerke }}</div><button id="m_schwach" class="art" data-class-an="staerke == 'schwach'">{{ t.m_schwach }}</button><button id="m_normal" class="art" data-class-an="staerke == 'normal'">{{ t.m_normal }}</button><button id="m_stark" class="art" data-class-an="staerke == 'stark'">{{ t.m_stark }}</button><button id="m_riese" class="art letzter" data-class-an="staerke == 'riese'">{{ t.m_riese }}</button></div>
+                <div class="zeile"><div class="zl">{{ t.l_art }}</div><button id="v_wacht" class="art" data-class-an="!jagt">{{ v_wort }}</button><button id="v_jagt" class="art letzter" data-class-an="jagt">{{ t.v_jagt }}</button></div>
+                <div class="zeile"><div class="zl">{{ t.l_wieder }}</div><button id="w_0" class="art" data-class-an="wieder == 0">{{ t.w_0 }}</button><button id="w_1" class="art" data-class-an="wieder == 1">{{ t.w_1 }}</button><button id="w_5" class="art" data-class-an="wieder == 5">{{ t.w_5 }}</button><button id="w_15" class="art" data-class-an="wieder == 15">{{ t.w_15 }}</button><button id="w_60" class="art letzter" data-class-an="wieder == 60">{{ t.w_60 }}</button></div>
+            </div>
+            <div class="knoepfe breit"><button id="k_laufweg" class="k letzter">{{ weg_wort }}</button></div>
+        </div>
+        <div class="fuell einstell" data-if="im_weg">
+            <div class="zeile"><div class="zl">{{ t.l_weg }}</div><button id="r_kreis" class="art" data-class-an="!rueck">{{ t.r_kreis }}</button><button id="r_rueck" class="art letzter" data-class-an="rueck">{{ t.r_rueck }}</button></div>
+            <div class="zeile"><div class="zl">{{ t.l_gang }}</div><button id="g_gehen" class="art" data-class-an="!rennen">{{ t.g_gehen }}</button><button id="g_rennen" class="art letzter" data-class-an="rennen">{{ t.g_rennen }}</button></div>
+            <div class="zeile"><div class="zl">{{ t.l_pause }}</div><button id="p_0" class="art" data-class-an="pause == 0">{{ t.p_0 }}</button><button id="p_2" class="art" data-class-an="pause == 2">{{ t.p_2 }}</button><button id="p_5" class="art" data-class-an="pause == 5">{{ t.p_5 }}</button><button id="p_10" class="art letzter" data-class-an="pause == 10">{{ t.p_10 }}</button></div>
+            <div id="wegtext" data-class-zu="weg_zu">{{ weg_text }}</div>
+            <div class="knoepfe" data-if="punkte &gt; 0"><button id="k_punktweg" class="k">{{ t.k_punktweg }}</button><button id="k_wegfort" class="k letzter">{{ t.k_wegfort }}</button></div>
+        </div>
+        <div class="fuell" data-if="seite == 'wahl' &amp;&amp; !ist_ort &amp;&amp; !wahl &amp;&amp; !im_weg &amp;&amp; !spielt &amp;&amp; !benennt">
+            <div class="arten">
+                <button id="a_figur" class="art" data-class-an="art == 'figur'">{{ t.a_figur }}</button><button id="a_gegner" class="art" data-class-an="art == 'gegner'">{{ t.a_gegner }}</button><button id="a_haendler" class="art letzter" data-class-an="art == 'haendler'">{{ t.a_haendler }}</button>
+            </div>
+            <div class="arten klein" data-if="art == 'haendler'">
+                <button id="b_haendler" class="art" data-class-an="beruf == 'haendler'">{{ t.b_haendler }}</button><button id="b_schmied" class="art" data-class-an="beruf == 'schmied'">{{ t.b_schmied }}</button><button id="b_kampfkunst" class="art letzter" data-class-an="beruf == 'kampfkunst'">{{ t.b_kampfkunst }}</button>
+            </div>
+            <div class="feld"><input type="text" id="suchfeld" class="field" data-value="suchtext" maxlength="40" data-attr-placeholder="t.suche"/><button class="ibtn kit-kbd" id="kbd-suche"><span class="padkey a"></span><span class="icon icon-keyboard"></span></button></div>
+            <div class="leerhinweis" data-if="nichts">{{ t.nichts }}</div>
+            <div id="gitter" data-if="!nichts" data-nav-scroll=""></div>
+        </div>
+        <div class="fuell" data-if="seite == 'da' &amp;&amp; !ist_ort &amp;&amp; !wahl &amp;&amp; !im_weg &amp;&amp; !spielt &amp;&amp; !benennt">
+            <div class="leerhinweis" data-if="anzahl == 0">{{ t.leer }}</div>
+            <div id="reihen" data-if="anzahl &gt; 0" data-nav-scroll=""></div>
+        </div>
+        <div class="knoepfe" data-if="anzahl &gt; 0 &amp;&amp; !ist_ort &amp;&amp; !in_hand &amp;&amp; !im_weg &amp;&amp; !spielt &amp;&amp; !benennt"><button id="k_probe" class="k">{{ t.k_probe }}</button><button id="k_mod" class="k letzter" data-if="!gesichert">{{ t.k_mod }}</button><button id="k_neu" class="k letzter" data-if="gesichert">{{ t.k_neu }}</button></div>
+        <div data-if="benennt">
+            <div class="zeile"><div class="zl">{{ t.l_mod }}</div><input type="text" id="f_mod" class="field" data-value="m_name" maxlength="40"/></div>
+            <div class="knoepfe unten"><button id="k_modnein" class="k">{{ t.k_modnein }}</button><button id="k_modja" class="k haupt letzter">{{ t.k_modja }}</button></div>
+        </div>
+        <div class="knoepfe unten" data-if="im_weg"><button id="k_wegfertig" class="k haupt letzter">{{ t.k_fertig }}</button></div>
+        <div class="knoepfe unten" data-if="!ist_ort &amp;&amp; !im_weg &amp;&amp; !spielt &amp;&amp; !benennt"><button id="k_zurueck" class="k" data-attrif-disabled="!kann_zurueck">{{ t.k_zurueck }}</button><button id="k_fertig" class="k haupt letzter">{{ t.k_fertig }}</button></div>
+        <div class="knoepfe unten" data-if="ist_ort"><button id="k_passt" class="k haupt letzter">{{ t.k_passt }}</button></div>
+        <div class="hilfe" data-class-gut="meldung_art == 'gut'" data-class-schlecht="meldung_art == 'schlecht'">{{ hilfe }}</div>
+    </div>
+</div>
+</body>
+</rml>

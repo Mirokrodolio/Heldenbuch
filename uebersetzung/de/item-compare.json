@@ -1,0 +1,52 @@
+{
+  "mod": "item-compare", "version": "0.2.3", "sprache": "de",
+  "gleich": ["234aa5a3b7f7", "3a89f35d47d7", "8e893ae47cae", "a53a4fd396df", "c785e4ac2ae2", "cab23ea81b7f", "e3b0c44298fc"],
+  "dateien": {
+    "compare.lua": {
+      "sha256": ["12dfe3b395b0450501ca2814a5381d50a5bf8b23a6f2d7d6335de03a787e41a2"],
+      "texte": [
+        {"k": "6eda7c48e610", "en": "Hero ", "de": "Held ", "wo": ["hname#0.."]}
+      ]
+    },
+    "main.lua": {
+      "sha256": ["23292cc9a8613a2b72fad90852ac4268a8e5507b8a5347e0964cc8249f71d76b"],
+      "texte": [
+        {"k": "1d158453cc8a", "en": ": nothing worn there", "de": ": hier nichts angelegt", "wo": ["title=.."]},
+        {"k": "7fba3ab08306", "en": "Worn: ", "de": "Angelegt: ", "wo": ["title#0or"]},
+        {"k": "ebf3a6763ab0", "en": "the same stats", "de": "dieselben Werte", "wo": ["text=", "note="]},
+        {"k": "fbc070d5c99a", "en": "Worn item", "de": "Angelegtes Stück", "wo": ["name="]},
+        {"k": "c0c9154f37fa", "en": "Armor: ", "de": "Rüstung: ", "wo": ["segs{}"]},
+        {"k": "9eaef55c80db", "en": "Resistance: ", "de": "Widerstand: ", "wo": ["segs{}"]},
+        {"k": "fe10d95593ff", "en": "Item comparison on", "de": "Vergleich eingeschaltet", "wo": ["pcall#1andor"]},
+        {"k": "7f7436fccbfc", "en": "Item comparison off", "de": "Vergleich ausgeschaltet", "wo": ["pcall#1or"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["bffd8fd75b8306e560ff12a720b51c6948130bf7a3d7b8c980834faf97d90dac"],
+      "texte": [
+        {"k": "3bdbe9d40080", "en": "Item comparison", "de": "Ausrüstung vergleichen", "wo": ["name="]},
+        {"k": "05b3aae6e93a", "en": "Hover an item (backpac..", "de": "Zeige auf einen Gegenstand (Rucksack, Truhe, Laden, auch mit dem Controller): Ein Feld neben dem Fenster des Spiels zeigt, was er gegenüber dem angelegten Stück deines Helden ändert. Grün ist besser, rot ist schlechter. Auf Wunsch auch für deine Begleiter.", "wo": ["description="]},
+        {"k": "f8f51b836db6", "en": "Compare items", "de": "Gegenstände vergleichen", "wo": ["label="]},
+        {"k": "c910d474dcd7", "en": "General", "de": "Allgemein", "wo": ["section="]},
+        {"k": "e4e4e6958417", "en": "Show the comparison be..", "de": "Den Vergleich neben der Beschreibung des Gegenstands anzeigen", "wo": ["tooltip="]},
+        {"k": "b6b40cfd638a", "en": "Also compare with part..", "de": "Auch mit der Gruppe vergleichen", "wo": ["label="]},
+        {"k": "5cd1a9dbfdad", "en": "Single player with com..", "de": "Einzelspieler mit Begleitern: zeigt auch, was der Gegenstand bei den anderen Helden der Gruppe ändern würde, die ihn tragen können", "wo": ["tooltip="]},
+        {"k": "e058403f7f39", "en": "Place the panel", "de": "Platz des Fensters", "wo": ["label="]},
+        {"k": "a6aa00fefacc", "en": "Beside the tooltip", "de": "Neben der Beschreibung", "wo": ["label="]},
+        {"k": "f246fa1e079e", "en": "At a fixed place (move..", "de": "An einem festen Platz", "wo": ["label="]},
+        {"k": "dbcf1e3c5dd7", "en": "Beside the game's tool..", "de": "Neben der Beschreibung des Spiels oder in einem Feld, das du mit dem Layout-Editor verschiebst (Alt gedrückt halten)", "wo": ["tooltip="]},
+        {"k": "8fcf406ac2c9", "en": "Most items compared at..", "de": "Höchstens so viele Vergleiche zugleich", "wo": ["label="]},
+        {"k": "7200c54af292", "en": "Rings and amulets have..", "de": "Ringe und Amulette haben mehrere Plätze, und jeder Held der Gruppe ist ein eigener Vergleich", "wo": ["tooltip="]},
+        {"k": "881ed9d27a14", "en": "Check the item data ag..", "de": "Werte mit dem Beschreibungstext abgleichen", "wo": ["label="]},
+        {"k": "a09a54d70a90", "en": "For tests: compare eve..", "de": "Für Tests: vergleicht jedes Ergebnis mit einem, das nur aus dem Beschreibungstext stammt", "wo": ["tooltip="]},
+        {"k": "b63576e5a604", "en": "Switch the comparison ..", "de": "Vergleich ein-/ausschalten", "wo": ["label="]}
+      ]
+    },
+    "ui/compare.rml": {
+      "sha256": ["0f0582979d5c26358b692443e59038bf797d10d394ff0a01adf9a6fabc6e87ed"],
+      "texte": [
+        {"k": "3bdbe9d40080", "en": "Item comparison", "de": "Ausrüstung vergleichen", "wo": ["rml:title", "rml:div@data-title"]}
+      ]
+    }
+  }
+}

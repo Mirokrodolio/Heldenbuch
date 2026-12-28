@@ -1,0 +1,12 @@
+{
+  "mod": "twitch_integration", "version": "0.1.1", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "mod.lua": {
+      "sha256": ["ad5f2336a6c774395eea88c97f6f8f9f92857054acdc3b8267a3f8dbbaa3430c"],
+      "texte": [
+        {"k": "034981ea5ace", "en": "Twitch Integration (ba..", "de": "Twitch-Anbindung (Grundlage)", "wo": ["name="]}
+      ]
+    }
+  }
+}

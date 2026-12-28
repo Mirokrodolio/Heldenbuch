@@ -1,0 +1,19 @@
+{
+  "mod": "sacred-theme", "version": "0.5.0", "sprache": "de",
+  "gleich": ["2738b9fe6f9c", "dfb02ca9363b", "fca5405dd543"],
+  "dateien": {
+    "mod.lua": {
+      "sha256": ["15bbc0bf7910b843477e9e3f11020aae665f607cca3a4c919a01725356305309"],
+      "texte": [
+        {"k": "b793dd0cba1d", "en": "Sacred theme", "de": "Sacred-Aussehen", "wo": ["name="]},
+        {"k": "4dbab3923268", "en": "The look of the game f..", "de": "Gibt den Fenstern der anderen Mods das Aussehen des Spiels: dicker Rahmen, Knöpfe, Auswahlkugeln, Schieberegler, Reiter, Bildlaufleisten und Controller-Symbole. Die Mods laufen auch ohne diesen hier, sehen dann aber schlichter aus.", "wo": ["description="]}
+      ]
+    },
+    "templates/screen.rml": {
+      "sha256": ["206ae2856f1daa8842fdae8449557af2c76aa4ddb4bc3a830579859297c9c06d"],
+      "texte": [
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]}
+      ]
+    }
+  }
+}

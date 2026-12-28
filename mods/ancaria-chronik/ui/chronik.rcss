@@ -1,0 +1,64 @@
+#chronik { position: absolute; left: 22dp; top: 26dp; width: 980dp; height: 672dp; }
+#chronik .body { height: 616dp; padding: 6dp 12dp 4dp 12dp; background-color: #0e0c10f4; position: relative; }
+.titlebar .titlex { float: right; margin: 0; padding: 0 6dp; font-size: 15dp; line-height: 1.2; }
+.kopf { height: 40dp; }
+.kopf .tabbar { margin: 0; border-bottom: 0; width: 700dp; }
+.seite { display: none; flex-direction: row; width: 956dp; height: 500dp; margin-top: 4dp; position: relative; }
+.seite.offen { display: flex; }
+.blatt { width: 478dp; height: 500dp; position: relative; color: #3a2812; overflow: hidden; }
+.blatt.linkes { decorator: image(seite-links.jpg fill); }
+.blatt.rechtes { decorator: image(seite-rechts.jpg fill); }
+.blatt.schmal { width: 330dp; margin-left: 6dp; decorator: image(seite-rechts.jpg fill); }
+.text { position: absolute; left: 46dp; top: 40dp; width: 384dp; height: 420dp; font-size: 16dp; line-height: 22dp; color: #35230e; }
+.linkes .text { left: 50dp; }
+.schmal .text { left: 34dp; width: 268dp; overflow-y: auto; }
+#mass { visibility: hidden; left: 50dp; height: auto; }
+.absatz { margin-bottom: 9dp; clear: both; }
+.initiale { float: left; font-family: "Sacred Start"; font-size: 48dp; line-height: 42dp; height: 42dp; padding: 0 7dp 0 0; color: #8a2410; }
+.schluss { color: #7a5c30; }
+.knr { font-size: 13dp; line-height: 16dp; color: #8a5a2c; text-align: center; }
+.kname { font-family: "Sacred Start"; font-size: 28dp; line-height: 38dp; color: #4a1e0c; text-align: center; white-space: nowrap; overflow: hidden; }
+.kunter { font-size: 13dp; line-height: 18dp; color: #6e5226; text-align: center; margin-bottom: 14dp; }
+
+#verzeichnis, #verzeichnis2, #nichts { display: none; }
+#seite-buch.leer .text { display: none; }
+#seite-buch.leer #nichts { display: block; top: 180dp; text-align: center; }
+#seite-buch.inhalt #links-text, #seite-buch.inhalt #rechts-text { display: none; }
+#seite-buch.inhalt #verzeichnis, #seite-buch.inhalt #verzeichnis2 { display: block; overflow-y: auto; }
+button.kapitel { display: block; margin: 0 6dp 4dp 0; padding: 5dp 8dp; height: 34dp; text-align: left; white-space: normal; color: #35230e; background-color: #f4e6c050; border: 1px #8a6a3470; position: relative; }
+button.kapitel:hover, button.kapitel:focus { transform: none; color: #8a1c08; border-color: #8a3418; background-color: #fff2cca0; }
+button.kapitel.an { border-color: #8a3418; background-color: #fff2cc90; }
+button.kapitel .knummer { position: absolute; left: 6dp; top: 10dp; width: 28dp; text-align: center; font-size: 17dp; line-height: 24dp; color: #8a3418; }
+button.kapitel .ktitel { position: absolute; left: 42dp; top: 4dp; font-size: 15dp; line-height: 19dp; }
+button.kapitel .kzeile { position: absolute; left: 42dp; top: 23dp; font-size: 12dp; line-height: 16dp; color: #6e5226; }
+
+.paar { font-size: 15dp; line-height: 21dp; border-bottom: 1px #8a6a3440; padding: 1dp 0; }
+.paar .pwert { float: right; color: #7a2a14; }
+.zwischen { font-family: "Sacred Start"; font-size: 22dp; line-height: 28dp; color: #4a1e0c; margin: 2dp 0 4dp 0; }
+.bz { height: 29dp; font-size: 14dp; line-height: 18dp; }
+.bz .bwert { float: right; color: #7a2a14; }
+.bbalken { height: 5dp; margin-top: 1dp; background-color: #a48c5c50; }
+.bbalken div { height: 5dp; background-color: #8a3418; }
+
+#karte { width: 620dp; height: 500dp; position: relative; overflow: hidden; clip: always; background-color: #3a2a18; }
+#kacheln, #weg { position: absolute; left: 0; top: 0; width: 620dp; height: 500dp; }
+#kacheln img { position: absolute; }
+.rahmen { position: absolute; left: 0; top: 0; width: 616dp; height: 496dp; border: 2dp #8c7440; pointer-events: none; }
+.punkt { position: absolute; width: 4dp; height: 4dp; border-radius: 2dp; background-color: #c81e0c; pointer-events: none; }
+.ort { position: absolute; width: 16dp; height: 16dp; line-height: 16dp; border: 1dp #5a1e0c; border-radius: 9dp; background-color: #f4e2b4; color: #5a1e0c; font-size: 11dp; text-align: center; pointer-events: none; }
+.ortsname { position: absolute; height: 18dp; line-height: 18dp; padding: 0 5dp; font-size: 13dp; color: #fff2d0; background-color: #1c120ab8; white-space: nowrap; pointer-events: none; }
+.hier { position: absolute; width: 10dp; height: 10dp; border: 2dp #ffffff; border-radius: 7dp; background-color: #c81e0c; pointer-events: none; }
+.station { position: relative; height: 40dp; }
+.station .snr { position: absolute; left: 0; top: 5dp; width: 24dp; height: 24dp; line-height: 24dp; text-align: center; font-size: 13dp; border-radius: 12dp; background-color: #8a3418; color: #fff2d0; }
+.station .sname { position: absolute; left: 34dp; top: 0; font-size: 15dp; line-height: 19dp; white-space: nowrap; }
+.station .szeit { position: absolute; left: 34dp; top: 18dp; font-size: 12dp; line-height: 16dp; color: #6e5226; }
+
+.leiste { display: none; flex-direction: row; justify-content: space-between; height: 34dp; margin-top: 6dp; }
+.leiste.offen { display: flex; }
+#leiste-reise { justify-content: center; }
+#leiste-reise .knopf { margin: 0 6dp; }
+button.knopf { display: inline-block; width: 176dp; margin: 0; padding: 0 4dp; height: 30dp; line-height: 28dp; font-size: 14dp; text-align: center; white-space: nowrap; }
+.fuss { position: relative; height: 22dp; margin-top: 3dp; }
+#blattzahl { position: absolute; left: 0; top: 0; font-size: 13dp; line-height: 20dp; color: #c8aa5a; white-space: nowrap; }
+.hinweis { position: absolute; left: 170dp; top: 0; width: 616dp; height: 20dp; font-size: 13dp; line-height: 20dp; color: #b8ac8c; text-align: center; white-space: nowrap; }
+.hinweis.wichtig { color: #8fdc6f; }

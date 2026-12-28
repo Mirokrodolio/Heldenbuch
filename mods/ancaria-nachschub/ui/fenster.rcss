@@ -1,0 +1,46 @@
+#nachschub { position: absolute; left: 62dp; top: 72dp; width: 900dp; height: 566dp; }
+#nachschub .body { height: 522dp; padding: 8dp 16dp 4dp 16dp; background-color: #0e0c10f4; }
+.spalten { display: flex; flex-direction: row; height: 456dp; }
+.links { width: 494dp; margin-right: 20dp; }
+.rechts { width: 350dp; }
+.ueber { font-family: "Sacred Game"; font-size: 18dp; line-height: 26dp; color: #f0c860; margin: 2dp 0 6dp 0; }
+button.modus { display: block; position: relative; margin: 0 0 6dp 0; padding: 7dp 12dp 7dp 40dp; min-height: 34dp; text-align: left; line-height: 1.3; white-space: normal; background-color: #12121cd0; border: 1px #4a4030; color: #c8c0a8; }
+button.modus:hover, button.modus:focus { transform: none; border-color: #c8aa5a; background-color: #24202a; }
+button.modus.an { background-color: #3a3020; border-color: #ffd780; }
+button.modus .punkt { position: absolute; left: 13dp; top: 15dp; width: 12dp; height: 12dp; border-radius: 8dp; border: 2dp #8c7440; }
+button.modus.an .punkt { background-color: #ffd780; border-color: #ffd780; }
+button.modus .name { display: block; font-size: 16dp; color: #e8d8a8; }
+button.modus.an .name { color: #ffe9a8; }
+button.modus .satz { display: block; font-size: 13dp; color: #b0a890; width: 436dp; }
+#m-langsam .satz, #m-viel .satz { width: 296dp; }
+.reihe { position: relative; }
+.zeit { position: absolute; right: 10dp; top: 22dp; display: flex; flex-direction: row; align-items: center; }
+.zeit .wert { width: 62dp; text-align: center; font-size: 14dp; color: #ffe9a8; }
+button.klein { margin: 0; padding: 0; width: 26dp; min-width: 26dp; height: 24dp; line-height: 22dp; text-align: center; font-size: 17dp; color: #ffd780; background-color: #14141f; border: 1px #8c7440; }
+button.klein:hover, button.klein:focus { transform: none; border-color: #ffd780; background-color: #34344e; }
+.wahl { display: flex; flex-direction: row; }
+button.wo { flex: 1 1 auto; margin: 0 6dp 0 0; padding: 0 8dp; height: 32dp; line-height: 30dp; text-align: center; font-size: 14dp; color: #c8c0a8; background-color: #12121cd0; border: 1px #4a4030; }
+button.wo:hover, button.wo:focus { transform: none; border-color: #c8aa5a; background-color: #24202a; }
+button.wo.an { color: #ffe9a8; background-color: #3a3020; border-color: #ffd780; }
+.feld { height: 312dp; }
+.region { display: flex; flex-direction: row; align-items: center; height: 32dp; margin-bottom: 2dp; background-color: #12121c90; }
+.region.jetzt { background-color: #3a302090; }
+.region .wer { flex: 1 1 auto; padding-left: 10dp; line-height: 15dp; }
+.region .rname { font-size: 14dp; color: #e8d8a8; }
+.region .stand { font-size: 11dp; color: #9a9484; }
+button.rwahl { margin: 0 6dp 0 0; padding: 0; width: 130dp; height: 25dp; line-height: 23dp; text-align: center; font-size: 13dp; color: #c8c0a8; background-color: #14141f; border: 1px #5a4a2c; }
+button.rwahl:hover, button.rwahl:focus { transform: none; border-color: #ffd780; color: #ffe030; }
+button.rwahl.eigen { color: #ffd780; border-color: #c8aa5a; background-color: #3a3020; }
+.liste { display: none; }
+.liste.offen { display: block; }
+.liste button.opt { display: block; margin: 0 0 4dp 0; padding: 0 12dp; height: 34dp; line-height: 32dp; text-align: left; font-size: 15dp; color: #e8d8a8; background-color: #12121cd0; border: 1px #4a4030; }
+.liste button.opt:hover, .liste button.opt:focus { transform: none; border-color: #ffd780; background-color: #24202a; }
+.liste button.opt.an { color: #ffe9a8; background-color: #3a3020; border-color: #ffd780; }
+.liste button.opt.nichts { margin-top: 12dp; color: #b0a890; }
+.regionen.zu { display: none; }
+.hier { margin-top: 6dp; padding: 8dp 12dp; height: 80dp; background-color: #12121cd0; border: 1px #4a4030; font-size: 13dp; line-height: 18dp; color: #c8c0a8; }
+.hier .ort { font-size: 15dp; line-height: 20dp; color: #ffd780; }
+.fuss { display: flex; flex-direction: row; align-items: center; height: 40dp; margin-top: 4dp; border-top: 1px #8c744060; }
+.fuss button { margin: 0 14dp 0 0; padding: 0 14dp; height: 30dp; line-height: 28dp; font-size: 14dp; }
+#hinweis { flex: 1 1 auto; font-size: 13dp; line-height: 17dp; color: #c8bc98; }
+#hinweis.gut { color: #7fd37f; }

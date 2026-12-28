@@ -1,0 +1,19 @@
+{
+  "mod": "no-global-cooldown", "version": "1.1.1", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "mod.lua": {
+      "sha256": ["eb4c87ca14749edfa1250012fc38b47f2b2ee95dccbf8cc8443d5b942a6e4561"],
+      "texte": [
+        {"k": "6ef74827a928", "en": "No global cooldown", "de": "Keine gemeinsame Abklingzeit", "wo": ["name="]},
+        {"k": "2c21fac3dda9", "en": "Every combat art and s..", "de": "Jede Kampfkunst und jeder Zauber hat eine eigene Abklingzeit: Wenn du eine benutzt, sind die anderen derselben Gruppe nicht mehr gesperrt, du kannst sie also direkt nacheinander einsetzen. Für deinen Helden und auf Wunsch auch für deine Begleiter.", "wo": ["description="]},
+        {"k": "65e6023a0af7", "en": "Separate cooldowns for", "de": "Eigene Abklingzeit für", "wo": ["label="]},
+        {"k": "71c014facace", "en": "All combat arts and sp..", "de": "Alle Kampfkünste und Zauber", "wo": ["label="]},
+        {"k": "fee7eb9d7e67", "en": "Buffs and auras only", "de": "Nur Verstärkungen und Auren", "wo": ["label="]},
+        {"k": "66c9a775efd0", "en": "Buffs and auras only: ..", "de": "Nur Verstärkungen und Auren: Sie bekommen eine eigene Abklingzeit; Angriffe und Angriffszauber derselben Gruppe teilen sich weiterhin eine, wie im Original", "wo": ["tooltip="]},
+        {"k": "748e95e37253", "en": "Companions too", "de": "Auch für Begleiter", "wo": ["label="]},
+        {"k": "a16c0cf9ab2c", "en": "On: the heroes that fo..", "de": "An: Auch die Helden, die dir folgen (Begleiter), haben eigene Abklingzeiten. Aus: nur der Held, den du spielst", "wo": ["tooltip="]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "mod": "npc-example", "version": "0.1.1", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["02fb866654ec004cc0586e5b23c7a5d310b004746e254dcde06f3d393bd1b56c"],
+      "texte": [
+        {"k": "9c765e86d000", "en": "Welcome, traveller. I ..", "de": "Willkommen, Reisender. Ich sammle, was andere wegwerfen: Tiere, die ihren Herrn verloren haben, und seltene Materialien. Was führt dich her?", "wo": ["text="]},
+        {"k": "fc7e3d2bd3fb", "en": "Browse pets", "de": "Tiere ansehen", "wo": ["label="]},
+        {"k": "f39e110c7cef", "en": "Trade in rare materials", "de": "Seltene Materialien tauschen", "wo": ["label="]},
+        {"k": "80495816f7f2", "en": "Who are you?", "de": "Wer bist du?", "wo": ["label="]},
+        {"k": "c015ad6ddaf8", "en": "Goodbye", "de": "Auf Wiedersehen", "wo": ["label="]},
+        {"k": "d3ce240302f6", "en": "Nirael, they call me. ..", "de": "Nirael nennt man mich. Es ist %02d:%02d Uhr. Tagsüber habe ich einen Platz an der Straße und nachts einen anderen.", "wo": ["about#0"]},
+        {"k": "76900f1bfd16", "en": "Back", "de": "Zurück", "wo": ["label="]},
+        {"k": "8b890e14dda7", "en": "Nirael: pets", "de": "Nirael: Tiere", "wo": ["panel#1"]},
+        {"k": "60b7806af1fb", "en": "A real shop would list..", "de": "Ein echter Laden würde hier Tiere anbieten, Gold nehmen", "wo": ["text#0"]},
+        {"k": "f54f2f531d25", "en": "then call gear.world.s..", "de": "und mit gear.world.spawn das gekaufte Tier rufen.", "wo": ["text#0"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["button#5"]},
+        {"k": "e714e7a92e36", "en": "Nirael: rare materials", "de": "Nirael: seltene Materialien", "wo": ["panel#1"]},
+        {"k": "2be7e1b360eb", "en": "Here you would pick th..", "de": "Hier würdest du Materialien zum Tauschen auswählen", "wo": ["text#0"]},
+        {"k": "d10a5ee63808", "en": "and get gold or an ite..", "de": "und Gold oder einen Gegenstand dafür bekommen.", "wo": ["text#0"]},
+        {"k": "ec5bf5e4b871", "en": "Nirael the Collector", "de": "Nirael die Sammlerin", "wo": ["en="]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["5e15ca0efd337299e42b38e740355146af68e3a050ec8d57a4a93793aa033e6a"],
+      "texte": [
+        {"k": "b67a9d5b9695", "en": "NPC example", "de": "NPC-Beispiel", "wo": ["name="]},
+        {"k": "de9dcea1433b", "en": "An example of gear.npc..", "de": "Ein Beispiel für gear.npc, die eigenen NPCs von Sacred Gear: Nirael die Sammlerin steht in der Nähe deines Helden, nutzt ein Modell des Spiels, hat einen eigenen Namen, spricht in Dialogseiten, öffnet über ihre Knöpfe ein Fenster des Mods und geht nach der Uhr des Spiels zwischen zwei Orten hin und her. Als Vorlage für einen eigenen NPC-Mod gedacht.", "wo": ["description="]},
+        {"k": "b8f804a75291", "en": "Place Nirael in a new ..", "de": "Nirael in ein neues Spiel setzen", "wo": ["label="]},
+        {"k": "675b57709222", "en": "The first time the mod..", "de": "Läuft der Mod zum ersten Mal in einem Spielstand, stellt er sie in die Nähe deines Helden. Ausgeschaltet rufst du sie mit der Taste (Vorgabe Strg+Umschalt+M)", "wo": ["tooltip="]},
+        {"k": "974406b7f45e", "en": "Call Nirael to the hero", "de": "Nirael zum Helden rufen", "wo": ["label="]}
+      ]
+    }
+  }
+}

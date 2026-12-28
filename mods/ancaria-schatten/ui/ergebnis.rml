@@ -1,0 +1,18 @@
+<rml>
+<head>
+    <title>Ergebnis</title>
+    <link type="text/rcss" href="ergebnis.rcss"/>
+</head>
+<body>
+<div id="ergebnis" class="window">
+    <div class="titlebar" id="e-titel"></div>
+    <div class="body">
+        <div class="reihe"><div class="bild" id="e-bild"></div><div class="worte"><div class="gross" id="e-gross"></div><div class="satz" id="e-text"></div></div></div>
+        <div class="satz zwei" id="e-zwei"></div>
+        <button class="haupt" id="e-kopieren" data-no-padkey=""></button>
+        <div class="meldung" id="e-meldung"></div>
+        <div class="paar"><button class="neben" id="e-nochmal" data-no-padkey=""></button><button class="neben" id="e-zu" data-no-padkey=""></button></div>
+    </div>
+</div>
+</body>
+</rml>

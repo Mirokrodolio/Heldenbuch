@@ -1,0 +1,52 @@
+{
+  "mod": "town-portal", "version": "0.4.0", "sprache": "de",
+  "gleich": ["2738b9fe6f9c", "3ead23e01625", "63e92676ca97", "a89fa1dd2db1", "a9f3a90887ac"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["35e13915a94ba9fe789c88e46c5979b941fd8193977133accfa0f0d843083eea"],
+      "code": [
+        {"suche": "{en = en, de = de}", "ersetze": "{en = de, de = de}"},
+        {"suche": "'town-portal.spot.' .. s.bit, s.name)", "ersetze": "'town-portal.spot.' .. s.bit, s.name.de or s.name)"}
+      ],
+      "texte": [
+        {"k": "f842397ccfb1", "en": "Town Portal Scroll", "de": "Stadtportal-Schriftrolle", "wo": ["en="]},
+        {"k": "307e0d4edce9", "en": "Point ", "de": "Punkt ", "wo": ["tostring#0or.."]},
+        {"k": "557d3402f5a5", "en": "Transfer portal", "de": "Transferportal", "wo": ["or"]},
+        {"k": "13dad82bb6f0", "en": "Town Portal", "de": "Stadtportal", "wo": ["en="], "nur": true},
+        {"k": "216ab681f754", "en": "Die Schriftrolle wirkt..", "de": "Die Schriftrolle wirkt hier nicht (kein Spiel oder geschlossenes Internet).", "wo": ["L#2"]},
+        {"k": "68a2131859a7", "en": "Ein Portal ist schon o..", "de": "Ein Portal ist schon offen: Geh erst hindurch, um zurückzukehren.", "wo": ["L#2"]},
+        {"k": "b5caaafd7dfe", "en": "Feinde in der Nähe: di..", "de": "Gegner sind in der Nähe: Die Schriftrolle wirkt nicht.", "wo": ["L#2"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["03b4a283d154b6a0fc253daa859cce0b988a0a0a45e449bde29f5ad56b92c608"],
+      "texte": [
+        {"k": "13dad82bb6f0", "en": "Town Portal", "de": "Stadtportal", "wo": ["name="]},
+        {"k": "23ae24e0d39f", "en": "The Town Portal Scroll..", "de": "Die Stadtportal-Schriftrolle: Wer sie liest, merkt sich seinen Standort und öffnet die Liste der Teleporter des Spiels (die du schon gefunden hast) ", "wo": ["description=.."]},
+        {"k": "2f90103ac57a", "en": "made again as a window..", "de": "als neues Fenster für Maus, Tastatur und Controller. Du kommst an dem Portal an, das du wählst; dort öffnet sich ein Portal des Mods ", "wo": ["description=...."]},
+        {"k": "fb9fee9bd7ae", "en": "for you, and stepping ..", "de": "für dich. Gehst du hindurch, bist du wieder an der alten Stelle, und es schließt sich. Händler verkaufen die Schriftrolle. Eigene Punkte kannst du hinzufügen (im Fenster oder in custom_teleports.lua). ", "wo": ["description=...."]},
+        {"k": "91378932c093", "en": "The portal and the spo..", "de": "Portal und Standort werden mit dem Spielstand gespeichert. Geht auch in Netzwerkspielen (LAN, offenes Internet): Das Portal gehört dir, die anderen sehen seine Figur.", "wo": ["description=.."]},
+        {"k": "26f094791fdc", "en": "Merchants sell the scr..", "de": "Händler verkaufen die Schriftrolle", "wo": ["label="]},
+        {"k": "291873e31ccb", "en": "Scroll", "de": "Schriftrolle", "wo": ["section="]},
+        {"k": "97e270f63bce", "en": "When the game stocks a..", "de": "Füllt das Spiel einen Händler auf, der Tränke verkauft (Reiter „Diverses“), kann der Mod Schriftrollen dazulegen", "wo": ["tooltip="]},
+        {"k": "a9032f62641d", "en": "Chance a merchant has ..", "de": "Chance, dass ein Händler Schriftrollen hat (%)", "wo": ["label="]},
+        {"k": "027ec5845983", "en": "Scrolls a merchant has..", "de": "Höchstens so viele Schriftrollen je Händler", "wo": ["label="]},
+        {"k": "bde26f083d4d", "en": "Not while enemies are ..", "de": "Nicht, solange Gegner in der Nähe sind", "wo": ["label="]},
+        {"k": "4228aeb07c41", "en": "Rules", "de": "Regeln", "wo": ["section="]},
+        {"k": "fe65a8828357", "en": "As the game's own tele..", "de": "Wie bei den Teleport-Tränken von ReBorn: Die Schriftrolle wirkt nicht, solange das Spiel Gegner in der Nähe meldet", "wo": ["tooltip="]},
+        {"k": "d7d8e4381927", "en": "Read a Town Portal Scr..", "de": "Stadtportal-Schriftrolle aus dem Rucksack lesen", "wo": ["label="]},
+        {"k": "e8b12c7fb12d", "en": "Edit your own teleport..", "de": "Eigene Teleportpunkte bearbeiten (hinzufügen / entfernen)", "wo": ["label="]},
+        {"k": "2fa84ceb2403", "en": "Close the portal list", "de": "Portalliste schließen", "wo": ["label="]}
+      ]
+    },
+    "ui/portal.rml": {
+      "sha256": ["fa7ba0bfa3d8d3e5a58b75dbe3bfa3bc419635c4b6c1b9e703667675edc51d22"],
+      "texte": [
+        {"k": "13dad82bb6f0", "en": "Town Portal", "de": "Stadtportal", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "c3812fc4acb8", "en": "Remove", "de": "Entfernen", "wo": ["rml:button@title"]},
+        {"k": "8dc08a0c777a", "en": "On-screen keyboard", "de": "Bildschirmtastatur", "wo": ["rml:button@title"]}
+      ]
+    }
+  }
+}

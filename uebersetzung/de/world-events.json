@@ -1,0 +1,152 @@
+{
+  "mod": "world-events", "version": "0.4.1", "sprache": "de",
+  "gleich": ["217564faea20", "42cb532e640c", "43edda062898", "5191fcae7bb8", "5da285733c42", "60f406d869d4", "b498f5fcd20e", "b7312287d6f9", "c2f921a17b9c", "c38946508784", "eed628ef85d9"],
+  "dateien": {
+    "bosses.lua": {
+      "sha256": ["8d3bc7543ede918b894744389255492941dee620e703ab3c303f3ee5cd8c17db"],
+      "texte": [
+        {"k": "63c72ae3ce76", "en": "Defeated", "de": "Besiegt", "wo": ["hp_text="]},
+        {"k": "5d14d08deb37", "en": "an item", "de": "ein Gegenstand", "wo": ["[]#0.."]}
+      ]
+    },
+    "core.lua": {
+      "sha256": ["0b08445ac3748962d144fdf7a9681b22f2cb78a7245c0d2f3c066957b4eaf0c0"],
+      "texte": [
+        {"k": "55a4469c260e", "en": "Orc hunt", "de": "Orkjagd", "wo": ["title="]},
+        {"k": "82654725fa5d", "en": "Slay 1000 orcs", "de": "Besiegt 1000 Orks", "wo": ["text="]},
+        {"k": "acd69818273a", "en": "orcs", "de": "Orks", "wo": ["unit="]},
+        {"k": "d3405e7a0db2", "en": "gold, an item", "de": "Gold, ein Gegenstand", "wo": ["reward="]},
+        {"k": "4ae0817af4fc", "en": "Rare 20%, Magic 30%, C..", "de": "Selten 20%, Magisch 30%, Einfach 50%", "wo": ["odds="]},
+        {"k": "506705ff5e20", "en": "Legendary 2%, Epic 8%,..", "de": "Legendär 2%, Episch 8%, Selten 25%, Magisch 30%, Einfach 35%", "wo": ["odds_next="]},
+        {"k": "f63891eb52a3", "en": "At 50% of the goal: 6 ..", "de": "Bei 50% des Ziels: 6-mal Orkkrieger x3 / Orkschamane erscheinen in deiner Nähe", "wo": ["hook="]},
+        {"k": "ad7b055b4a08", "en": "Your share: %d (%d nee..", "de": "Dein Anteil: %d (%d nötig für die Belohnung)", "wo": ["mine_text#0"]},
+        {"k": "103c0c89f291", "en": "Your share: %d", "de": "Dein Anteil: %d", "wo": ["mine_text#0"]},
+        {"k": "c0dd420afeab", "en": "Around ", "de": "Bei ", "wo": ["[]=.."]},
+        {"k": "d5453e8869ab", "en": "Time left: ", "de": "Restzeit: ", "wo": ["[]=.."]},
+        {"k": "bcbc793322d3", "en": "Reward: ", "de": "Belohnung: ", "wo": ["[]=.."]},
+        {"k": "1ee8f7531e33", "en": "Next: ", "de": "Als Nächstes: ", "wo": ["[]=.."]},
+        {"k": "97746264f14a", "en": "Item odds:", "de": "Chance auf Gegenstände:", "wo": ["[]="]},
+        {"k": "0d6165c493b0", "en": "  from %s%%: %s", "de": "  ab %s%%: %s", "wo": ["[]#0"]},
+        {"k": "ec121a3b1a0d", "en": "Rolled when the event ..", "de": "Gewürfelt wird am Ende des Ereignisses, mit der höchsten erreichten Zeile.", "wo": ["[]="]},
+        {"k": "e0f2849d1a75", "en": "Completed!", "de": "Geschafft!", "wo": ["[]=andor", "text=andor", "line2=andor"]},
+        {"k": "031a8f0f659d", "en": "Failed", "de": "Gescheitert", "wo": ["[]=or", "text=or", "line2=or"]},
+        {"k": "ab3abf17dae0", "en": "%d heroes took part", "de": "%d Helden haben mitgemacht", "wo": ["[]#0"]}
+      ]
+    },
+    "draw.lua": {
+      "sha256": ["f559c52d16cf85cb3cf3883a51c4170610582711a666e1f2dd8fb5dc4077d3a1"],
+      "texte": [
+        {"k": "226ba18bbcdb", "en": " more", "de": " weitere", "wo": ["more#0..", "boss_more#0.."]},
+        {"k": "63c72ae3ce76", "en": "Defeated", "de": "Besiegt", "wo": ["[]=and.."]},
+        {"k": "52e86deffb89", "en": " by ", "de": " von ", "wo": ["[]#0.."]},
+        {"k": "6e90985a204e", "en": "Health: ", "de": "Lebensenergie: ", "wo": ["[]#0.."]},
+        {"k": "bcbc793322d3", "en": "Reward: ", "de": "Belohnung: ", "wo": ["[]=.."]}
+      ]
+    },
+    "hooks.lua": {
+      "sha256": ["02012697e8d751c6fc09591db735b8a7530a1d7a38bf877966c3fb4e6964ddda"],
+      "texte": [
+        {"k": "2447decee52b", "en": "When the event starts", "de": "Zu Beginn des Ereignisses", "wo": ["return"]},
+        {"k": "a9312ba705a8", "en": "When the goal is reached", "de": "Wenn das Ziel erreicht ist", "wo": ["return"]},
+        {"k": "bd9eb5deb379", "en": "When the time runs out", "de": "Wenn die Zeit abläuft", "wo": ["return"]},
+        {"k": "ad83814c3e6c", "en": "When %s has defeated %..", "de": "Wenn %s %d x %s%s besiegt hat", "wo": ["#0"]},
+        {"k": "afe76787bb49", "en": "a hero", "de": "ein Held", "wo": ["format#0andor"]},
+        {"k": "947c8212c99f", "en": "the realm", "de": "die Gemeinschaft", "wo": ["format#0or"]},
+        {"k": "759e93391970", "en": " in region ", "de": " in Region ", "wo": ["format#0.."]},
+        {"k": "3029db7d5062", "en": "After ", "de": "Nach ", "wo": ["return.."]},
+        {"k": "d77629c73955", "en": "At ", "de": "Bei ", "wo": ["return.."]},
+        {"k": "428dd19bca48", "en": " of the goal", "de": " des Ziels", "wo": [".."]},
+        {"k": "b14ae137ce53", "en": "%d of %s appear around..", "de": "%d-mal %s erscheint in deiner Nähe", "wo": ["#0"]},
+        {"k": "b2cfa35dc2e8", "en": "the boss %s (%s health..", "de": "der Boss %s (%s Leben, %s Schaden) %s", "wo": ["#0"]},
+        {"k": "95cb03148b62", "en": "rises from the nearest ", "de": "entsteht aus dem nächsten ", "wo": ["format#0.."]},
+        {"k": "e86aee8bd4c1", "en": "appears around you", "de": "erscheint in deiner Nähe", "wo": ["format#3or"]},
+        {"k": "5d14d08deb37", "en": "an item", "de": "ein Gegenstand", "wo": ["what#0.."]},
+        {"k": "7e9c2eae3014", "en": " of quality ", "de": " der Qualität ", "wo": ["what#0.."]},
+        {"k": "049196b6d37a", "en": ", level ", "de": ", Stufe ", "wo": ["what#0.."]},
+        {"k": "cfd44e0c30c7", "en": "%s%s drops for you", "de": "für dich fällt: %s%s", "wo": ["#0"]},
+        {"k": "209f3b5282c5", "en": "%d gold drops for you", "de": "für dich fallen %d Gold", "wo": ["#0"]}
+      ]
+    },
+    "localevents.lua": {
+      "sha256": ["2c589e7946fd6518b8b9a9e952e3c04dd376e27d2b84d15005eff2d6c830ab63"],
+      "texte": [
+        {"k": "55a4469c260e", "en": "Orc hunt", "de": "Orkjagd", "wo": ["title="]},
+        {"k": "acd69818273a", "en": "orcs", "de": "Orks", "wo": ["unit="]},
+        {"k": "e87a30d11edf", "en": "Halfway! The orcs send..", "de": "Die Hälfte ist geschafft! Die Orks schicken Hilfe.", "wo": ["text="]},
+        {"k": "a349b48b9af2", "en": "Defeat %d %s", "de": "Besiege %d %s", "wo": ["text#0"]}
+      ]
+    },
+    "main.lua": {
+      "sha256": ["a0a396310654beac27568001faf4ee5275b3a1a6e2e22ac678ab343020903283"],
+      "texte": [
+        {"k": "36c7016d26d9", "en": "World event", "de": "Weltereignis", "wo": ["spawn_boss#1or", "message#0or", "run_action#1or"]},
+        {"k": "365a287f00fe", "en": " has appeared!", "de": " ist erschienen!", "wo": ["message#0.."]},
+        {"k": "bcbc793322d3", "en": "Reward: ", "de": "Belohnung: ", "wo": ["message#1.."]},
+        {"k": "725d640934cb", "en": " was defeated!", "de": " wurde besiegt!", "wo": ["message#1.."]},
+        {"k": "75bf7d8563d9", "en": "World events: always /..", "de": "Weltereignisse: immer / nur mit Alt", "wo": ["menu_item#1"]},
+        {"k": "4cc695bb8311", "en": "World events: pin / un..", "de": "Weltereignisse: Einzelheiten anheften / lösen", "wo": ["menu_item#1"]},
+        {"k": "f5c06419cfd7", "en": "World events: region b..", "de": "Weltereignisse: Anzeige für Regionsboss an / aus", "wo": ["menu_item#1"]},
+        {"k": "3bc417004a0b", "en": "World events: boss hea..", "de": "Weltereignisse: Lebensbalken der Bosse an / aus", "wo": ["menu_item#1"]},
+        {"k": "069da1158a67", "en": "Boss name", "de": "Name des Bosses", "wo": ["name="]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["ae82e1cbdc2b5c61e6ebeee476f5758bc730705ab66a3fa0dd0ac1b18257f21b"],
+      "texte": [
+        {"k": "22a525592d5d", "en": "World events", "de": "Weltereignisse", "wo": ["name="]},
+        {"k": "de825cca824d", "en": "Shows the game server'..", "de": "Zeigt das Weltereignis des Spielservers (ein gemeinsames Ziel wie „besiegt 1000 Orks in 2 Stunden“) als kleine verschiebbare Anzeige mit Ringen für Fortschritt und Zeit. Braucht einen Sacred-Gear-Spielserver mit dem Skript world_events.", "wo": ["description="]},
+        {"k": "0a026cdcf8db", "en": "Show the bar", "de": "Anzeige zeigen", "wo": ["label="]},
+        {"k": "88bbc75dfba2", "en": "Progress bar", "de": "Fortschrittsanzeige", "wo": ["section="]},
+        {"k": "bcf99ef5fcb7", "en": "Always while an event ..", "de": "Immer, solange ein Ereignis läuft", "wo": ["label="]},
+        {"k": "76eb601e0fd4", "en": "Only while Alt is held", "de": "Nur solange Alt gedrückt ist", "wo": ["label="]},
+        {"k": "3690a9c0ebd2", "en": "Move it with the layou..", "de": "Verschieben im Layout-Editor (Alt halten, dann „Layout ändern“). Einzelheiten erscheinen unter der Maus oder solange Alt gedrückt ist. Im Mod-Menü des Controllers gibt es Einträge zum Umschalten und Anheften.", "wo": ["tooltip="]},
+        {"k": "1daaa38f33cd", "en": "Where", "de": "Wo", "wo": ["label="]},
+        {"k": "dbfcbdee5ce6", "en": "Where the event counts", "de": "Wo das Ereignis zählt", "wo": ["label="]},
+        {"k": "dcc10bfd55ac", "en": "Everywhere", "de": "Überall", "wo": ["label="]},
+        {"k": "e7643539a89d", "en": "Events of one sector o..", "de": "Ereignisse für ein bestimmtes Gebiet zählen nur dort; die Anzeige erscheint, solange du dort bist. Ereignisse ohne Gebiet erscheinen überall.", "wo": ["tooltip="]},
+        {"k": "be89b1ee48e2", "en": "Pulse at 25, 50 and 75 %", "de": "Aufleuchten bei 25, 50 und 75 %", "wo": ["label="]},
+        {"k": "aa00d362f1df", "en": "The pill glows briefly..", "de": "Die Anzeige leuchtet kurz auf, wenn wieder ein Viertel des Ziels geschafft ist", "wo": ["tooltip="]},
+        {"k": "9809cc354c2f", "en": "Show the region boss p..", "de": "Fortschritt zum Regionsboss zeigen", "wo": ["label="]},
+        {"k": "0fa668e054e5", "en": "A second slim pill (te..", "de": "Eine zweite schmale Anzeige (türkis) unter dem Ereignis, solange du in einer Region bist, die Siege für ihren Regionsboss zählt: Siege / nötig und der Anteil, gezählt vom Spiel selbst (der Mod „Regionszähler“ kann die nötige Zahl ändern). Alle Anzeigen lassen sich zusammen verschieben.", "wo": ["tooltip="]},
+        {"k": "cd08ed884494", "en": "Without a server", "de": "Ohne Server", "wo": ["label="]},
+        {"k": "f30e3081cb49", "en": "Single player", "de": "Einzelspieler", "wo": ["section="]},
+        {"k": "ee6e93b17c0c", "en": "Run the events here (e..", "de": "Ereignisse hier ausführen (events.json)", "wo": ["label="]},
+        {"k": "e66b291192aa", "en": "Do nothing", "de": "Nichts tun", "wo": ["label="]},
+        {"k": "709d8c2f40d3", "en": "In single player or a ..", "de": "Im Einzelspieler oder in einem LAN-Spiel ohne Server für Weltereignisse führt der Mod die Ereignisse aus seiner events.json selbst aus (beim ersten Mal schreibt er eine kleine zum Bearbeiten; ein Server-Export hat dasselbe Format): Er zählt deine Siege, zeigt die Anzeige und löst Wellen, Gegenstände, Gold und Meldungen für dich aus.", "wo": ["tooltip="]},
+        {"k": "e9cc29d67c71", "en": "Draw the game's boss r..", "de": "Den Bossring des Spiels unter Bosse zeichnen", "wo": ["label="]},
+        {"k": "ea3e84cba0e7", "en": "World bosses", "de": "Weltbosse", "wo": ["section="]},
+        {"k": "b5f4adf79e27", "en": "The red spiky circle t..", "de": "Der rote gezackte Kreis, den das Spiel unter seine eigenen Bosse zeichnet; braucht ein Sacred Gear mit creature:set_flags", "wo": ["tooltip="]},
+        {"k": "d6b097e33369", "en": "Show the boss health bar", "de": "Lebensbalken der Bosse zeigen", "wo": ["label="]},
+        {"k": "04bcadcfa72f", "en": "A name and a health ba..", "de": "Name und Lebensbalken für jeden Weltboss (aus einem Ereignis: eine Kreatur mit viel mehr Lebensenergie, Schaden und etwas Rüstung; oder was der Server ankündigt). Verschieben im Layout-Editor. Klicks gehen hindurch.", "wo": ["tooltip="]},
+        {"k": "173c075a4edb", "en": "Show the result for a ..", "de": "Das Ergebnis eine Weile zeigen", "wo": ["label="]},
+        {"k": "e80958d58884", "en": "After an event ends, o..", "de": "Nach dem Ende eines Ereignisses sagt eine kurze Zeile, ob ihr es geschafft habt, und verblasst dann (der Server legt die Dauer fest, sonst 2 Minuten)", "wo": ["tooltip="]}
+      ]
+    },
+    "regions.lua": {
+      "sha256": ["29b8db11242edd6a09970b0edda3b170b81a6572f1f5db233df64f0f3a334791"],
+      "texte": [
+        {"k": "8fb47de1b1a2", "en": "The region boss is due", "de": "Der Regionsboss ist fällig", "wo": ["tip{}andor"]},
+        {"k": "a3b7553f67bd", "en": "%s kills (%d%%)", "de": "%s Siege (%d%%)", "wo": ["tip#0"]},
+        {"k": "85612c4c6222", "en": " kills until the regio..", "de": " Siege bis zum Regionsboss", "wo": ["[]=.."]},
+        {"k": "f91f30125ca3", "en": "The game's own count: ..", "de": "Gezählt vom Spiel selbst: Es fängt neu an, wenn du die Region verlässt.", "wo": ["[]="]},
+        {"k": "c32134511bf6", "en": "Other regions this ses..", "de": "Andere Regionen in dieser Sitzung:", "wo": ["[]="]},
+        {"k": "a52ff550b4c7", "en": "kills", "de": "Siege", "wo": ["unit="]},
+        {"k": "6a763889c6d0", "en": "Boss time!", "de": "Bosszeit!", "wo": ["line2=andor"]},
+        {"k": "f283bba8d114", "en": " kills", "de": " Siege", "wo": ["line2#0.."]},
+        {"k": "0c8ffc174688", "en": "Desert", "de": "Wüste", "wo": ["name="]}
+      ]
+    },
+    "ui/boss.rml": {
+      "sha256": ["a795935e147434c6d5f2d910d0f680d2640251d3b2d96fc2b4b92c196496a4ed"],
+      "texte": [
+        {"k": "b92647137ecf", "en": "World boss", "de": "Weltboss", "wo": ["rml:title", "rml:div@data-title"]}
+      ]
+    },
+    "ui/events.rml": {
+      "sha256": ["130f6e824176e97247dcc38eb26f7196beef25ad53dc633c89857d364854f745"],
+      "texte": [
+        {"k": "22a525592d5d", "en": "World events", "de": "Weltereignisse", "wo": ["rml:title", "rml:div@data-title"]}
+      ]
+    }
+  }
+}

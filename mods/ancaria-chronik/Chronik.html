@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heldenchronik</title>
+<style>
+:root { --tinte: #35230e; --blass: #6e5226; --rot: #8a2410; --linie: #8a6a34; }
+* { box-sizing: border-box; }
+html { background: #241a10; }
+body { margin: 0; color: var(--tinte); font: 19px/1.62 "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  background: radial-gradient(ellipse at 50% 0, #4a3520, #1c130b 75%) fixed; }
+.rolle { position: relative; max-width: 880px; margin: 40px auto; padding: 70px 84px 80px; background:
+  radial-gradient(ellipse at 15% 12%, #fff4d455, transparent 45%), radial-gradient(ellipse at 85% 70%, #c9a86a55, transparent 50%),
+  radial-gradient(ellipse at 30% 88%, #b8935533, transparent 40%), linear-gradient(#f1e0b4, #e6d09c);
+  box-shadow: 0 0 0 1px #6b4a22, 0 0 90px #7a5426 inset, 0 0 24px #6b4418aa inset, 0 18px 60px #000a; }
+.rolle::before { content: ""; position: absolute; inset: 22px; border: 3px double #8a6a34aa; pointer-events: none; }
+h1, h2, h3, .knr { text-align: center; font-weight: normal; }
+h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.15; margin: 0; color: #4a1e0c; }
+.unter { text-align: center; color: var(--blass); margin: 8px 0 0; font-style: italic; }
+.zier { display: flex; align-items: center; gap: 14px; max-width: 420px; margin: 26px auto; color: var(--rot); }
+.zier::before, .zier::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--linie), transparent); }
+nav { columns: 2; column-gap: 40px; font-size: 16px; margin: 0 0 40px; }
+nav a { display: flex; gap: 10px; break-inside: avoid; color: var(--tinte); text-decoration: none; padding: 5px 0; border-bottom: 1px dotted #8a6a3488; }
+nav a:hover, nav a:focus { color: var(--rot); }
+nav b { font-weight: normal; color: var(--rot); min-width: 1.6em; text-align: right; }
+section { margin: 58px 0 0; scroll-margin-top: 80px; }
+.knr { font-size: 15px; letter-spacing: .12em; color: #8a5a2c; margin: 0; }
+h2 { font-size: 32px; line-height: 1.2; margin: 2px 0 4px; color: #4a1e0c; }
+h3 { font-size: 22px; margin: 34px 0 10px; color: #4a1e0c; }
+.kopfzeile { text-align: center; font-size: 15px; color: var(--blass); margin: 0 0 22px; }
+p { margin: 0 0 .85em; hyphens: auto; }
+.erster::first-letter { float: left; font-size: 3.5em; line-height: .82; padding: .06em .1em 0 0; color: var(--rot); }
+.schluss { text-align: center; font-style: italic; color: var(--blass); margin-top: 40px; }
+.karte { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto; border: 1px solid var(--linie); }
+.stationen { columns: 2; column-gap: 40px; list-style: none; padding: 0; margin: 22px 0 0; font-size: 16px; }
+.stationen li { break-inside: avoid; padding: 4px 0; }
+.stationen b { display: inline-block; width: 1.8em; height: 1.8em; line-height: 1.8em; margin-right: .6em; text-align: center; font-weight: normal; font-size: 13px; border-radius: 50%; background: var(--rot); color: #fff2d0; }
+.stationen i { color: var(--blass); font-size: 14px; }
+.zahlen { display: grid; grid-template-columns: 1fr 1fr; gap: 0 44px; font-size: 17px; }
+.zahlen div { display: flex; justify-content: space-between; gap: 16px; border-bottom: 1px solid #8a6a3444; padding: 3px 0; }
+.zahlen span:last-child { color: var(--rot); text-align: right; }
+.balken { font-size: 16px; margin: 0 0 9px; }
+.balken div { display: flex; justify-content: space-between; line-height: 1.4; }
+.balken i { display: block; height: 7px; background: linear-gradient(90deg, var(--rot) var(--w), #a48c5c44 var(--w)); }
+.leiste { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; padding: 10px 16px; background: #1c130bf2; color: #e8d8a8; font-size: 16px; }
+.leiste button, .leiste select { font: inherit; color: #f4e2b4; background: #3a2a18; border: 1px solid #8a6a34; padding: 6px 16px; cursor: pointer; }
+.leiste button:hover, .leiste select:hover { background: #5a3a1c; }
+.leiste[hidden] { display: none; }
+.leer { text-align: center; padding: 50px 0 20px; }
+.wahl { text-align: center; margin-top: 24px; }
+.wahl button { font: inherit; font-size: 17px; color: #fff2d0; background: var(--rot); border: 1px solid #5a1e0c; padding: 9px 20px; cursor: pointer; }
+.wahl button:hover { background: #a84420; }
+@media (max-width: 720px) { body { font-size: 17px; } .rolle { margin: 0; padding: 44px 30px 60px; } .rolle::before { inset: 10px; } nav, .stationen { columns: 1; } .zahlen { grid-template-columns: 1fr; } }
+@media print { html, body { background: none; } .leiste { display: none; } .rolle { box-shadow: none; margin: 0; max-width: none; } section { break-inside: avoid-page; } }
+</style>
+</head>
+<body>
+<div class="leiste" id="leiste"></div>
+<main class="rolle" id="rolle"></main>
+<script>
+window.CHRONIKEN = {};
+</script>
+<script src="chronik-daten.txt" charset="utf-8"></script>
+<script>
+const LAND =
+  'M1097 1220L1108 1231L1120 1243L1131 1254L1143 1266L1154 1273L1166 1269L1177 1261L1188 1266L1200 1273L1211 1269L1223 1257L1234 1246L1246 1239L1257 1243L1268 1250L1280 1246L1291 1239L1303 1243L1314 1254L1326 1266L1337 1277L1348 1289L1360 1296L1371 1292L1383 1284L1394 1289L1406 1296L1417 1292L1429 1284L1440 1289L1451 1296L1463 1292L1474 1284L1486 1289L1497 1296L1509 1292L1520 1284L1531 1289L1543 1296L1554 1292L1566 1280L1577 1269L1589 1257L1600 1246L1612 1234L1623 1223L1634 1216L1646 1220L1657 1227L1669 1223L1680 1216L1692 1220L1703 1227L1714 1223L1726 1216L1737 1220L1749 1231L1760 1243L1772 1254L1783 1266L1795 1277L1806 1289L1817 1300L1829 1312L1836 1323L1832 1334L1825 1346L1829 1357L1840 1369L1852 1380L1863 1392L1875 1403L1882 1415L1877 1426L1870 1438L1875 1449L1886 1460L1897 1472L1905 1483L1900 1495L1893 1506L1897 1518L1909 1529L1920 1541L1932 1552L1943 1564L1955 1575L1966 1586L1978 1598L1989 1609L2000 1621L2012 1632L2019 1644L2015 1655L2008 1667L2012 1678L2019 1690L2015 1701L2003 1712L1992 1724L1980 1735L1969 1747L1958 1758L1946 1770L1935 1781L1923 1793L1916 1804L1920 1816L1927 1827L1923 1838L1916 1850L1920 1861L1927 1873L1923 1884L1916 1896L1920 1907L1932 1919L1943 1930L1955 1942L1966 1953L1978 1964L1989 1976L1996 1987L1992 1999L1985 2010L1989 2022L1996 2033L1992 2045L1980 2056L1969 2068L1958 2079L1946 2090L1935 2102L1923 2113L1912 2125L1900 2136L1889 2148L1877 2159L1866 2171L1855 2182L1843 2189L1832 2185L1820 2178L1809 2182L1797 2194L1786 2205L1775 2216L1763 2228L1752 2239L1740 2251L1729 2262L1717 2274L1706 2285L1694 2297L1683 2304L1672 2299L1660 2292L1649 2297L1637 2308L1626 2320L1619 2331L1623 2342L1630 2354L1626 2365L1619 2377L1623 2388L1634 2400L1646 2411L1657 2418L1669 2414L1680 2403L1692 2391L1703 2380L1714 2368L1726 2357L1737 2345L1749 2338L1760 2342L1772 2350L1783 2345L1795 2338L1806 2342L1817 2354L1829 2365L1840 2377L1852 2388L1859 2400L1855 2411L1847 2423L1852 2434L1859 2446L1855 2457L1843 2468L1832 2480L1820 2491L1809 2503L1797 2514L1786 2526L1775 2537L1763 2549L1752 2560L1740 2572L1729 2583L1717 2594L1706 2602L1694 2597L1683 2590L1672 2594L1660 2602L1649 2597L1637 2586L1626 2574L1614 2567L1603 2572L1592 2579L1580 2574L1569 2567L1557 2572L1546 2579L1534 2574L1523 2563L1511 2551L1500 2544L1489 2549L1477 2556L1466 2551L1454 2544L1443 2549L1431 2556L1420 2551L1409 2540L1397 2529L1386 2517L1374 2506L1363 2494L1351 2483L1340 2476L1328 2480L1317 2487L1306 2483L1294 2476L1283 2480L1271 2491L1260 2503L1253 2514L1257 2526L1264 2537L1260 2549L1248 2560L1237 2572L1230 2583L1234 2594L1241 2606L1237 2617L1226 2629L1214 2640L1203 2652L1191 2663L1180 2675L1168 2686L1157 2698L1145 2709L1134 2720L1123 2732L1111 2743L1100 2755L1088 2762L1077 2758L1065 2750L1054 2755L1043 2762L1031 2758L1020 2746L1008 2735L997 2723L985 2712L974 2705L962 2709L951 2716L940 2712L928 2705L917 2709L905 2716L894 2712L882 2705L871 2709L860 2716L848 2712L837 2700L825 2689L814 2677L802 2666L791 2655L780 2643L768 2636L757 2640L745 2647L734 2643L722 2636L711 2640L699 2652L688 2663L677 2675L665 2686L654 2698L642 2709L631 2720L619 2732L608 2743L597 2755L585 2766L574 2778L562 2785L551 2781L539 2773L528 2778L516 2789L505 2801L494 2812L482 2824L471 2831L459 2826L448 2819L436 2824L425 2831L414 2826L402 2819L391 2824L379 2831L368 2826L356 2819L345 2824L333 2831L322 2826L311 2819L299 2824L288 2831L276 2826L265 2819L253 2824L242 2831L231 2826L219 2819L208 2824L196 2831L185 2826L173 2819L162 2824L150 2831L139 2826L128 2815L116 2803L105 2796L93 2801L82 2808L70 2803L59 2792L48 2781L36 2769L25 2758L13 2746L2 2735L-4 2723L0 2712L6 2700L2 2689L-4 2677L0 2666L10 2655L22 2643L33 2632L45 2620L56 2609L68 2597L75 2586L70 2574L63 2563L68 2551L75 2540L70 2529L63 2517L68 2506L79 2494L90 2483L102 2471L113 2460L125 2448L136 2437L148 2425L159 2414L170 2403L182 2391L193 2380L205 2368L216 2357L228 2345L235 2334L231 2322L223 2311L228 2299L235 2288L231 2277L223 2265L228 2254L235 2242L231 2231L223 2219L228 2208L235 2196L231 2185L223 2173L228 2162L235 2151L231 2139L219 2128L208 2116L196 2105L185 2093L173 2082L162 2070L150 2059L139 2048L128 2036L116 2025L105 2013L93 2002L82 1990L70 1979L63 1967L68 1956L75 1944L70 1933L63 1922L68 1910L79 1899L90 1887L102 1876L113 1864L125 1857L136 1861L148 1869L159 1864L170 1857L182 1861L193 1869L205 1864L216 1857L228 1861L239 1869L251 1864L262 1853L273 1841L281 1830L276 1818L269 1807L273 1796L281 1784L276 1773L265 1761L253 1750L242 1743L231 1747L219 1754L208 1750L196 1738L185 1727L173 1715L162 1704L150 1692L139 1681L128 1670L116 1658L109 1647L113 1635L120 1624L116 1612L109 1601L113 1589L120 1578L116 1566L109 1555L113 1544L120 1532L116 1521L105 1509L93 1498L86 1486L90 1475L98 1463L93 1452L82 1440L70 1429L59 1418L48 1406L36 1395L25 1383L13 1372L2 1360L-4 1349L0 1337L6 1326L2 1314L-4 1303L0 1292L6 1280L2 1269L-4 1257L0 1246L6 1234L2 1223L-4 1211L0 1200L6 1188L2 1177L-4 1166L0 1154L10 1143L22 1131L29 1120L25 1108L18 1097L22 1085L33 1074L45 1062L56 1051L68 1040L79 1032L90 1037L102 1044L113 1040L125 1032L136 1037L148 1044L159 1040L170 1032L182 1037L193 1044L205 1040L216 1028L228 1017L239 1005L251 994L258 982L253 971L246 959L251 948L258 936L253 925L242 914L231 902L223 891L228 879L235 868L231 856L223 845L228 833L235 822L231 810L219 799L208 788L201 776L205 765L212 753L208 742L201 730L205 719L212 707L208 696L201 684L205 673L216 662L228 650L239 639L251 627L262 616L273 604L285 593L296 581L308 574L319 579L331 590L342 601L353 613L365 624L372 636L368 647L361 659L365 670L376 682L388 693L399 705L411 716L422 723L434 719L445 712L456 716L468 723L479 719L491 712L502 716L514 723L525 719L536 712L548 716L559 723L571 719L582 707L594 696L601 684L597 673L589 662L594 650L601 639L597 627L589 616L594 604L601 593L597 581L589 570L594 558L601 547L597 536L589 524L594 513L601 501L597 490L589 478L594 467L601 455L597 444L585 432L574 421L566 410L571 398L578 387L574 375L566 364L571 352L582 341L594 329L605 318L617 307L628 299L639 304L651 311L662 307L674 295L685 284L697 276L708 281L719 288L731 284L742 272L754 261L765 249L777 238L788 226L800 215L811 208L822 212L834 219L845 215L857 208L868 212L880 219L891 215L902 203L914 192L921 181L917 169L910 158L914 146L921 135L917 123L910 112L914 100L925 89L937 77L948 66L960 55L971 43L983 32L994 24L1005 29L1017 36L1028 32L1040 24L1051 29L1063 40L1074 52L1085 63L1097 75L1108 82L1120 77L1131 70L1143 75L1154 86L1166 97L1177 105L1188 100L1200 93L1211 97L1223 109L1234 120L1246 132L1257 143L1268 155L1280 166L1291 178L1303 189L1314 201L1326 212L1337 223L1348 235L1360 246L1371 258L1383 269L1394 281L1401 292L1397 304L1390 315L1394 327L1401 338L1397 349L1390 361L1394 372L1406 384L1417 395L1429 407L1440 418L1451 425L1463 421L1474 414L1486 418L1497 430L1509 441L1520 453L1531 464L1543 475L1554 487L1566 498L1577 510L1589 521L1600 533L1607 544L1603 556L1596 567L1600 579L1612 590L1623 601L1634 609L1646 604L1657 597L1669 601L1680 613L1692 624L1703 632L1714 627L1726 620L1737 624L1749 636L1760 647L1772 659L1783 670L1795 682L1806 693L1817 705L1829 716L1836 727L1832 739L1825 750L1829 762L1840 773L1852 785L1863 796L1875 808L1886 819L1897 831L1909 842L1920 853L1927 865L1923 876L1916 888L1920 899L1927 911L1923 922L1912 934L1900 945L1889 957L1877 968L1870 979L1875 991L1882 1002L1877 1014L1866 1025L1855 1037L1843 1048L1832 1060L1820 1071L1809 1083L1797 1094L1786 1105L1775 1113L1763 1108L1752 1101L1740 1105L1729 1113L1717 1108L1706 1097L1694 1085L1683 1074L1672 1062L1660 1055L1649 1060L1637 1067L1626 1062L1614 1055L1603 1060L1592 1067L1580 1062L1569 1055L1557 1060L1546 1071L1534 1083L1523 1090L1511 1085L1500 1078L1489 1083L1477 1094L1466 1105L1454 1117L1443 1128L1431 1140L1420 1151L1409 1158L1397 1154L1386 1147L1374 1151L1363 1163L1351 1174L1340 1181L1328 1177L1317 1170L1306 1174L1294 1181L1283 1177L1271 1170L1260 1174L1248 1181L1237 1177L1226 1166L1214 1154L1203 1143L1191 1131L1180 1124L1168 1128L1157 1135L1145 1131L1134 1124L1123 1128L1111 1140L1100 1151L1088 1163L1077 1174L1070 1186L1074 1197L1085 1209ZM597 994L589 982L594 971L605 959L617 948L628 936L639 925L651 914L662 902L669 891L665 879L658 868L662 856L669 845L665 833L654 822L642 810L631 803L619 808L608 819L597 831L585 842L574 853L562 865L551 876L539 888L528 899L521 911L525 922L532 934L528 945L516 957L505 968L494 979L482 991L471 1002L459 1014L448 1021L436 1017L425 1009L414 1014L402 1025L391 1037L379 1048L368 1060L361 1071L365 1083L372 1094L368 1105L361 1117L365 1128L376 1135L388 1131L399 1124L411 1128L422 1135L434 1131L445 1120L456 1108L468 1101L479 1105L491 1113L502 1108L514 1101L525 1105L536 1113L548 1108L559 1097L571 1085L582 1074L594 1062L601 1051L597 1040L589 1028L594 1017L601 1005ZM1303 2159L1314 2171L1326 2182L1337 2194L1348 2205L1356 2216L1351 2228L1344 2239L1348 2251L1360 2262L1371 2274L1383 2281L1394 2277L1406 2269L1417 2274L1429 2281L1440 2277L1447 2265L1443 2254L1436 2242L1440 2231L1447 2219L1443 2208L1436 2196L1440 2185L1447 2173L1443 2162L1436 2151L1440 2139L1447 2128L1443 2116L1431 2105L1420 2093L1409 2082L1397 2070L1386 2063L1374 2068L1363 2079L1351 2090L1340 2102L1328 2113L1317 2125L1306 2136L1298 2148ZM985 716L974 723L962 719L951 712L940 716L928 723L917 719L905 712L894 716L882 723L871 719L860 712L848 716L837 723L825 719L814 707L802 696L791 684L780 673L768 666L757 670L745 682L734 693L727 705L731 716L742 727L754 739L765 750L777 762L788 773L800 785L811 796L822 808L834 815L845 810L857 803L868 808L880 815L891 810L902 799L914 788L925 780L937 785L948 792L960 788L971 780L983 785L994 796L1005 808L1013 819L1008 831L1001 842L1005 853L1013 865L1008 876L997 888L985 899L978 911L983 922L990 934L985 945L974 957L962 968L955 979L960 991L967 1002L962 1014L955 1025L960 1037L971 1044L983 1040L994 1032L1005 1037L1017 1044L1028 1040L1035 1028L1031 1017L1024 1005L1028 994L1035 982L1031 971L1024 959L1028 948L1040 936L1051 925L1058 914L1054 902L1047 891L1051 879L1058 868L1054 856L1047 845L1051 833L1058 822L1054 810L1047 799L1051 788L1058 776L1054 765L1043 753L1031 742L1020 730L1008 719L997 712Z';
+const SVG = 'http://www.w3.org/2000/svg';
+const auf = (tx, ty) => [0.357408 * (tx - ty) + 1018.75, 0.357936 * (tx + ty) - 186.947];
+
+function el(art, klasse, text) {
+  const e = document.createElement(art);
+  if (klasse) e.className = klasse;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function sv(eltern, art, werte, text) {
+  const e = document.createElementNS(SVG, art);
+  for (const k in werte) e.setAttribute(k, werte[k]);
+  if (text != null) e.textContent = text;
+  eltern.append(e);
+  return e;
+}
+const liste = x => (Array.isArray(x) ? x : []);
+
+function karte(c) {
+  const s = document.createElementNS(SVG, 'svg');
+  s.setAttribute('viewBox', '0 0 2048 2816');
+  s.setAttribute('class', 'karte');
+  s.setAttribute('role', 'img');
+  s.setAttribute('aria-label', c.worte.reise);
+  sv(s, 'rect', { width: 2048, height: 2816, fill: '#dcc48c' });
+  sv(sv(s, 'clipPath', { id: 'blatt' }), 'rect', { x: 44, y: 44, width: 1960, height: 2728 });
+  const l = sv(s, 'g', { 'clip-path': 'url(#blatt)' });
+  for (let i = 1; i < 4; i++)
+    sv(l, 'path', {
+      d: LAND,
+      fill: 'none',
+      stroke: '#8a6a34',
+      'stroke-width': i * 22,
+      'stroke-opacity': 0.1,
+      'stroke-linejoin': 'round',
+    });
+  sv(l, 'path', {
+    d: LAND,
+    fill: '#efddae',
+    stroke: '#6b4a22',
+    'stroke-width': 7,
+    'stroke-linejoin': 'round',
+    'fill-rule': 'evenodd',
+  });
+  const g = sv(s, 'g', { transform: 'translate(1790 270) scale(.8)', fill: '#8a5a2c', stroke: '#6b4a22', 'stroke-width': 3 });
+  sv(g, 'circle', { r: 120, fill: 'none' });
+  sv(g, 'circle', { r: 104, fill: 'none' });
+  for (let i = 0; i < 8; i++)
+    sv(g, 'path', {
+      d: i % 2 ? 'M0 -92L16 -16L0 0L-16 -16Z' : 'M0 -170L22 -22L0 0L-22 -22Z',
+      transform: 'rotate(' + i * 45 + ')',
+      'fill-opacity': i % 2 ? 0.35 : 0.8,
+    });
+  for (const w of liste(c.weg)) {
+    let d = '';
+    for (let i = 0; i < w.length; i += 2) {
+      const [x, y] = auf(w[i], w[i + 1]);
+      d += (i ? 'L' : 'M') + x.toFixed(0) + ' ' + y.toFixed(0);
+    }
+    if (w.length > 2)
+      sv(s, 'path', {
+        d,
+        fill: 'none',
+        stroke: '#b01c0c',
+        'stroke-width': 9,
+        'stroke-linecap': 'round',
+        'stroke-linejoin': 'round',
+        'stroke-dasharray': '1 20',
+      });
+  }
+  const besucht = new Set(liste(c.stationen).map(o => o[1] + ',' + o[2])),
+    belegt = [];
+  const frei = r => r[0] > 60 && r[2] < 1990 && !belegt.some(b => r[0] < b[2] && r[2] > b[0] && r[1] < b[3] && r[3] > b[1]);
+  const punkte = [
+    ...liste(c.stationen).map((o, i) => [o[0], ...auf(o[1], o[2]), i + 1]),
+    ...liste(c.orte)
+      .filter(o => !besucht.has(o[1] + ',' + o[2]))
+      .map(o => [o[0], ...auf(o[1], o[2]), 0]),
+  ];
+  for (const [, x, y, nr] of punkte) {
+    const r = nr ? 29 : 11;
+    belegt.push([x - r, y - r, x + r, y + r]);
+  }
+  for (const [name, x, y, nr] of punkte) {
+    const h = nr ? 40 : 30,
+      b = name.length * h * 0.5,
+      r = nr ? 36 : 18;
+    const wahl = [
+      ['start', x + r, y + h * 0.33],
+      ['end', x - r, y + h * 0.33],
+      ['middle', x, y + r + h * 0.8],
+      ['middle', x, y - r - 4],
+    ];
+    for (const [anker, tx, ty] of wahl) {
+      const x0 = anker === 'start' ? tx : anker === 'end' ? tx - b : tx - b / 2,
+        kasten = [x0, ty - h * 0.75, x0 + b, ty + h * 0.2];
+      if (!frei(kasten)) continue;
+      belegt.push(kasten);
+      sv(
+        s,
+        'text',
+        {
+          x: tx,
+          y: ty,
+          'font-size': h,
+          fill: nr ? '#4a1e0c' : '#7a5c30',
+          stroke: '#efddae',
+          'stroke-width': 8,
+          'paint-order': 'stroke',
+          'text-anchor': anker,
+        },
+        name,
+      );
+      break;
+    }
+    sv(
+      s,
+      'circle',
+      nr
+        ? { cx: x, cy: y, r: 27, fill: '#8a2410', stroke: '#f4e2b4', 'stroke-width': 5 }
+        : { cx: x, cy: y, r: 9, fill: '#8a6a34' },
+    );
+    if (nr) sv(s, 'text', { x, y: y + 11, 'font-size': 31, fill: '#fff2d0', 'text-anchor': 'middle' }, nr);
+  }
+  sv(s, 'rect', { x: 26, y: 26, width: 1996, height: 2764, fill: 'none', stroke: '#6b4a22', 'stroke-width': 6 });
+  sv(s, 'rect', { x: 44, y: 44, width: 1960, height: 2728, fill: 'none', stroke: '#6b4a22', 'stroke-width': 2 });
+  return s;
+}
+
+function balken(eltern, titel, zeilen) {
+  if (!liste(zeilen).length) return;
+  eltern.append(el('h3', '', titel));
+  const groesste = Math.max(...zeilen.map(z => z[1]));
+  for (const [name, n] of zeilen) {
+    const b = el('div', 'balken'),
+      o = el('div'),
+      i = el('i');
+    o.append(el('span', '', name), el('span', '', n.toLocaleString(document.documentElement.lang)));
+    i.style.setProperty('--w', Math.max(1, (n / groesste) * 100).toFixed(1) + '%');
+    b.append(o, i);
+    eltern.append(b);
+  }
+}
+
+function zeige(c) {
+  document.documentElement.lang = c.sprache;
+  document.title = c.titel;
+  const r = document.getElementById('rolle');
+  r.replaceChildren();
+  r.append(el('h1', '', c.titel), el('p', 'unter', c.klasse + ' · ' + c.datum), el('div', 'zier', '❧'));
+  const nav = el('nav'),
+    kapitel = liste(c.kapitel);
+  const verweis = (id, nr, name) => {
+    const a = el('a');
+    a.href = '#' + id;
+    a.append(el('b', '', nr), el('span', '', name));
+    nav.append(a);
+  };
+  kapitel.forEach((k, i) => verweis('k' + i, i + 1, k.name));
+  verweis('reise', '✦', c.worte.reise);
+  verweis('zahlen', '✦', c.worte.zahlen);
+  r.append(nav);
+  kapitel.forEach((k, i) => {
+    const s = el('section');
+    s.id = 'k' + i;
+    s.append(el('p', 'knr', k.nr), el('h2', '', k.name), el('p', 'kopfzeile', k.unter));
+    liste(k.absaetze).forEach((a, j) => s.append(el('p', j ? '' : 'erster', a)));
+    r.append(s);
+  });
+  r.append(el('p', 'schluss', c.schluss));
+  let s = el('section');
+  s.id = 'reise';
+  s.append(el('h2', '', c.worte.reise), karte(c));
+  const st = el('ol', 'stationen');
+  liste(c.stationen).forEach((o, i) => {
+    const li = el('li');
+    li.append(el('b', '', i + 1), o[0] + ' ', el('i', '', '(' + o[3] + ')'));
+    st.append(li);
+  });
+  s.append(st);
+  r.append(s);
+  s = el('section');
+  s.id = 'zahlen';
+  s.append(el('h2', '', c.worte.zahlen));
+  const z = el('div', 'zahlen');
+  for (const [k, w] of liste(c.zahlen)) {
+    const d = el('div');
+    d.append(el('span', '', k), el('span', '', w));
+    z.append(d);
+  }
+  s.append(z);
+  balken(s, c.worte.siege, c.arten);
+  balken(s, c.worte.familien, c.familien);
+  balken(s, c.worte.tode, c.tode);
+  r.append(s);
+}
+
+function sichern(c) {
+  const d = document.documentElement.cloneNode(true);
+  d.querySelectorAll('script, .leiste').forEach(e => e.remove());
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['<!DOCTYPE html>\n' + d.outerHTML], { type: 'text/html' }));
+  a.download = c.titel.replace(/[\\/:*?"<>|]/g, '') + '.html';
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+}
+
+function selbst_waehlen(start) {
+  const wahl = el('input'),
+    knopf = el('button', '', 'chronik-daten.txt auswählen / choose chronik-daten.txt'),
+    meldung = el('p', 'unter');
+  wahl.type = 'file';
+  wahl.accept = '.txt';
+  wahl.hidden = true;
+  knopf.type = 'button';
+  knopf.onclick = () => wahl.click();
+  wahl.onchange = async () => {
+    const buecher = {};
+    for (const zeile of (await wahl.files[0].text()).split(/\r?\n/)) {
+      const m = /^CHRONIKEN\[("(?:[^"\\]|\\.)*")\] = (\{.*\});$/.exec(zeile);
+      try {
+        if (m) buecher[JSON.parse(m[1])] = JSON.parse(m[2]);
+      } catch (e) {}
+    }
+    wahl.value = '';
+    if (Object.keys(buecher).length) start(buecher);
+    else meldung.textContent = 'In dieser Datei steht keine Chronik. / There is no chronicle in this file.';
+  };
+  const k = el('div', 'wahl');
+  k.append(knopf, wahl, meldung);
+  return k;
+}
+
+(function start(buecher) {
+  const alle = Object.values(buecher)
+      .filter(c => c && Array.isArray(c.kapitel))
+      .sort((a, b) => b.stand - a.stand),
+    leiste = document.getElementById('leiste');
+  leiste.hidden = !alle.length;
+  if (!alle.length) {
+    document
+      .getElementById('rolle')
+      .replaceChildren(
+        el('h1', '', 'Heldenchronik'),
+        el('div', 'zier', '❧'),
+        el(
+          'p',
+          'leer',
+          'Hier steht noch nichts. Speichere im Spiel, dann füllt sich diese Seite. / Nothing here yet. Save in the game, and this page fills itself.',
+        ),
+        el(
+          'p',
+          'unter',
+          'Schon gespeichert? Dann liest dein Browser die Datei daneben nicht von selbst. / Already saved? Then your browser does not read the file next to this page by itself.',
+        ),
+        selbst_waehlen(start),
+      );
+    return;
+  }
+  leiste.replaceChildren();
+  let c = alle[0];
+  const en = () => c.sprache === 'en';
+  const knopf = el('button');
+  knopf.type = 'button';
+  knopf.onclick = () => sichern(c);
+  const setze = () => {
+    zeige(c);
+    knopf.textContent = en() ? 'Save as a single file' : 'Als eine Datei sichern';
+    knopf.title = en()
+      ? 'A page without extras that you can send to friends.'
+      : 'Eine Seite ohne Beiwerk, die du verschicken kannst.';
+  };
+  if (alle.length > 1) {
+    const w = el('select');
+    w.setAttribute('aria-label', en() ? 'Hero' : 'Held');
+    alle.forEach((x, i) => {
+      const o = el('option', '', x.held + ' (' + x.klasse + ')');
+      o.value = i;
+      w.append(o);
+    });
+    w.onchange = () => {
+      c = alle[w.value];
+      setze();
+      scrollTo(0, 0);
+    };
+    leiste.append(w);
+  }
+  if (!window.EINZELN) leiste.append(knopf);
+  else if (alle.length < 2) leiste.hidden = true;
+  setze();
+})(window.CHRONIKEN || {});
+</script>
+</body>
+</html>

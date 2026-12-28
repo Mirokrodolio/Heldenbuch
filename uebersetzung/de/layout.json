@@ -1,0 +1,53 @@
+{
+  "mod": "layout", "version": "0.2.3", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["273a3322e1d202d3f857e6e6592abcf5a4bb3b53b1e057773cc639d19c414d5d"],
+      "texte": [
+        {"k": "1405a63e8a78", "en": "Character", "de": "Charakter", "wo": ["UI_WND_STATS_CHAR="]},
+        {"k": "5c48b7bfd2fa", "en": "Action bar", "de": "Aktionsleiste", "wo": ["UI_WND_TASKBAR="]},
+        {"k": "7ca350ca91f2", "en": "Quest log", "de": "Questbuch", "wo": ["UI_WND_QUESTBOOK="]},
+        {"k": "4bad6cff07d2", "en": "Minimap", "de": "Minikarte", "wo": ["UI_WND_OVERVIEWMAP="]},
+        {"k": "dfa82f21b3f3", "en": "Party", "de": "Gruppe", "wo": ["UI_WND_NETPORTRAIT="]},
+        {"k": "04d7b4833927", "en": "Messages", "de": "Meldungen", "wo": ["UI_WND_TEXTLINES="]},
+        {"k": "3e8bc0ed9d8f", "en": "Network info", "de": "Netzwerk-Info", "wo": ["UI_WND_NETINFO="]},
+        {"k": "ba0780b57323", "en": "Combat master", "de": "Kampfmeister", "wo": ["UI_WND_MASTER="]},
+        {"k": "142174c19457", "en": "Deselect", "de": "Auswahl aufheben", "wo": ["tooltip="]},
+        {"k": "5bfc00696f4f", "en": "Position %d, %d  (of 4..", "de": "Position %d, %d  (von 4096)", "wo": ["text#0"]},
+        {"k": "3019947b6daf", "en": "Width", "de": "Breite", "wo": ["label#1"]},
+        {"k": "bfe2eca40179", "en": "Height", "de": "Höhe", "wo": ["label#1"]},
+        {"k": "8cebff871182", "en": "Reset position", "de": "Zurücksetzen", "wo": ["button#5"]},
+        {"k": "52b61a656836", "en": "Its own place and size..", "de": "Wieder eigener Platz und eigene Größe", "wo": ["tooltip=andor"]},
+        {"k": "bc7351775caf", "en": "Its own place again", "de": "Wieder eigener Platz", "wo": ["tooltip=or"]},
+        {"k": "a1e1170bccd3", "en": "Arrows: nudge", "de": "Pfeiltasten: rücken", "wo": ["text#0"]},
+        {"k": "31b2f1cdb2e9", "en": "Drag to resize", "de": "Ziehen ändert die Größe", "wo": ["tooltip="]},
+        {"k": "e7c3e7e5dd6c", "en": "Edit mode", "de": "Bearbeiten", "wo": ["panel#1"]},
+        {"k": "2bad9cfd71f9", "en": "Drag me too", "de": "Mich kannst du auch ziehen", "wo": ["tooltip="]},
+        {"k": "0f35e9485477", "en": "Click a frame, drag it..", "de": "Rahmen anklicken und ziehen.", "wo": ["text#0"]},
+        {"k": "343393207e25", "en": "Game windows need Sacr..", "de": "Spielfenster: nur mit SacredBild.", "wo": ["text#0"]},
+        {"k": "9aaac9eef080", "en": "Arrows nudge it (Shift..", "de": "Pfeile rücken (Umschalt: 10).", "wo": ["text#0"]},
+        {"k": "11a6767d5674", "en": "Done", "de": "Fertig", "wo": ["button#1"]},
+        {"k": "663aee476dcf", "en": "Reset windows", "de": "Spielfenster zurück", "wo": ["button#1"]},
+        {"k": "5ab78a1954f7", "en": "The game windows back ..", "de": "Die Fenster des Spiels an ihren alten Platz", "wo": ["tooltip="]},
+        {"k": "2eb1c136534a", "en": "Reset everything", "de": "Alles zurück", "wo": ["button#1"]},
+        {"k": "d4afd370a00c", "en": "Game windows and every..", "de": "Spielfenster und alle Mod-Fenster", "wo": ["tooltip="]},
+        {"k": "9183d3b0b609", "en": "Snap to edges and frames", "de": "An Kanten einrasten", "wo": ["checkbox#1"]},
+        {"k": "dbdf65c86148", "en": "Hold Shift while dragg..", "de": "Beim Ziehen Umschalt halten, um frei zu platzieren", "wo": ["tooltip="]},
+        {"k": "e73b0adc4bae", "en": "Edit layout", "de": "Layout ändern", "wo": ["menu_item#1", "button#5"]},
+        {"k": "79a32f871bad", "en": "Sample panel", "de": "Beispielfenster", "wo": ["panel#1"]},
+        {"k": "63c871aaf779", "en": "A mod panel", "de": "Ein Mod-Fenster", "wo": ["text#0"]},
+        {"k": "8d7c8ed2b36a", "en": "Move windows and panels", "de": "Fenster verschieben", "wo": ["tooltip="]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["dce5e2683d6cdb64232f0960c2bf8391837acd45c98a405386642f20e8128c38"],
+      "texte": [
+        {"k": "9071749b006f", "en": "Layout editor", "de": "Layout-Editor", "wo": ["name="]},
+        {"k": "dc6b6ac87b0a", "en": "Move the game's window..", "de": "Schiebe die Fenster des Spiels und der Mods dorthin, wo du sie haben willst: ein Bearbeitungsmodus wie in einem MMO.", "wo": ["description="]},
+        {"k": "9183d3b0b609", "en": "Snap to edges and frames", "de": "An Kanten und Rahmen einrasten", "wo": ["label="]},
+        {"k": "9b1c2656726c", "en": "Hold Shift while dragg..", "de": "Beim Ziehen Umschalt halten, um frei zu verschieben", "wo": ["tooltip="]}
+      ]
+    }
+  }
+}

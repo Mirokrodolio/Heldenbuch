@@ -1,0 +1,25 @@
+<Window x:Class="Ancaria.Zentrale.Hauptfenster" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Ancaria-Zentrale" Width="1240" Height="800" MinWidth="940" MinHeight="620" Background="{StaticResource Grund}" Foreground="{StaticResource Schrift}" FontSize="15" FontFamily="{DynamicResource TextSchrift}" WindowStartupLocation="CenterScreen" UseLayoutRounding="True" TextOptions.TextFormattingMode="Ideal">
+  <Grid x:Name="Alles" Background="{StaticResource Grund}">
+    <Rectangle x:Name="Hinter" Opacity="0.34" IsHitTestVisible="False" />
+    <Rectangle IsHitTestVisible="False"><Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#99160B06" Offset="0" /><GradientStop Color="#D9160B06" Offset="0.5" /><GradientStop Color="#F5160B06" Offset="1" /></LinearGradientBrush></Rectangle.Fill></Rectangle>
+    <Grid>
+      <Grid.ColumnDefinitions><ColumnDefinition Width="222" /><ColumnDefinition /></Grid.ColumnDefinitions><Grid.RowDefinitions><RowDefinition /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
+      <Border x:Name="Seitenleiste" Background="#D6100703" BorderBrush="#423122" BorderThickness="0,0,1,0">
+        <DockPanel>
+          <Grid x:Name="Kopf" DockPanel.Dock="Top" Margin="16,18,12,14" />
+          <StackPanel x:Name="Unten" DockPanel.Dock="Bottom" Margin="12,8,12,12" />
+          <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel x:Name="Leiste" Margin="0,0,0,8" /></ScrollViewer>
+        </DockPanel>
+      </Border>
+      <ContentControl x:Name="Inhalt" Grid.Column="1" Margin="28,22,20,14" Focusable="False" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" />
+      <Border Grid.Row="1" Grid.ColumnSpan="2" Background="#F2100703" BorderBrush="#6B4E35" BorderThickness="0,1,0,0">
+        <Grid Margin="16,0" MinHeight="36"><Grid.ColumnDefinitions><ColumnDefinition Width="Auto" /><ColumnDefinition /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+          <Ellipse x:Name="Punkt" Width="8" Height="8" Margin="0,1,10,0" VerticalAlignment="Center" Visibility="Collapsed" />
+          <TextBlock x:Name="Fuss" Grid.Column="1" Style="{StaticResource LeiserText}" FontSize="14" VerticalAlignment="Center" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" />
+          <TextBlock x:Name="Rechts" Grid.Column="2" Style="{StaticResource KleinerText}" VerticalAlignment="Center" Margin="16,0,0,0" />
+        </Grid>
+      </Border>
+    </Grid>
+    <Grid x:Name="Decke" Visibility="Collapsed" Background="#CC0A0402" />
+  </Grid>
+</Window>

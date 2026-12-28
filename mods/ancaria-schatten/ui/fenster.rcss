@@ -1,0 +1,81 @@
+#schatten { position: absolute; left: 62dp; top: 44dp; width: 900dp; height: 636dp; }
+#schatten .body { height: 580dp; padding: 6dp 14dp 4dp 14dp; background-color: #0e0c10f6; }
+.titlebar .titlex { float: right; margin: 0; padding: 0 6dp; font-size: 15dp; line-height: 1.2; }
+.kopf { display: flex; flex-direction: row; height: 38dp; }
+button.reiter { margin: 0 8dp 0 0; padding: 0 18dp; height: 32dp; line-height: 30dp; font-size: 15dp; color: #c8c0a8; background-color: #12121cd0; border: 1px #4a4030; }
+button.reiter:hover, button.reiter:focus { transform: none; border-color: #ffd780; background-color: #24202a; }
+button.reiter.an { color: #ffe9a8; background-color: #3a3020; border-color: #ffd780; }
+.seite { display: none; height: 486dp; }
+.seite.offen { display: flex; flex-direction: row; justify-content: space-between; }
+#p-liste.offen { display: block; }
+
+.karte { position: relative; width: 398dp; height: 462dp; padding: 10dp 16dp; background-color: #14121ae0; border: 1px #6e5e3a; }
+.ueber { font-family: "Sacred Game"; font-size: 22dp; line-height: 30dp; color: #f0c860; margin-bottom: 8dp; }
+.held { display: flex; flex-direction: row; height: 84dp; }
+.held .bild { flex: 0 0 auto; width: 72dp; height: 80dp; margin-right: 14dp; border: 1px #6e5e3a; background-color: #0c0c14; }
+.held .bild img { display: block; width: 72dp; height: 80dp; }
+.held .bild.dunkel img { image-color: #8a80a8; }
+.held .daten { flex: 1 1 0; overflow: hidden; padding-top: 5dp; }
+.held .name { font-family: "Sacred Game"; font-size: 21dp; line-height: 27dp; height: 27dp; overflow: hidden; color: #ffd780; white-space: nowrap; text-overflow: ellipsis; }
+.held .name.lang { font-size: 15dp; }
+.satz { font-size: 14dp; line-height: 20dp; color: #d8d0b8; }
+.satz.gross { font-size: 16dp; line-height: 24dp; margin-top: 14dp; }
+.frage { font-size: 14dp; line-height: 20dp; color: #b0a890; margin: 10dp 0 4dp 0; }
+.wahl { display: flex; flex-direction: row; }
+button.w { flex: 1 1 0; margin: 0 6dp 0 0; padding: 0 6dp; height: 32dp; line-height: 30dp; text-align: center; font-size: 15dp; color: #c8c0a8; background-color: #12121cd0; border: 1px #4a4030; }
+button.w:last-child { margin-right: 0; }
+button.w:hover, button.w:focus { transform: none; border-color: #ffd780; background-color: #24202a; }
+button.w.an { color: #ffe9a8; background-color: #3a3020; border-color: #ffd780; }
+.farben { display: flex; flex-direction: row; align-items: center; height: 34dp; }
+button.f { margin: 0 8dp 0 0; padding: 0; width: 34dp; min-width: 34dp; height: 28dp; border: 2dp #2a2420; }
+button.f:hover, button.f:focus { transform: none; border-color: #c8aa5a; }
+button.f.an { border-color: #ffe9a8; }
+#farbe-1, #farbe-1:hover, #farbe-1:focus { background-color: #4a4a58; }
+#farbe-2, #farbe-2:hover, #farbe-2:focus { background-color: #a0302a; }
+#farbe-3, #farbe-3:hover, #farbe-3:focus { background-color: #3a68b0; }
+#farbe-4, #farbe-4:hover, #farbe-4:focus { background-color: #3a8a44; }
+#farbe-5, #farbe-5:hover, #farbe-5:focus { background-color: #7a3eb0; }
+#farbe-6, #farbe-6:hover, #farbe-6:focus { background-color: #c08a30; }
+#farbname { font-size: 14dp; color: #d8d0b8; margin-left: 4dp; }
+#spruch { display: block; box-sizing: border-box; width: 398dp; height: 34dp; padding: 1dp 14dp; line-height: 28dp; font-size: 15dp; }
+#spruch:placeholder-shown { color: #8a8478; }
+.unten { position: absolute; left: 16dp; bottom: 12dp; width: 398dp; }
+.meldung { height: 40dp; font-size: 14dp; line-height: 19dp; color: #c8bc98; margin-bottom: 6dp; }
+.meldung.gut { color: #7fd37f; }
+.meldung.schlecht { color: #f08070; }
+.paar { display: flex; flex-direction: row; }
+button.gross { display: block; box-sizing: border-box; width: 398dp; flex: 1 1 0; margin: 0; padding: 0 10dp; height: 44dp; line-height: 42dp; text-align: center; font-family: "Sacred Game"; font-size: 19dp; color: #ffe9a8; background-color: #3a3020; border: 1px #ffd780; }
+button.gross:hover, button.gross:focus { transform: none; background-color: #54442a; border-color: #fff0b0; color: #ffffff; }
+button.gross.zweit { font-size: 16dp; color: #d8d0b8; background-color: #14141f; border-color: #8c7440; margin-right: 8dp; }
+button.gross.zweit:hover, button.gross.zweit:focus { background-color: #24243a; border-color: #ffd780; }
+button.gross.weg { display: none; }
+.teil { display: none; }
+.teil.offen { display: block; }
+.schritt { display: flex; flex-direction: row; align-items: center; margin: 14dp 0; height: 52dp; }
+.schritt .nr { width: 38dp; height: 38dp; margin-right: 14dp; border: 2dp #8c7440; border-radius: 21dp; text-align: center; font-family: "Sacred Game"; font-size: 21dp; line-height: 38dp; color: #ffd780; }
+.schritt .was { flex: 1 1 0; font-size: 16dp; line-height: 22dp; color: #e8e0d0; }
+.zitat { margin-top: 6dp; min-height: 42dp; max-height: 63dp; overflow: hidden; word-break: break-word; font-size: 15dp; line-height: 21dp; font-style: italic; color: #fff2d0; }
+#r-staerke { margin-top: 8dp; height: 40dp; font-size: 13dp; line-height: 19dp; color: #b0a890; }
+.brief { margin-top: 10dp; padding: 14dp 16dp; background-color: #241e14; border: 1px #8c7440; }
+.brief .kopfzeile { font-family: "Sacred Game"; font-size: 18dp; line-height: 26dp; color: #ffd780; }
+.brief .text { margin-top: 6dp; font-size: 16dp; line-height: 24dp; color: #f0e8d0; }
+
+#eintraege { height: 396dp; }
+.eintrag { display: flex; flex-direction: row; align-items: center; height: 72dp; margin-bottom: 5dp; padding: 0 12dp 0 8dp; background-color: #14121ae0; border: 1px #4a4030; }
+.eintrag .bild { width: 54dp; height: 60dp; margin-right: 14dp; border: 1px #6e5e3a; }
+.eintrag .bild img { display: block; width: 54dp; height: 60dp; image-color: #a090c0; }
+.eintrag .mitte { flex: 1 1 0; }
+.eintrag .name { font-family: "Sacred Game"; font-size: 18dp; line-height: 24dp; height: 24dp; overflow: hidden; color: #ffd780; white-space: nowrap; }
+.eintrag button { margin: 0 0 0 8dp; padding: 0 12dp; height: 32dp; line-height: 30dp; font-size: 14dp; }
+.eintrag .zeit { width: 110dp; text-align: right; font-size: 13dp; color: #b0a890; }
+.eintrag.sieg { border-color: #58a848a0; }
+.eintrag.pleite { border-color: #a84030a0; }
+.leer { padding: 40dp 60dp; text-align: center; font-size: 17dp; line-height: 26dp; color: #c8bc98; }
+#p-titel { margin-top: 10dp; }
+.blaettern { display: none; flex-direction: row; justify-content: center; align-items: center; height: 36dp; }
+.blaettern.offen { display: flex; }
+.blaettern button.w { flex: 0 0 auto; width: 60dp; margin: 0 14dp; }
+#seitenzahl { font-size: 14dp; color: #d8d0b8; }
+.fuss { display: flex; flex-direction: row; align-items: center; height: 46dp; margin-top: 4dp; border-top: 1px #8c744060; }
+.fuss button { margin: 0; padding: 0 22dp; height: 34dp; line-height: 32dp; font-size: 15dp; }
+#hilfe { flex: 1 1 0; margin-right: 16dp; font-size: 14dp; line-height: 18dp; color: #c8bc98; }

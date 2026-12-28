@@ -1,0 +1,6 @@
+Alegreya Sans: Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+Almendra: Copyright (c) 2011-2012, Ana Sanfelippo (anasanfe@gmail.com), with Reserved Font Name 'Almendra'
+
+Beide stehen unter der SIL Open Font License, Version 1.1 (https://openfontlicense.org) und duerfen eingebettet werden.
+Unveraenderte lateinische Teilschriften, wie sie Google Fonts ausliefert (v28). Eingebettet, damit die Seiten ohne Netz
+gleich aussehen und nichts von fremden Servern laden.

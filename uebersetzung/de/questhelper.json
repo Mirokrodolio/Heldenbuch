@@ -1,0 +1,63 @@
+{
+  "mod": "questhelper", "version": "0.2.5", "sprache": "de",
+  "gleich": ["09518830349f", "11613d6a8365", "1e0054aacb5e", "2738b9fe6f9c", "3530e009f6c3", "3b10151d18c1", "4c367890cd0f", "60f406d869d4", "6d6be8bd8cee", "8317ec856b8a", "834f85a5d47f", "b2c1a0ad536a", "bd29daeafd97", "d742f7884617", "e55901865955", "f68b54433301"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["984a1bd5e85a925f5f2f17ac0969036744cef67f1ff956ceebf8ddbef5d065d7"],
+      "texte": [
+        {"k": "54142e803d12", "en": "Quest items", "de": "Quest-Gegenstände", "wo": ["TABS{}"]},
+        {"k": "47a84e92d5b2", "en": "Records", "de": "Einträge", "wo": ["TABS{}"]},
+        {"k": "4efca0d10c5f", "en": "About", "de": "Info", "wo": ["TABS{}"]},
+        {"k": "201ca204a35c", "en": "record ", "de": "Eintrag ", "wo": ["#0.."]},
+        {"k": "cdc206a883fe", "en": "Quest record: %s%s", "de": "Quest-Eintrag: %s%s", "wo": ["show#0"]},
+        {"k": "b6cbf6b313e5", "en": " (new)", "de": " (neu)", "wo": ["format#1andor"]},
+        {"k": "fd72ff399255", "en": " (changed)", "de": " (geändert)", "wo": ["format#1or"]},
+        {"k": "6e94d59af647", "en": "the server has no ques..", "de": "der Server hat keine Quest-Daten für dich", "wo": ["fit#0or"]},
+        {"k": "d15b5ccaee20", "en": "item ", "de": "Gegenstand ", "wo": ["#0.."]},
+        {"k": "df1d3c4a1743", "en": "%d x %d cells", "de": "%d x %d Felder", "wo": ["size#0"]},
+        {"k": "6e4e38c6a68a", "en": "On the ground within %..", "de": "Auf dem Boden im Umkreis von %d Feldern", "wo": ["near_title#0"]},
+        {"k": "2ee683a993ed", "en": "%.0f tiles away", "de": "%.0f Felder entfernt", "wo": ["dist#0"]},
+        {"k": "efd615e5d2bf", "en": "Records need a game se..", "de": "Einträge brauchen einen Spielserver mit dem Quest-Skript (Sacred.GameServer des SacredEngineRemake, scripts-examples/quest_helper.lua). ", "wo": ["rec_msg=.."]},
+        {"k": "4e0519240cb4", "en": "Single player and the ..", "de": "Im Einzelspieler und auf der ursprünglichen GameServer.exe gibt es keine.", "wo": ["rec_msg=.."]},
+        {"k": "0c2b9f191873", "en": "Asking the server ...", "de": "Frage den Server ...", "wo": ["rec_msg=or"]},
+        {"k": "c5cf37c66b5b", "en": "%d record%s, %d with a..", "de": "%d Eintr%s, %d davon mit Beschreibung (der Katalog hat %d)", "wo": ["rec_head#0"]},
+        {"k": "0112987372b5", "en": "Also: ", "de": "Auch: ", "wo": ["others=.."]},
+        {"k": "32588568f312", "en": "Where: ", "de": "Wo: ", "wo": ["area#0.."]},
+        {"k": "e2886792e22e", "en": "What this panel can sh..", "de": "Das kann dieses Fenster zeigen: Quest-Gegenstände (im Rucksack und in deiner Nähe, vom Mod gelesen) und die Quest-Einträge deines Helden (vom Server gemeldet). ", "wo": ["ABOUT=.."]},
+        {"k": "e148053598b1", "en": "What it cannot: the ga..", "de": "Das kann es nicht: das Questbuch des Spiels, laufende oder verfügbare Quests und deren Fortschritt. Gear kommt nicht an sie heran, und der Server kann sie nicht lesen: ", "wo": ["ABOUT=...."]},
+        {"k": "1291f88ab537", "en": "a hero file holds only..", "de": "Eine Heldendatei enthält nur Paare aus [Schlüssel][Wert], das Questbuch gehört zu den Skripten des Spiels. Namen, Orte und Hinweise zu einem Schlüssel ", "wo": ["ABOUT=...."]},
+        {"k": "beb2449aabb6", "en": "exist only where the s..", "de": "gibt es nur, wenn der Betreiber sie in den Katalog des Servers eingetragen hat; alle anderen heißen hier „Eintrag <Schlüssel>“. ", "wo": ["ABOUT=...."]},
+        {"k": "cf0b70d75b93", "en": "The records need a Sac..", "de": "Die Einträge brauchen einen Sacred.GameServer mit quest_helper.lua, der Heldendaten speichert (Web-Oberfläche oder --authoritative).", "wo": ["ABOUT=.."]},
+        {"k": "537045765221", "en": "Quest helper", "de": "Quest-Helfer", "wo": ["title=.."]},
+        {"k": "043a718774c5", "en": "s", "de": "äge", "wo": ["format#1or"]},
+        {"k": "e3b0c44298fc", "en": "", "de": "ag", "wo": ["format#1andor"], "nur": true}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["445e7fdf6ad7e54e53bb03c5723786c52aed32306585de917a88122c1d8715c0"],
+      "texte": [
+        {"k": "537045765221", "en": "Quest helper", "de": "Quest-Helfer", "wo": ["name="]},
+        {"k": "c954deb7ea36", "en": "A panel with the quest..", "de": "Ein Fenster mit den Quest-Gegenständen in deinem Rucksack (hier gelesen) und den Quest-Einträgen deines Helden samt Hinweisen, ", "wo": ["description=.."]},
+        {"k": "79423c8e1095", "en": "which the game server ..", "de": "die der Spielserver meldet (Sacred.GameServer mit scripts-examples/quest_helper.lua und Heldendaten). ", "wo": ["description=...."]},
+        {"k": "d461ca7c2ab0", "en": "Limits: neither Gear n..", "de": "Grenzen: Weder Gear noch der Server können das Questbuch des Spiels lesen.", "wo": ["description=.."]},
+        {"k": "2ee95b0528ae", "en": "Show change notices", "de": "Änderungen melden", "wo": ["label="]},
+        {"k": "331ea9db63e5", "en": "A short line on the sc..", "de": "Eine kurze Zeile auf dem Bildschirm, wenn der Server einen neuen oder geänderten Quest-Eintrag meldet", "wo": ["tooltip="]},
+        {"k": "9302a467c6ea", "en": "Refresh while open (se..", "de": "Geöffnet neu abfragen alle (Sekunden)", "wo": ["label="]},
+        {"k": "2f5b26789cb2", "en": "Open the quest helper", "de": "Quest-Helfer öffnen", "wo": ["label="]}
+      ]
+    },
+    "ui/main.rml": {
+      "sha256": ["42403792c948a9ba88c631392d0d66628d1ca66eb4d49c4258c24f46dbbb1716"],
+      "texte": [
+        {"k": "537045765221", "en": "Quest helper", "de": "Quest-Helfer", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "6f66e5a5ca9b", "en": "In your backpack", "de": "In deinem Rucksack", "wo": ["rml:p"]},
+        {"k": "7e0d8b2ce89d", "en": "no quest items", "de": "keine Quest-Gegenstände", "wo": ["rml:p"]},
+        {"k": "ab1c39620e12", "en": "no quest items in sight", "de": "keine Quest-Gegenstände in Sicht", "wo": ["rml:p"]},
+        {"k": "0e9161011702", "en": "Refresh", "de": "Neu abfragen", "wo": ["rml:span"]},
+        {"k": "ea8bec215bf5", "en": "Show unnamed records", "de": "Unbenannte Einträge zeigen", "wo": ["rml:span"]},
+        {"k": "d7d59e74a798", "en": "nothing to show (the s..", "de": "Nichts zu zeigen (der Server hat keine Quest-Einträge deines Helden, oder sie sind ausgeblendet)", "wo": ["rml:p"]}
+      ]
+    }
+  }
+}

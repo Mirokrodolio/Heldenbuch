@@ -1,0 +1,194 @@
+{
+  "mod": "custom-classes", "version": "0.6.1", "sprache": "de",
+  "gleich": ["0bfc1c615299", "0c2c6573368c", "1ca9e44f22aa", "21c7a4c0bb20", "295cf4c72a78", "3243ba6eaa8d", "35f9bc7cb263", "436b44bd255a", "4f68e3a83053", "56d6313aafd8", "5a6b91177298", "612f0fb25077", "6b9990045b09", "6d6a50956d5b", "7610f6c38657", "7c9a8a64c7a6", "80bec456cefe", "8da12f315305", "945888aba85f", "a89fa1dd2db1", "bdc9c9bc108d", "ca54b44077fd", "cb28d46f602b", "d3150495ce4f", "db8c8eb6c103", "e3b0c44298fc", "e7e05abd6bd3", "f4aa0b033430", "f91988db401e", "ffeb8fc581b2"],
+  "dateien": {
+    "arts.lua": {
+      "sha256": ["721d3def95b59a61626d6b1fe28311376dc353c8d50f9a573718d684bc98d5d4"],
+      "code": [
+        {"suche": "local lang = tostring(gear.game.config('LANGUAGE') or 'EN'):lower()", "ersetze": "local lang = 'de'"}
+      ],
+      "texte": [
+        {"k": "e218b4322c78", "en": "Chain: ", "de": "Kette: ", "wo": ["desc#0...."]}
+      ]
+    },
+    "buffs.lua": {
+      "sha256": ["1ca7de285070fcb779256a4183509bfb9bf26e48e9f97a9713747c7eb8b995a7"],
+      "code": [
+        {"suche": "local lang = tostring(gear.game.config('LANGUAGE') or 'EN'):lower()", "ersetze": "local lang = 'de'"}
+      ],
+      "texte": [
+
+      ]
+    },
+    "profiles.lua": {
+      "sha256": ["bcc3d853d685202e805c64535d088672e801809afdc3eb50dfd3c17032cb352c"],
+      "code": [
+        {"suche": "local lang = tostring(gear.game.config('LANGUAGE') or 'EN'):lower()", "ersetze": "local lang = 'de'"}
+      ],
+      "texte": [
+        {"k": "a96189c4e5ea", "en": "Battle Mage", "de": "Kampfmagier", "wo": ["battlemage="]},
+        {"k": "85985c8c3a77", "en": "Dark Elf", "de": "Dunkelelf", "wo": ["darkelf="]},
+        {"k": "d6748071c4f3", "en": "Wood Elf", "de": "Waldelfin", "wo": ["woodelf="]},
+        {"k": "e7eaab0fb78d", "en": "Vampiress", "de": "Vampirin", "wo": ["vampiress="]},
+        {"k": "b528f9d1a283", "en": "Dwarf", "de": "Zwerg", "wo": ["dwarf="]},
+        {"k": "aa7fc9082282", "en": "Daemon", "de": "Dämonin", "wo": ["daemon="]}
+      ]
+    },
+    "main.lua": {
+      "sha256": ["a6ac9a260d36c5e0223ebf06afc1e4fe165063b8604002a6455ae4c2352d0770"],
+      "texte": [
+        {"k": "74b26577667a", "en": "Custom classes", "de": "Eigene Klassen", "wo": ["show#0"]},
+        {"k": "0dace435efd6", "en": "%s is now a %s", "de": "%s ist jetzt: %s", "wo": ["toast#0"]},
+        {"k": "37a646cca308", "en": "The hero", "de": "Der Held", "wo": ["format#0or"]},
+        {"k": "d15c745ac138", "en": "Class window (custom c..", "de": "Klassenfenster (eigene Klassen)", "wo": ["pcall#2"]}
+      ]
+    },
+    "master.lua": {
+      "sha256": ["35d7aa1e8aab5ebfabc2c9ceee5dd124478fed6973ff7a61792796f990461651"],
+      "texte": [
+        {"k": "8f3323fa7a6b", "en": " (%d arts)", "de": " (%d Künste)", "wo": ["format#0"]},
+        {"k": "7368692419ba", "en": " (empty)", "de": " (leer)", "wo": ["format#1or"]},
+        {"k": "b8d07c8ab8d7", "en": "An empty combo slot", "de": "Ein leerer Combo-Platz", "wo": ["tooltip=or", "tip=or"]},
+        {"k": "c0f99c78650d", "en": "Combat arts of the her..", "de": "Kampfkünste des Helden (anklicken zum Hinzufügen)", "wo": ["text#0"]},
+        {"k": "96f9409724cb", "en": "Combo %d: up to four a..", "de": "Combo %d: bis zu vier Künste, die nacheinander ausgeführt werden", "wo": ["text#0"]},
+        {"k": "1f51ce6ee14e", "en": "regen %.1f s", "de": "Reg. %.1f s", "wo": ["label#0"]},
+        {"k": "9fd728c66c9a", "en": "Add", "de": "Dazu", "wo": ["button#1"]},
+        {"k": "37871157fd98", "en": "Remove from the combo", "de": "Aus der Combo nehmen", "wo": ["tooltip="]},
+        {"k": "fe661cf1fa36", "en": "Add arts from the list.", "de": "Wähle Künste aus der Liste.", "wo": ["text#0"]},
+        {"k": "310ceef0fa56", "en": "Regeneration of the ar..", "de": "Regeneration der Künste zusammen: %.1f s (so lange braucht die Combo mindestens)", "wo": ["text#0", "regen#0"]},
+        {"k": "941fcdbdf74b", "en": "Create combo", "de": "Combo erstellen", "wo": ["button#5", "game_text#1"]},
+        {"k": "898d53a08626", "en": "Writes the arts into t..", "de": "Schreibt die Künste in den Combo-Platz; die Regeneration berechnet das Spiel", "wo": ["tooltip="]},
+        {"k": "8d6c4a8c3f12", "en": "Combo %d created", "de": "Combo %d erstellt", "wo": ["say#0"]},
+        {"k": "ed7bdf8ba3b6", "en": "Not possible: ", "de": "Nicht möglich: ", "wo": ["say#0.."]},
+        {"k": "9de261561a99", "en": "Empty this combo slot", "de": "Diesen Combo-Platz leeren", "wo": ["button#5"]},
+        {"k": "c5bddaf51ca7", "en": "Combo %d emptied", "de": "Combo %d geleert", "wo": ["say#0"]},
+        {"k": "ad8bd8dfb5d7", "en": "the rune did not appear", "de": "die Rune ist nicht aufgetaucht", "wo": [""]},
+        {"k": "7279081769cf", "en": "Not enough gold: %d ne..", "de": "Zu wenig Gold: %d nötig", "wo": ["game_text#0"]},
+        {"k": "8c4a47f2da79", "en": "The exchange failed: ", "de": "Der Tausch ist fehlgeschlagen: ", "wo": ["say#0.."]},
+        {"k": "ce468350964f", "en": "You got the rune of %s", "de": "Du hast eine Rune bekommen: %s", "wo": ["say#0"]},
+        {"k": "e9e2d662e7b8", "en": "Put two to four runes ..", "de": "Lege zwei bis vier Runen in den Tausch: 2 ergeben eine zufällige Rune einer beliebigen Klasse, 3 eine zufällige Rune deiner Klasse, 4 eine Rune deiner Klasse nach Wahl.", "wo": ["text_wrap#0", "game_text#1"]},
+        {"k": "69af7c150acb", "en": "Runes in the backpack", "de": "Runen im Rucksack", "wo": ["text#0"]},
+        {"k": "6e7d50e84f47", "en": "Result", "de": "Ergebnis", "wo": ["text#0"]},
+        {"k": "7792b310811a", "en": "No runes in the backpa..", "de": "Keine Runen im Rucksack.", "wo": ["text#0"]},
+        {"k": "d01535bac972", "en": "Choose at least two ru..", "de": "Wähle mindestens zwei Runen.", "wo": ["text#0"]},
+        {"k": "0ac7ef8ecc33", "en": "No rune to get.", "de": "Keine Rune möglich.", "wo": ["text#0", "hint="]},
+        {"k": "6aa4ce1a50ca", "en": "Choose the rune:", "de": "Wähle die Rune:", "wo": ["text#0"]},
+        {"k": "2866e5991118", "en": "A random rune of any c..", "de": "Eine zufällige Rune einer beliebigen Klasse", "wo": ["text#0andor", "game_ratio#0andor"]},
+        {"k": "5fda6887dcc6", "en": "A random rune of your ..", "de": "Eine zufällige Rune deiner Klasse", "wo": ["text#0or", "game_ratio#0or"]},
+        {"k": "b9eb18a804cf", "en": "Another one", "de": "Eine andere", "wo": ["button#5"]},
+        {"k": "30b936ae3ed7", "en": "Price: %d gold (you ha..", "de": "Preis: %d Gold (du hast %d)", "wo": ["text#0"]},
+        {"k": "b9edbd93e692", "en": "Exchange runes", "de": "Runen tauschen", "wo": ["button#5"]},
+        {"k": "83ddccf24cdc", "en": "Read the new rune now", "de": "Neue Rune jetzt lesen", "wo": ["button#5"]},
+        {"k": "666f84e12355", "en": "The hero learns the ar..", "de": "Der Held lernt die Kunst sofort, wenn seine Klasse es darf", "wo": ["tooltip="]},
+        {"k": "07149f9cb057", "en": "The art is learned", "de": "Die Kunst ist gelernt", "wo": ["say#0andor"]},
+        {"k": "d60a318dd8a0", "en": "Exchange", "de": "Tausch", "wo": ["game_text#1", "button#1.."]},
+        {"k": "6c52532a678c", "en": "Combo master", "de": "Combomeister", "wo": ["game_text#1", "panel#1"]},
+        {"k": "7836e28cfadf", "en": "Combine combat arts", "de": "Kampfkünste kombinieren", "wo": ["game_text#1"]},
+        {"k": "741f7e6ed06f", "en": "Exchange combat art ru..", "de": "Kampfkunst-Runen eintauschen", "wo": ["game_text#1"]},
+        {"k": "c5347dba67c9", "en": "Writes the arts into t..", "de": "Schreibt die Künste in den Combo-Platz", "wo": ["game_text#1"]},
+        {"k": "72a9345fb294", "en": "Hero", "de": "Held", "wo": ["hero=or", "label#1or"]},
+        {"k": "24d7f03d8dc3", "en": "gold", "de": "Gold", "wo": ["game_text#1"], "nur": true},
+        {"k": "c6c094bc0054", "en": "Empty", "de": "Leer", "wo": ["game_text#1"]},
+        {"k": "f9dd7cf0449a", "en": "%d. %s - click to remove", "de": "%d. %s - anklicken zum Entfernen", "wo": ["tip#0"]},
+        {"k": "d709a7193eba", "en": "Add arts from the list..", "de": "Wähle unten Künste aus der Liste.", "wo": ["regen=andor"]},
+        {"k": "771b13fb66ef", "en": "\nregen %.1f s", "de": "\nReg. %.1f s", "wo": ["tip#0"]},
+        {"k": "e70ee29289df", "en": " - click to take back", "de": " - anklicken zum Zurücknehmen", "wo": ["tip=.."]},
+        {"k": "b80e4cf395ff", "en": "A rune of your class t..", "de": "Eine Rune deiner Klasse nach Wahl", "wo": ["game_ratio#1andor"]},
+        {"k": "93c91c851e7a", "en": "Price", "de": "Preis", "wo": ["game_text#1"]},
+        {"k": "552827e24263", "en": "No hero.", "de": "Kein Held.", "wo": ["text#0"]},
+        {"k": "f387fe2f99c7", "en": "nothing to exchange", "de": "nichts zu tauschen", "wo": ["say#0"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["bad8907ed16b7a07a407b2147a1a4797dad829f84e831442a8397fca165e50e0"],
+      "texte": [
+        {"k": "74b26577667a", "en": "Custom classes", "de": "Eigene Klassen", "wo": ["name="]},
+        {"k": "50da94c7a814", "en": "Heroes with a class of..", "de": "Helden mit einer eigenen Klasse: eine Seraphim mit dem Feuer des Kampfmagiers, ein Gladiator, der zaubert. Eine Klasse ist ein ", "wo": ["description=.."]},
+        {"k": "86092248fded", "en": "profile on one of the ..", "de": "Profil auf einem der acht Heldenkörper (Fertigkeiten, Künste jeder Klasse, Runen), erstellt mit dem Sacred Class Editor oder ", "wo": ["description=...."]},
+        {"k": "66c14cbf915c", "en": "by hand. Needs the mod..", "de": "von Hand. Bei einem LAN-Spiel braucht jeder Computer den Mod.", "wo": ["description=.."]},
+        {"k": "7a4b29e56b87", "en": "Offer a class to a new..", "de": "Neuen Helden eine Klasse anbieten", "wo": ["label="]},
+        {"k": "84637286c5b7", "en": "Classes", "de": "Klassen", "wo": ["section="]},
+        {"k": "47e607f9d7f2", "en": "A hero at level 1 with..", "de": "Ein Held der Stufe 1 ohne eigene Klasse sieht beim Spielstart das Klassenfenster", "wo": ["tooltip="]},
+        {"k": "7cdacae8a0b8", "en": "Rune drops (%)", "de": "Runen als Beute (%)", "wo": ["label="]},
+        {"k": "5af0278bbfec", "en": "Runes", "de": "Runen", "wo": ["section="]},
+        {"k": "f1f8f96f91e5", "en": "How often creatures dr..", "de": "Wie oft Kreaturen Runen der eigenen Künste fallen lassen (ihr Wert aus der Kunst-Datei mal dieser; 0: nie)", "wo": ["tooltip="]},
+        {"k": "0995802dac43", "en": "Runes in shops (%)", "de": "Runen bei Händlern (%)", "wo": ["label="]},
+        {"k": "294a5af5ecee", "en": "How often merchants st..", "de": "Wie oft Händler Runen der eigenen Künste führen (ihr Wert aus der Kunst-Datei mal dieser; 0: nie)", "wo": ["tooltip="]},
+        {"k": "eb371b5d95ab", "en": "Combo master window wi..", "de": "Combomeister-Fenster mit eigenen Künsten", "wo": ["label="]},
+        {"k": "cbc86141eb2a", "en": "When art files exist, ..", "de": "Gibt es Kunst-Dateien, zeigt der Combomeister das Fenster dieses Mods (Combos und Runentausch mit eigenen Künsten) statt das des Spiels", "wo": ["tooltip="]},
+        {"k": "3cd3514edf08", "en": "Combo master in the lo..", "de": "Combomeister im Aussehen des Spiels", "wo": ["label="]},
+        {"k": "367f3dd0dea0", "en": "The combo master windo..", "de": "Das Fenster sieht aus wie das des Spiels (Rahmen, Runenplätze, Knöpfe); aus: das einfache Mod-Fenster", "wo": ["tooltip="]},
+        {"k": "43e07e7260d3", "en": "Exchange fee for 2 run..", "de": "Preis für den Tausch von 2 Runen (Gold)", "wo": ["label="]},
+        {"k": "463dd81a9d87", "en": "Exchange fee for 3 run..", "de": "Preis für den Tausch von 3 Runen (Gold)", "wo": ["label="]},
+        {"k": "e679f2c18067", "en": "Exchange fee for 4 run..", "de": "Preis für den Tausch von 4 Runen (Gold)", "wo": ["label="]},
+        {"k": "07b16fdd126c", "en": "Play another clip wher..", "de": "Andere Bewegung zeigen, wenn dem Körper eine fehlt", "wo": ["label="]},
+        {"k": "60ef64e9ce86", "en": "A body without a clip ..", "de": "Fehlt einem Körper die Bewegung für eine Kunst oder einen Zauber, zeigt er eine eigene (oder die aus dem Profil); aus: die Kunst ist nicht zu sehen", "wo": ["tooltip="]},
+        {"k": "c84befe82f12", "en": "Log the decisions", "de": "Entscheidungen ins Protokoll schreiben", "wo": ["label="]},
+        {"k": "e338e38382b3", "en": "Class window", "de": "Klassenfenster", "wo": ["label="]}
+      ]
+    },
+    "ui/classes.rml": {
+      "sha256": ["c6b121629078f639f76a4b0a70bf323e190ef34f11c8294bf6bebc647bc0a308"],
+      "texte": [
+        {"k": "74b26577667a", "en": "Custom classes", "de": "Eigene Klassen", "wo": ["rml:title", "rml:div@data-title", "rml:button"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "40cf1569a0c2", "en": "Start or load a game f..", "de": "Starte oder lade zuerst ein Spiel.", "wo": ["rml:p"]},
+        {"k": "bef6ee16a5c0", "en": "Reads the class and ar..", "de": "Liest die Klassen- und Kunst-Dateien neu ein", "wo": ["rml:button@title"]},
+        {"k": "41f5ed5e7c5c", "en": "Reload files", "de": "Neu laden", "wo": ["rml:span"]},
+        {"k": "72e63ea310ed", "en": "No class profiles foun..", "de": "Keine Klassenprofile gefunden. Lege sie in mods\\custom-classes\\classes (siehe die Seite des Mods).", "wo": ["rml:p"]},
+        {"k": "f1ebbf01b587", "en": "Other bodies", "de": "Andere Körper", "wo": ["rml:p"]},
+        {"k": "cf1ace6fd00c", "en": "Pick a class on the le..", "de": "Wähle links eine Klasse.", "wo": ["rml:p"]},
+        {"k": "66d0f523a379", "en": "Skills", "de": "Fertigkeiten", "wo": ["rml:p"]},
+        {"k": "dac618a536e3", "en": "Arts", "de": "Künste", "wo": ["rml:p"]},
+        {"k": "4f4790a5241f", "en": "Keeps the arts the her..", "de": "Der Held behält seine gelernten Künste; Fertigkeiten, Runen und Umleitungen des Profils enden", "wo": ["rml:button@title"]},
+        {"k": "97db227ca8ca", "en": "Back to the game's class", "de": "Zurück zur Klasse des Spiels", "wo": ["rml:span"]},
+        {"k": "52f4ddb33648", "en": "Take this class", "de": "Diese Klasse nehmen", "wo": ["rml:span"]}
+      ]
+    },
+    "ui/master.rml": {
+      "sha256": ["fb8766efb03f89ed9907b59222b8f9e75583f774b4468a278c597f4447fd176c"],
+      "texte": [
+        {"k": "6c52532a678c", "en": "Combo master", "de": "Combomeister", "wo": ["rml:title"]},
+        {"k": "40cf1569a0c2", "en": "Start or load a game f..", "de": "Starte oder lade zuerst ein Spiel.", "wo": ["rml:div"]},
+        {"k": "f8b4d62d1186", "en": "Empty slot", "de": "Platz leeren", "wo": ["rml:button"]},
+        {"k": "c0f99c78650d", "en": "Combat arts of the her..", "de": "Kampfkünste des Helden (anklicken zum Hinzufügen)", "wo": ["rml:div"]},
+        {"k": "2b697525035d", "en": "The hero knows no comb..", "de": "Der Held kennt keine Kampfkunst, die in eine Combo passt.", "wo": ["rml:div"]},
+        {"k": "b9eb18a804cf", "en": "Another one", "de": "Eine andere", "wo": ["rml:button"]},
+        {"k": "6493645bdab3", "en": "Runes in the backpack ..", "de": "Runen im Rucksack (anklicken zum Eintauschen)", "wo": ["rml:div"]},
+        {"k": "7792b310811a", "en": "No runes in the backpa..", "de": "Keine Runen im Rucksack.", "wo": ["rml:div"]},
+        {"k": "c0baf8cb4cbf", "en": "Read the new rune", "de": "Neue Rune lesen", "wo": ["rml:button"]}
+      ]
+    },
+    "window.lua": {
+      "sha256": ["600e310420d5335eb3d8da1ec1bd291d604668d3576bb5792b1f626feda00190"],
+      "code": [
+        {"suche": "(profiles_lib.BODY_LABEL[prof.body] or prof.body) .. ' body only'", "ersetze": "(profiles_lib.BODY_LABEL[prof.body] or prof.body)"}
+      ],
+      "texte": [
+        {"k": "5b3975651c3c", "en": "own", "de": "eigene", "wo": ["home="]},
+        {"k": "4cb5dd559789", "en": "works as is", "de": "geht direkt", "wo": ["A="]},
+        {"k": "0ca6467efa9d", "en": "needs routing", "de": "mit Umleitung", "wo": ["B="]},
+        {"k": "924b9696608a", "en": "tied to class", "de": "klassengebunden", "wo": ["C="]},
+        {"k": "fa4a93459adc", "en": "not portable", "de": "nicht übertragbar", "wo": ["D="]},
+        {"k": "c8c3d2176a10", "en": "An art of the hero's o..", "de": "Eine Kunst des eigenen Körpers.", "wo": ["home="]},
+        {"k": "d6199a3e83f5", "en": "A spell: every body ca..", "de": "Ein Zauber: Jeder Körper kann ihn wirken.", "wo": ["A="]},
+        {"k": "53b37a405c8f", "en": "An art of another clas..", "de": "Eine Kunst einer anderen Klasse: Sie läuft wie bei jener Klasse, und der Körper zeigt eine eigene Bewegung.", "wo": ["B="]},
+        {"k": "bde33f7f336c", "en": "Tied to the state of i..", "de": "Hängt am Zustand ihrer Klasse (Gestalten, Feuerwaffen) und bleibt bei ihr.", "wo": ["C="]},
+        {"k": "195b6c3a93bf", "en": "No hero class runs it.", "de": "Keine Heldenklasse kann sie ausführen.", "wo": ["D="]},
+        {"k": "604d42599e60", "en": "Skill ", "de": "Fertigkeit ", "wo": ["name#0.."]},
+        {"k": "8bf5481b61da", "en": "from the start", "de": "von Anfang an", "wo": ["how#0.."]},
+        {"k": "049196b6d37a", "en": ", level ", "de": ", Stufe ", "wo": ["how#0.."]},
+        {"k": "bfe48c19ac39", "en": "at hero level ", "de": "ab Heldenstufe ", "wo": ["how#0.."]},
+        {"k": "e7f80e6ded09", "en": "from its rune", "de": "durch ihre Rune", "wo": ["how=or"]},
+        {"k": "72a9345fb294", "en": "Hero", "de": "Held", "wo": ["format#0or"]},
+        {"k": "475227fb232a", "en": "the game's own class", "de": "die Klasse des Spiels", "wo": ["format#2or"]},
+        {"k": "9e527fc61222", "en": "%d arts", "de": "%d Künste", "wo": ["count#0"]},
+        {"k": "e3536bb5c5a8", "en": "The hero gets the clas..", "de": "Der Held bekommt die Startkünste der Klasse; ihre Fertigkeiten stehen im Fertigkeitenfenster", "wo": ["take_tip=andor"]},
+        {"k": "3fcd6640a26a", "en": "This class is for the ", "de": "Diese Klasse braucht den Körper: ", "wo": ["take_tip#0.."]},
+        {"k": "235b7a8536e1", "en": " body: play such a her..", "de": ". Spiele so einen Helden, um sie zu nehmen", "wo": ["take_tip#0.."]},
+        {"k": "c7b8f6862db0", "en": "For the ", "de": "Nur für den Körper: ", "wo": ["not_usable=.."]},
+        {"k": "41c2ac17b8b2", "en": "%d file problem(s), se..", "de": "%d Problem(e) in Dateien, siehe Protokoll", "wo": ["problems#0"]}
+      ]
+    }
+  }
+}

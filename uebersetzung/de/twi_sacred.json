@@ -1,0 +1,15 @@
+{
+  "mod": "twi_sacred", "version": "0.2.1", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "mod.lua": {
+      "sha256": ["f961478da2cdc7149314c9f144dbfb11919be0285314c880cac2c1791348fbea"],
+      "texte": [
+        {"k": "25c03cc0ff12", "en": "Twitch Integration: ac..", "de": "Twitch-Anbindung: Aktionen", "wo": ["name="]},
+        {"k": "0deef1553bc3", "en": "Twitch viewers spawn m..", "de": "Twitch-Zuschauer lassen Monster erscheinen, schenken Gold, heilen oder teleportieren den Helden.", "wo": ["description="]},
+        {"k": "da9895f93206", "en": "Spawn at least this fa..", "de": "Mindestabstand beim Erscheinen", "wo": ["label="]},
+        {"k": "48ab065482f0", "en": "Spawn at most this far..", "de": "Höchstabstand beim Erscheinen", "wo": ["label="]}
+      ]
+    }
+  }
+}

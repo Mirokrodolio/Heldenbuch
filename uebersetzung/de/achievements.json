@@ -1,0 +1,46 @@
+{
+  "mod": "achievements", "version": "0.2.5", "sprache": "de",
+  "gleich": ["2738b9fe6f9c", "433acd74afc8", "55c2110e2992", "8c2b8b723fe9", "a9f3a90887ac", "ca54b44077fd", "e1dce9471f0b", "e3b9e053c706"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["989420f8e60465698603ddeb0e5543149d52ac86bd72cf26000ea4b7b9e7b792"],
+      "texte": [
+        {"k": "6070b6e659a9", "en": "Achievement unlocked", "de": "Erfolg freigeschaltet", "wo": ["show#0"]},
+        {"k": "bcbc793322d3", "en": "Reward: ", "de": "Belohnung: ", "wo": ["show#0.."]},
+        {"k": "9de4464e4e8b", "en": "Daily login: day %d", "de": "Tägliche Anmeldung: Tag %d", "wo": ["show#0"]},
+        {"k": "76d114fa19d6", "en": "Best streak: %d", "de": "Beste Serie: %d", "wo": ["show#0"]},
+        {"k": "74cf2bc63fe1", "en": "Achievements", "de": "Erfolge", "wo": ["title=.."]},
+        {"k": "e815a49015b3", "en": "Waiting for the server..", "de": "Warte auf den Server ...", "wo": ["msg=andor"]},
+        {"k": "90a636ac1ad7", "en": "This server has no ach..", "de": "Dieser Server hat keine Erfolge.\nDafür braucht er den Sacred-Gear-Spielserver mit dem Skript achievements.lua.", "wo": ["msg=or"]},
+        {"k": "40c3b3cd6978", "en": "Login streak: %s, best..", "de": "Anmeldeserie: %s, beste %d, %s dabei", "wo": ["streak#0"]},
+        {"k": "944c27e5b97a", "en": "day", "de": "Tag", "wo": ["plural#1"]},
+        {"k": "043a718774c5", "en": "s", "de": "e", "wo": ["format#2or"]},
+        {"k": "6734a715ef83", "en": "Today's reward is clai..", "de": "Die heutige Belohnung ist abgeholt. Morgen: ", "wo": ["reward#0andor"]},
+        {"k": "498c2d9e5e17", "en": "Today's reward: ", "de": "Heutige Belohnung: ", "wo": ["reward#0or"]},
+        {"k": "d8c64ebc9072", "en": "%d of %d unlocked", "de": "%d von %d freigeschaltet", "wo": ["count#0"]},
+        {"k": "11a6767d5674", "en": "Done", "de": "Fertig", "wo": ["prog=andor"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["2f9e8d5bdddd978e39717a975848805bda3164524750e951fdd4595ff42726ca"],
+      "texte": [
+        {"k": "69556c8ecc0f", "en": "Achievements and login..", "de": "Erfolge und Anmeldeserie", "wo": ["name="]},
+        {"k": "3481fbd5fea4", "en": "Toasts for the achieve..", "de": "Meldungen für Erfolge und die tägliche Anmeldeserie des Spielservers mit achievements.lua ", "wo": ["description=.."]},
+        {"k": "d2422fb8a707", "en": "(Sacred.GameServer scr..", "de": "(Sacred.GameServer scripts-examples) und ein Fenster mit allen Erfolgen und dem Fortschritt. Braucht diesen Server; ", "wo": ["description=...."]},
+        {"k": "897cc083252b", "en": "the original GameServe..", "de": "die ursprüngliche GameServer.exe spricht nicht mit Mods.", "wo": ["description=.."]},
+        {"k": "f209bfb51000", "en": "Show toasts", "de": "Meldungen anzeigen", "wo": ["label="]},
+        {"k": "b4c7b4587eee", "en": "A message at the top o..", "de": "Eine Meldung oben am Bildschirm für jeden Erfolg und die tägliche Belohnung", "wo": ["tooltip="]},
+        {"k": "3abd149bdc66", "en": "Toast time (seconds)", "de": "Dauer der Meldung (Sekunden)", "wo": ["label="]},
+        {"k": "93f84d106965", "en": "How long a toast stays", "de": "Wie lange eine Meldung stehen bleibt", "wo": ["tooltip="]},
+        {"k": "8671e0088e47", "en": "Open the achievements ..", "de": "Fenster mit den Erfolgen öffnen", "wo": ["label="]}
+      ]
+    },
+    "ui/panel.rml": {
+      "sha256": ["5547640833f2d05425d0a1f0a9ecfa481976bf9da71e270c0949b0935d83b382"],
+      "texte": [
+        {"k": "74cf2bc63fe1", "en": "Achievements", "de": "Erfolge", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]}
+      ]
+    }
+  }
+}

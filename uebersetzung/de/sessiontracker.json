@@ -1,0 +1,43 @@
+{
+  "mod": "sessiontracker", "version": "0.2.5", "sprache": "de",
+  "gleich": ["112bd71fac5a", "2738b9fe6f9c", "2f2e57ad4436", "3ac0261c8b27", "5cfa8cea3c6d", "660021ac5aaf", "69bc4b43ae96", "7436e5f805fc", "9d74e5ba5bfd", "ad47cc4885f1", "b10415c5c024", "b7f6251bffab"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["3c997125b761ca41aa3f047fc80f2f08c8baf314a42be4715cc058bf4c90e382"],
+      "texte": [
+        {"k": "6959b4159575", "en": "Session", "de": "Sitzung", "wo": ["title=.."]},
+        {"k": "aa205d8c3bf8", "en": "%s  %s  k%s  g%s", "de": "%s  %s  B%s  G%s", "wo": ["[]#0"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["9f33e37e99b0bb32a8c0293e88bc05e0e4065d37e193592e46ce82ade9efd0a3"],
+      "texte": [
+        {"k": "da509ff2ba41", "en": "Session tracker", "de": "Sitzungszähler", "wo": ["name="]},
+        {"k": "eb2aa627a465", "en": "Time played, kills, go..", "de": "Spielzeit, besiegte Gegner, Gold und Erfahrung dieser Sitzung, dazu die Werte pro Stunde; Gesamtwerte und die letzten Sitzungen bleiben erhalten.", "wo": ["description="]},
+        {"k": "c0c065968a4d", "en": "Show per-hour rates af..", "de": "Werte pro Stunde zeigen nach (Sekunden)", "wo": ["label="]},
+        {"k": "c910d474dcd7", "en": "General", "de": "Allgemein", "wo": ["section="]},
+        {"k": "c553b5878b01", "en": "Rates of a very short ..", "de": "In den ersten Minuten schwanken die Werte pro Stunde stark; bis diese Zeit gespielt ist, steht dort „-“", "wo": ["tooltip="]},
+        {"k": "503d7811f136", "en": "Save totals every (sec..", "de": "Gesamtwerte speichern alle (Sekunden)", "wo": ["label="]},
+        {"k": "8bd5fc3c5cb1", "en": "Show / hide the sessio..", "de": "Sitzungsfenster ein-/ausblenden", "wo": ["label="]}
+      ]
+    },
+    "ui/tracker.rml": {
+      "sha256": ["78a5559faa6a6f87dc7a5a0d4ac3d19a6e3a5d832fc8335c3ebf7476b13d6c1c"],
+      "texte": [
+        {"k": "6959b4159575", "en": "Session", "de": "Sitzung", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "3e320e2ffc89", "en": "Time played", "de": "Spielzeit", "wo": ["rml:span"]},
+        {"k": "df57f07aa13f", "en": "Kills", "de": "Besiegt", "wo": ["rml:span"]},
+        {"k": "68c2fbb0182b", "en": "Gold gained", "de": "Gold erhalten", "wo": ["rml:span"]},
+        {"k": "7eb6d6481ecb", "en": "Gold spent", "de": "Gold ausgegeben", "wo": ["rml:span"]},
+        {"k": "8eab0f09df01", "en": "Experience", "de": "Erfahrung", "wo": ["rml:span"]},
+        {"k": "e88745e2e616", "en": "Levels gained", "de": "Stufenaufstiege", "wo": ["rml:span"]},
+        {"k": "4ff66585ea18", "en": "Lifetime (with this se..", "de": "Insgesamt (mit dieser Sitzung)", "wo": ["rml:p"]},
+        {"k": "33b93476cf59", "en": "Time", "de": "Zeit", "wo": ["rml:span"]},
+        {"k": "f5fcac87a534", "en": "Last sessions", "de": "Letzte Sitzungen", "wo": ["rml:p"]},
+        {"k": "0c187f53c807", "en": "Ends this session (it ..", "de": "Beendet diese Sitzung (sie kommt in die Liste) und beginnt eine neue", "wo": ["rml:button@title"]},
+        {"k": "cffdba22adf2", "en": "New session", "de": "Neue Sitzung", "wo": ["rml:span"]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mod": "hello", "version": "1.0", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "mod.lua": {
+      "sha256": ["cd32bac1f50ed4b78d81b74418deafddabdb96db5b188377c5718b9430e7bee8"],
+      "texte": [
+        {"k": "a2533231a065", "en": "Hello, Sacred Gear", "de": "Hallo, Sacred Gear", "wo": ["name="]}
+      ]
+    }
+  }
+}

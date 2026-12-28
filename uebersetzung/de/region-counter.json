@@ -1,0 +1,18 @@
+{
+  "mod": "region-counter", "version": "0.1.1", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "mod.lua": {
+      "sha256": ["aa4a9cefa4991dd66e4820185df240e3ffaae64757f12961e7e75216754ff3d5"],
+      "texte": [
+        {"k": "38be3afa4182", "en": "Region counter", "de": "Regionszähler", "wo": ["name="]},
+        {"k": "b4f4f585fe44", "en": "The kills a region nee..", "de": "Wie viele Gegner du in einer Region besiegen musst, bis die Quest für den Regionsboss kommt: Stelle deine eigene Zahl ein und behalte den Fortschritt, wenn du die Region verlässt, teleportierst, speicherst oder das Spiel beendest.", "wo": ["description="]},
+        {"k": "5bc3e9825908", "en": "Kills needed (% of van..", "de": "Nötige Siege (% vom Original)", "wo": ["label="]},
+        {"k": "c910d474dcd7", "en": "General", "de": "Allgemein", "wo": ["section="]},
+        {"k": "eedd762832ce", "en": "100 is the game's own ..", "de": "100 ist die Zahl des Spiels. 50 halbiert die nötigen Siege einer Region, 200 verdoppelt sie. Mindestens 1 Sieg ist immer nötig. Änderst du den Wert, bleibt dein Fortschritt anteilig erhalten", "wo": ["tooltip="]},
+        {"k": "e494626c2880", "en": "Keep progress between ..", "de": "Fortschritt zwischen Regionen und Sitzungen behalten", "wo": ["label="]},
+        {"k": "6187040f68fe", "en": "The game forgets the c..", "de": "Das Spiel vergisst die Zahl, sobald du eine Region verlässt, und speichert sie nie. Eingeschaltet bleibt der Stand jeder Region für jeden Helden erhalten", "wo": ["tooltip="]}
+      ]
+    }
+  }
+}

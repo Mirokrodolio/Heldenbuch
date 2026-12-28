@@ -1,0 +1,61 @@
+<rml>
+<head>
+    <title>Schattenhelden</title>
+    <link type="text/rcss" href="fenster.rcss"/>
+</head>
+<body>
+<div id="schatten" class="window" data-panel="schatten" data-title="Schattenhelden">
+    <div class="titlebar"><button id="zu" class="ibtn titlex" data-no-padkey=""><span class="icon icon-close"></span></button><span id="titel"></span></div>
+    <div class="body">
+        <div class="kopf">
+            <button class="reiter" id="s-start" data-no-padkey=""></button><button class="reiter" id="s-wand" data-no-padkey=""></button><button class="reiter" id="s-erlebt" data-no-padkey=""></button>
+        </div>
+        <div class="seite" id="p-start">
+            <div class="karte" id="links">
+                <div class="ueber" id="l-titel"></div>
+                <div id="l-voll">
+                    <div class="held"><div class="bild" id="l-bild"></div><div class="daten"><div class="name" id="l-name"></div><div class="satz" id="l-klasse"></div><div class="satz" id="l-waffe"></div></div></div>
+                    <div class="frage" id="l-stil"></div>
+                    <div class="wahl"><button class="w" id="stil-1" data-no-padkey=""></button><button class="w" id="stil-2" data-no-padkey=""></button><button class="w" id="stil-3" data-no-padkey=""></button></div>
+                    <div class="frage" id="l-farbe"></div>
+                    <div class="farben"><button class="f" id="farbe-1" data-no-padkey=""></button><button class="f" id="farbe-2" data-no-padkey=""></button><button class="f" id="farbe-3" data-no-padkey=""></button><button class="f" id="farbe-4" data-no-padkey=""></button><button class="f" id="farbe-5" data-no-padkey=""></button><button class="f" id="farbe-6" data-no-padkey=""></button><span id="farbname"></span></div>
+                    <div class="frage" id="l-spruch"></div>
+                    <input type="text" class="field" id="spruch" maxlength="80"/>
+                </div>
+                <div class="unten"><div class="meldung" id="l-meldung"></div><button class="gross" id="kopieren" data-no-padkey=""></button></div>
+            </div>
+            <div class="karte" id="rechts">
+                <div class="ueber" id="r-titel"></div>
+                <div class="teil" id="r-leer">
+                    <div class="schritt"><div class="nr">1</div><div class="was" id="r-s1"></div></div>
+                    <div class="schritt"><div class="nr">2</div><div class="was" id="r-s2"></div></div>
+                    <div class="schritt"><div class="nr">3</div><div class="was" id="r-s3"></div></div>
+                </div>
+                <div class="teil" id="r-schau">
+                    <div class="held"><div class="bild dunkel" id="r-bild"></div><div class="daten"><div class="name" id="r-name"></div><div class="satz" id="r-klasse"></div><div class="satz" id="r-waffe"></div></div></div>
+                    <div class="zitat" id="r-spruch"></div>
+                    <div class="frage" id="r-ort"></div>
+                    <div class="wahl"><button class="w" id="ort-nah" data-no-padkey=""></button><button class="w" id="ort-suche" data-no-padkey=""></button></div>
+                    <div class="frage" id="r-schwere"></div>
+                    <div class="wahl"><button class="w" id="schwere-leicht" data-no-padkey=""></button><button class="w" id="schwere-normal" data-no-padkey=""></button><button class="w" id="schwere-schwer" data-no-padkey=""></button></div>
+                    <div class="satz" id="r-staerke"></div>
+                </div>
+                <div class="teil" id="r-duell">
+                    <div class="held"><div class="bild dunkel" id="d-bild"></div><div class="daten"><div class="name" id="d-name"></div><div class="satz" id="d-klasse"></div></div></div>
+                    <div class="satz gross" id="d-text"></div>
+                </div>
+                <div class="teil" id="r-antwort"><div class="brief"><div class="kopfzeile" id="a-titel"></div><div class="text" id="a-text"></div></div></div>
+                <div class="unten"><div class="meldung" id="r-meldung"></div>
+                    <div class="paar"><button class="gross zweit" id="anderer" data-no-padkey=""></button><button class="gross" id="haupt" data-no-padkey=""></button></div></div>
+            </div>
+        </div>
+        <div class="seite" id="p-liste">
+            <div class="ueber" id="p-titel"></div>
+            <div id="eintraege"></div>
+            <div class="blaettern"><button class="w" id="zurueck" data-no-padkey="">&lt;</button><span id="seitenzahl"></span><button class="w" id="weiter" data-no-padkey="">&gt;</button></div>
+        </div>
+        <div class="fuss"><span id="hilfe"></span><button id="schliessen" data-no-padkey=""></button></div>
+    </div>
+</div>
+</body>
+</rml>

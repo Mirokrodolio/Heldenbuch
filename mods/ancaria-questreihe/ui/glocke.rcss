@@ -1,0 +1,31 @@
+#glocke { position: absolute; left: 142dp; top: 90dp; width: 740dp; height: 500dp; }
+#glocke .body { height: 444dp; padding: 12dp 16dp 4dp 16dp; background-color: #0e0c10f4; position: relative; }
+.titlebar .titlex { float: right; margin: 0; padding: 0 6dp; font-size: 15dp; line-height: 1.2; }
+.gold { color: #ffd780; }
+.rot { color: #ff9070; }
+.matt { color: #a09880; }
+#liste { position: absolute; left: 16dp; top: 12dp; width: 262dp; }
+button.kap { display: block; box-sizing: border-box; width: 262dp; height: 58dp; margin: 0 0 6dp 0; padding: 0; min-width: 0; text-align: left; white-space: nowrap; line-height: 1.25; background-color: #16141cf0; border: 1dp #4a3e28; position: relative; decorator: none; box-shadow: none; }
+button.kap:hover, button.kap:focus { border-color: #ffd780; background-color: #2a2430; transform: none; decorator: none; }
+button.kap.an { border-color: #ffd780; background-color: #3a2e1c; }
+button.kap .zeichen { position: absolute; left: 0; top: 14dp; width: 44dp; text-align: center; font-size: 21dp; color: #807860; font-family: "Sacred Game"; }
+button.kap.fertig .zeichen { color: #90e070; }
+button.kap.laeuft .zeichen, button.kap.offen .zeichen { color: #ffd780; }
+button.kap .kname { position: absolute; left: 46dp; top: 7dp; font-family: "Sacred Game"; font-size: 18dp; color: #ffe0a0; }
+button.kap .kart { position: absolute; left: 46dp; top: 33dp; font-size: 13dp; color: #b0a890; }
+button.kap.spaeter .kname { color: #a89c80; }
+#blatt { position: absolute; left: 296dp; top: 12dp; width: 428dp; height: 392dp; }
+#kopf { font-family: "Sacred Game"; font-size: 25dp; color: #ffd780; margin: 0 0 8dp 0; height: 32dp; }
+#text { height: 226dp; overflow: auto; font-size: 16dp; line-height: 1.35; color: #e8dcc0; }
+#text p { display: block; margin: 0 10dp 9dp 0; }
+#ziel { position: absolute; left: 0; bottom: 56dp; box-sizing: border-box; width: 428dp; min-height: 56dp; font-size: 16dp; line-height: 1.3; color: #f0e8d0; background-color: #2a2010c0; border: 1dp #6a5630; padding: 6dp 8dp; }
+.leiste { position: absolute; left: 0; bottom: 0; width: 428dp; height: 44dp; }
+.leiste button { position: absolute; right: 0; top: 4dp; box-sizing: border-box; margin: 0; height: 36dp; line-height: 34dp; padding: 0; font-size: 16dp; width: 150dp; min-width: 0; text-align: center; }
+.leiste button.wichtig { left: 0; right: auto; width: 266dp; font-size: 18dp; color: #ffe8b0; background-color: #6a3414; border: 1dp #ffd780; }
+.leiste button.wichtig:hover, .leiste button.wichtig:focus { background-color: #8a4818; color: #ffffff; }
+.leiste button.weg { visibility: hidden; }
+.leer #liste, .leer #ziel, .leer #reisen { display: none; }
+.leer #blatt { left: 16dp; width: 708dp; }
+.fuss { position: absolute; left: 16dp; right: 16dp; bottom: 8dp; height: 24dp; line-height: 24dp; font-size: 14dp; color: #c8b890; border-top: 1px #5a4a2c; padding-top: 5dp; text-align: center; }
+.leer #kopf { height: 0; margin: 0; }
+.leer #text { font-size: 18dp; }

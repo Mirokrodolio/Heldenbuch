@@ -1,0 +1,29 @@
+{
+  "mod": "spell-tuning", "version": "0.2.1", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "mod.lua": {
+      "sha256": ["6f281b1b017ee6e669f9dbde2c2b865aefcfae4607cf9c7f06bb42e14473a194"],
+      "texte": [
+        {"k": "862cd44901a1", "en": "the hero you play", "de": "dem Helden, den du spielst", "wo": ["hero="]},
+        {"k": "a6c438359c30", "en": "companions", "de": "Begleitern", "wo": ["companion="]},
+        {"k": "d01100137ac0", "en": "enemies", "de": "Gegnern", "wo": ["enemy="]},
+        {"k": "75b4c7d79739", "en": "neutral creatures", "de": "neutralen Kreaturen", "wo": ["neutral="]},
+        {"k": "265fb3c2c0b3", "en": "traps", "de": "Fallen", "wo": ["trap="]},
+        {"k": "67e35d72810a", "en": "Pause after a root or ..", "de": "Pause nach Festhalten oder Betäuben deiner Helden (s)", "wo": ["label="]},
+        {"k": "9e9bd1bb9710", "en": "Crowd control on your ..", "de": "Kontrollzauber gegen deine Helden", "wo": ["section="]},
+        {"k": "9524b82799c7", "en": "After an enemy's root,..", "de": "Hat ein Gegner einen deiner Helden festgehalten, betäubt oder in Furcht versetzt, wirken weitere solche Zauber erst wieder so viele Sekunden nach dem Ende (0: aus, wie im Original). Der Gegner zaubert trotzdem", "wo": ["tooltip="]},
+        {"k": "639d1c1cda05", "en": "Spells cast by ", "de": "Zauber von ", "wo": ["sec=.."]},
+        {"k": "e79c2c5ff5ed", "en": "Duration of root, stun..", "de": "Dauer von Festhalten, Betäuben, Furcht (%)", "wo": ["label="]},
+        {"k": "9efe23b062e5", "en": "How long the effect of..", "de": "Wie lange ein Kontrollzauber auf sein Opfer wirkt, in Prozent des Originals (100: unverändert, 50: halb so lang). Gilt für Pflanzenkäfig (Festhalten), Fleisch zu Stein (Betäuben), Irritation, Bekehrung und die Furchtzauber", "wo": ["tooltip="]},
+        {"k": "34a883358096", "en": "Strength of attack, de..", "de": "Stärke der Änderungen an Angriff, Verteidigung, Tempo (%)", "wo": ["label="]},
+        {"k": "851d232f0bae", "en": "How strong the spell's..", "de": "Wie stark der Zauber Angriff, Verteidigung und Tempo verändert, in Prozent des Originals", "wo": ["tooltip="]},
+        {"k": "101cf275b600", "en": "Damage (%)", "de": "Schaden (%)", "wo": ["label="]},
+        {"k": "8f63dbf903dd", "en": "The damage of the spel..", "de": "Der Schaden des Zaubers in Prozent des Originals", "wo": ["tooltip="]},
+        {"k": "94d2156dba4f", "en": "Spell tuning", "de": "Zauber anpassen", "wo": ["name="]},
+        {"k": "f5770571f030", "en": "Changes what spells do..", "de": "Ändert die Wirkung von Zaubern, je nachdem, wer sie wirkt: dein Held, Begleiter, Gegner, neutrale Kreaturen oder Fallen. Verkürze (oder verlängere) Festhalten, Betäuben und Furcht, schwäche (oder verstärke) Änderungen an Angriff, Verteidigung und Tempo sowie den Schaden, und gib deinen Helden nach einer Betäubung eine Pause. Nur im Einzelspieler.", "wo": ["description="]},
+        {"k": "1f722abd4560", "en": "Changes what spells do..", "de": "Ändert die Wirkung von Zaubern, je nachdem, wer sie wirkt: dein Held, Begleiter, Gegner, neutrale Kreaturen oder Fallen. Verkürze (oder verlängere) Festhalten, Betäuben und Furcht, schwäche (oder verstärke) Änderungen an Angriff, Verteidigung und Tempo sowie den Schaden. Nur im Einzelspieler.", "wo": ["description="], "alt": true}
+      ]
+    }
+  }
+}

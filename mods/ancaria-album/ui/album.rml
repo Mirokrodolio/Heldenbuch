@@ -1,0 +1,63 @@
+<rml>
+<head>
+    <title>Album</title>
+    <link type="text/rcss" href="album.rcss"/>
+</head>
+<body>
+<div id="album" class="window" data-panel="album" data-title="Album">
+    <div class="titlebar"><button id="zu" class="ibtn titlex" data-no-padkey=""><span class="icon icon-close"></span></button><span id="titel"></span></div>
+    <div class="body">
+        <div id="daneben" data-nav="" data-no-padkey=""></div>
+        <div class="kopf">
+            <div class="tabbar">
+                <a class="link tab" id="tab-album" data-nav=""></a><a class="link tab" id="tab-stand" data-nav=""></a><a class="link tab" id="tab-tausch" data-nav=""></a>
+            </div>
+            <div class="gesamt"><span id="gesamt-text"></span><div class="balken gross"><div class="fuellung" id="gesamt-fuellung"></div></div></div>
+        </div>
+
+        <div id="seite-album" class="seite">
+            <div class="links">
+                <div class="suchzeile"><span class="icon icon-search"></span><input type="text" class="field" id="suche" maxlength="30"/><button id="suche-leer" class="ibtn" data-no-padkey=""><span class="icon icon-close"></span></button></div>
+                <div class="dd" id="klassenwahl"><button id="klasse" class="wahl"></button><div class="dd-list" id="klassenliste"></div></div>
+                <div class="zustaende"><button class="mark" id="z-alle"></button><button class="mark" id="z-begonnen"></button><button class="mark" id="z-fertig"></button><button class="mark" id="z-leer"></button></div>
+                <div class="setliste" id="setliste" data-nav-scroll=""></div>
+            </div>
+            <div class="blatt" id="blatt">
+                <div class="setname" id="setname"></div>
+                <div class="siegel" id="siegel"><div class="ring"></div><span class="icon icon-star"></span></div>
+                <div class="unterzeile" id="unterzeile"></div>
+                <div class="zier"><div class="strich"></div><div class="raute"></div><div class="strich"></div></div>
+                <div class="felder" id="felder"></div>
+                <div class="einzelheit" id="einzelheit"></div>
+                <div class="blaettern">
+                    <button class="papierknopf" id="zurueck"></button>
+                    <span id="seitenzahl"></span>
+                    <button class="papierknopf" id="weiter"></button>
+                </div>
+            </div>
+        </div>
+
+        <div id="seite-stand" class="seite breit">
+            <div class="spalte breit" id="klassen"></div>
+            <div class="spalte" id="nebenbei"></div>
+        </div>
+
+        <div id="seite-tausch" class="seite breit">
+            <div class="spalte halb">
+                <div class="ueber" id="x-fehlt"></div>
+                <div class="umschalter"><button class="papierknopf" id="x-begonnen"></button><button class="papierknopf" id="x-alles"></button></div>
+                <div class="lesen" id="liste-fehlt" data-nav-scroll=""></div>
+            </div>
+            <div class="spalte halb">
+                <div class="ueber" id="x-doppelt"></div>
+                <div class="lesen kurz" id="liste-doppelt" data-nav-scroll=""></div>
+                <div class="kopierzeile"><button class="papierknopf stark" id="kopieren"></button></div>
+                <div class="meldung" id="kopiert"></div>
+            </div>
+        </div>
+        <div class="hinweis" id="hinweis"></div>
+    </div>
+</div>
+<div id="info"></div>
+</body>
+</rml>

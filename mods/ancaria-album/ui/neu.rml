@@ -1,0 +1,14 @@
+<rml>
+<head>
+    <title>Neu</title>
+    <link type="text/rcss" href="neu.rcss"/>
+</head>
+<body>
+<div id="neu" data-panel="neu" data-title="Album">
+    <div class="bild" id="bild"></div>
+    <div class="t" id="t"></div>
+    <div class="n" id="n"></div>
+    <div class="s" id="s"></div>
+</div>
+</body>
+</rml>

@@ -1,0 +1,55 @@
+{
+  "mod": "minimap", "version": "0.2.3", "sprache": "de",
+  "gleich": ["7cb235e3724c", "8ce86a6ae65d", "8de0b3c47f11", "fcb5f40df9be"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["4910a91af67f96c062a483e8453a65bba2a694e7e581be9a74058bde85611edf"],
+      "texte": [
+        {"k": "2aa9ead2548e", "en": "Minimap: show / hide", "de": "Minikarte: ein-/ausblenden", "wo": ["pcall#2"]},
+        {"k": "05f7b39f1082", "en": "Minimap: zoom in", "de": "Minikarte: näher heran", "wo": ["pcall#2"]},
+        {"k": "8b43e7c746b6", "en": "Minimap: zoom out", "de": "Minikarte: weiter weg", "wo": ["pcall#2"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["16701f8063e9cbcdde65a63d24727f0c511b69b1b8b9bdd56332b3035081f368"],
+      "texte": [
+        {"k": "4bad6cff07d2", "en": "Minimap", "de": "Minikarte", "wo": ["name="]},
+        {"k": "4dbaffafe125", "en": "The game's own world m..", "de": "Die Weltkarte des Spiels als kleine Einblendung, die dem Helden folgt: rechteckig oder rund mit goldenem Rahmen und Kompass, mehreren Zoomstufen und den Händlersymbolen der Karte. Verschieben kannst du sie im Layout-Editor (Alt).", "wo": ["description="]},
+        {"k": "be176b0015c4", "en": "Map", "de": "Karte", "wo": ["label="]},
+        {"k": "a0de5719f595", "en": "Look", "de": "Aussehen", "wo": ["section="]},
+        {"k": "e12d760815dd", "en": "High-Res", "de": "Hochauflösend", "wo": ["label="]},
+        {"k": "5c711ffcc45b", "en": "World Map", "de": "Weltkarte", "wo": ["label="]},
+        {"k": "5c412a262086", "en": "Game", "de": "Spiel", "wo": ["label="]},
+        {"k": "f3729c63d44d", "en": "High-Res: the whole wo..", "de": "Hochauflösend: die ganze Welt, gezeichnet aus den Daten des Spiels (Gelände, Gebäude, Bäume; schwarz außerhalb der Welt). Weltkarte: die gemalte Karte des Spiels. Spiel: die Bilder der TAB-Karte in ihrer schrägen Ansicht, ohne zusätzliche Dateien", "wo": ["tooltip="]},
+        {"k": "e0e492707f85", "en": "Shape", "de": "Form", "wo": ["label="]},
+        {"k": "b93d3bcecff5", "en": "Circle", "de": "Kreis", "wo": ["label="]},
+        {"k": "0306996228eb", "en": "Rectangle", "de": "Rechteck", "wo": ["label="]},
+        {"k": "0e1cc456b1fc", "en": "Width (layout units)", "de": "Breite (Bildeinheiten)", "wo": ["label="]},
+        {"k": "e21048427df5", "en": "A circle uses the widt..", "de": "Beim Kreis gilt die Breite für beide Seiten", "wo": ["tooltip="]},
+        {"k": "63593eb62793", "en": "Height (rectangle only)", "de": "Höhe (nur Rechteck)", "wo": ["label="]},
+        {"k": "b72f2397dd53", "en": "Zoom level (1 = widest)", "de": "Zoomstufe (1 = am weitesten)", "wo": ["label="]},
+        {"k": "1393dfea5468", "en": "The zoom keys and butt..", "de": "Auch die Zoomtasten und -knöpfe ändern das. Die Karte ist immer auf den Helden zentriert", "wo": ["tooltip="]},
+        {"k": "60fdccc94101", "en": "Opacity (%)", "de": "Deckkraft (%)", "wo": ["label="]},
+        {"k": "7e07200439df", "en": "Hero marker size", "de": "Größe der Heldenmarke", "wo": ["label="]},
+        {"k": "980fe83bbbfa", "en": "The gold diamond in th..", "de": "Die goldene Raute in der Mitte der Karte", "wo": ["tooltip="]},
+        {"k": "455656683295", "en": "Trader symbol size", "de": "Größe der Händlersymbole", "wo": ["label="]},
+        {"k": "6277a79f8623", "en": "Compass letters (N, E,..", "de": "Himmelsrichtungen (N, O, S, W)", "wo": ["label="]},
+        {"k": "7713944b940b", "en": "Show traders (merchant..", "de": "Händler zeigen (Händler, Schmied, Combomeister, Pferdehändler)", "wo": ["label="]},
+        {"k": "fa515678d30d", "en": "Show the minimap", "de": "Minikarte anzeigen", "wo": ["label="]},
+        {"k": "c910d474dcd7", "en": "General", "de": "Allgemein", "wo": ["section="]},
+        {"k": "c2de84fc11e9", "en": "Show / hide the minimap", "de": "Minikarte ein-/ausblenden", "wo": ["label="]},
+        {"k": "05f7b39f1082", "en": "Minimap: zoom in", "de": "Minikarte: näher heran", "wo": ["label="]},
+        {"k": "8b43e7c746b6", "en": "Minimap: zoom out", "de": "Minikarte: weiter weg", "wo": ["label="]}
+      ]
+    },
+    "ui/minimap.rml": {
+      "sha256": ["100f47eb19c41a3d900279ad7c905083f7329b02888678245e0d52b6c47948f9"],
+      "texte": [
+        {"k": "4bad6cff07d2", "en": "Minimap", "de": "Minikarte", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "bc7b631a689b", "en": "Zoom out", "de": "Weiter weg", "wo": ["rml:button@title"]},
+        {"k": "0e47f09a748f", "en": "Zoom in", "de": "Näher heran", "wo": ["rml:button@title"]},
+        {"k": "a9f51566bd67", "en": "E", "de": "O", "wo": ["rml:span"]}
+      ]
+    }
+  }
+}

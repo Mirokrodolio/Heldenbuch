@@ -1,0 +1,55 @@
+<rml>
+<head>
+    <title>Zufall</title>
+    <link type="text/rcss" href="fenster.rcss"/>
+</head>
+<body>
+<div id="zufall" class="window" data-panel="zufall" data-title="Zufalls-Ancaria">
+    <div class="titlebar"><button id="zu" class="ibtn titlex" data-no-padkey=""><span class="icon icon-close"></span></button><span id="titel"></span></div>
+    <div class="body">
+        <div class="seite" id="seite-wahl">
+            <div class="links">
+                <div class="ueber" id="k-wort"></div>
+                <div class="wortzeile"><input type="text" class="field" id="wort" maxlength="24"/><button id="wuerfeln" class="gross" data-no-padkey=""></button></div>
+                <div class="satz" id="s-wort"></div>
+                <div class="ueber abstand" id="k-was"></div>
+                <button class="schalter" id="was-gegner" data-no-padkey=""><div class="kasten"></div><span class="name" id="w-gegner"></span><span class="erkl" id="s-gegner"></span></button>
+                <div class="arten" id="arten"><button class="wo" id="art-gerecht" data-no-padkey=""></button><button class="wo" id="art-wild" data-no-padkey=""></button></div>
+                <button class="schalter" id="was-ware" data-no-padkey=""><div class="kasten"></div><span class="name" id="w-ware"></span><span class="erkl" id="s-ware"></span></button>
+                <button class="schalter" id="was-beute" data-no-padkey=""><div class="kasten"></div><span class="name" id="w-beute"></span><span class="erkl" id="s-beute"></span></button>
+            </div>
+            <div class="rechts">
+                <div class="woche">
+                    <div class="ueber" id="k-woche"></div>
+                    <div class="wochenwort" id="wochenwort"></div>
+                    <div class="satz" id="s-woche"></div>
+                    <button id="woche-los" class="gross breit" data-no-padkey=""></button>
+                </div>
+                <div class="start">
+                    <button id="los" class="gross breit primary" data-no-padkey=""></button>
+                    <button id="abbrechen" class="gross breit" data-no-padkey=""></button>
+                    <div class="fehler" id="fehler"></div>
+                </div>
+            </div>
+        </div>
+        <div class="seite" id="seite-karte">
+            <div class="karte" id="karte">
+                <div class="kartenkopf" id="kartenkopf"></div>
+                <div class="kartenwort" id="kartenwort"></div>
+                <div class="strich"></div>
+                <div class="zeilen" id="zeilen"></div>
+            </div>
+            <div class="rechts">
+                <div class="zustand" id="zustand"></div>
+                <button id="kopieren" class="gross breit primary" data-no-padkey=""></button>
+                <button id="schalten" class="gross breit" data-no-padkey=""></button>
+                <button id="neues" class="gross breit" data-no-padkey=""></button>
+                <div class="ueber abstand" id="k-hier"></div>
+                <div class="hier" id="hier"></div>
+            </div>
+        </div>
+        <div class="fuss"><span id="hinweis"></span></div>
+    </div>
+</div>
+</body>
+</rml>

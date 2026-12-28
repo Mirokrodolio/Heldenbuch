@@ -1,0 +1,26 @@
+{
+  "mod": "improved-shops", "version": "0.1.1", "sprache": "de",
+  "gleich": [],
+  "dateien": {
+    "mod.lua": {
+      "sha256": ["592c18dc1dfbe59ab78b8a54ef9bab17b64027807b2b3f799572cf6e434a4f80"],
+      "texte": [
+        {"k": "021ab58edd25", "en": "Improved shops", "de": "Bessere Läden", "wo": ["name="]},
+        {"k": "50c4d22e12d8", "en": "Merchants that sell ge..", "de": "Händler mit Ausrüstung haben manchmal ein paar bessere Stücke, passend zur Stufe deines Helden: magische und seltene Gegenstände, die du sonst nur als Beute findest. Sie kommen dazu, wenn das Spiel einen Laden neu füllt, und bleiben, bis das Spiel den Bestand selbst zurücksetzt. Wer den Laden erneut öffnet, sieht also dieselbe Ware.", "wo": ["description="]},
+        {"k": "afa4ac851094", "en": "Chance a shop has find..", "de": "Chance auf gute Stücke im Laden (%)", "wo": ["label="]},
+        {"k": "7710cdf12996", "en": "How often", "de": "Wie oft", "wo": ["section="]},
+        {"k": "3c8241994258", "en": "Each time the game fil..", "de": "Jedes Mal, wenn das Spiel einen Laden mit neuer Ware füllt (du öffnest einen anderen Händler als zuletzt), ist das die Chance, dass bessere Stücke dabei sind. 0 schaltet den Mod aus", "wo": ["tooltip="]},
+        {"k": "3817000c460b", "en": "Chance after a restock..", "de": "Chance beim Nachfüllen (%)", "wo": ["label="]},
+        {"k": "3bcc2ed21895", "en": "The game often swaps a..", "de": "Oft tauscht das Spiel ein paar Waren aus, wenn du zum selben Händler zurückkommst. Das ist die Chance, dass auch dann bessere Stücke kommen. Bei 0 (Vorgabe) bleibt der Bestand dem Spiel überlassen; bei einem Wert über 0 kann jedes Nachfüllen weitere Stücke bringen", "wo": ["tooltip="]},
+        {"k": "6d0ae6a1e54c", "en": "Most finds per shop", "de": "Höchstens so viele Stücke je Laden", "wo": ["label="]},
+        {"k": "8b61e76e3536", "en": "A shop with finds gets..", "de": "Ein Laden mit guten Stücken bekommt zwischen einem und so vielen zusätzlich", "wo": ["tooltip="]},
+        {"k": "d7ee20dd7c81", "en": "Lowest quality", "de": "Niedrigste Qualität", "wo": ["label="]},
+        {"k": "f8cf83a76a98", "en": "What", "de": "Was", "wo": ["section="]},
+        {"k": "de1ae0a5f22d", "en": "The quality tier the g..", "de": "Die Qualitätsstufe, mit der das Spiel einen Gegenstand auswürfelt: 0 einfach, 5 bis 11 magisch, 12 bis 14 selten. Die Stücke liegen zwischen der niedrigsten und der höchsten Stufe, niedrige kommen öfter vor", "wo": ["tooltip="]},
+        {"k": "f3add5722de9", "en": "Highest quality", "de": "Höchste Qualität", "wo": ["label="]},
+        {"k": "c182ae9d50a1", "en": "Level against your hero", "de": "Stufe im Vergleich zum Helden", "wo": ["label="]},
+        {"k": "f62c8ec0f87a", "en": "0 makes the finds item..", "de": "0: Stücke auf der Stufe deines Helden, 3: drei Stufen darüber, -3: drei darunter", "wo": ["tooltip="]}
+      ]
+    }
+  }
+}

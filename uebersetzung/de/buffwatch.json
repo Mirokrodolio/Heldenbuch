@@ -1,0 +1,48 @@
+{
+  "mod": "buffwatch", "version": "0.2.0", "sprache": "de",
+  "gleich": ["0f79119fed2a", "532eaabd9574", "60f406d869d4", "d55c484284fe", "eebd4b3d624b"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["5db81cd45b12fc0b109dce6c559df0bcd54b981b9476f425d7b6d9cfca6440cb"],
+      "texte": [
+        {"k": "ad66448ef99a", "en": "Effect ", "de": "Wirkung ", "wo": ["name#0.."]},
+        {"k": "d0fb798dd95d", "en": "%d s left of %d s", "de": "noch %d s von %d s", "wo": ["tip#0"]},
+        {"k": "364a7be44695", "en": "Until removed", "de": "Bis es entfernt wird", "wo": ["tip=or"]},
+        {"k": "e567a561a4bd", "en": "\nUntil removed", "de": "\nBis es entfernt wird", "wo": ["icon_slot{}.."]},
+        {"k": "d1dfd5bcde0b", "en": "%s\n%d s left of %d s", "de": "%s\nnoch %d s von %d s", "wo": ["icon_slot#0"]},
+        {"k": "966dac794ead", "en": "Buffs", "de": "Verstärkungen", "wo": ["panel#1"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["b75826907f8987a749d8fbb132fb625de297d2332c7594bf1369753ebadfe89b"],
+      "texte": [
+        {"k": "f6537de47153", "en": "Buff watch", "de": "Verstärkungen im Blick", "wo": ["name="]},
+        {"k": "a6a90106c750", "en": "The buffs on your hero..", "de": "Die Verstärkungen auf deinem Helden, deinen Söldnern und Begleitern als kleine Kästchen neben ihren Porträts: Symbol, Name, Restzeit, ein Schatten, der mit der Zeit abläuft, ", "wo": ["description=.."]},
+        {"k": "bc1cfbf94822", "en": "and a tooltip. Move it..", "de": "und eine Erklärung unter der Maus. Verschieben kannst du sie im Layout-Editor (Alt).", "wo": ["description=.."]},
+        {"k": "13523443d8f9", "en": "Show Hero", "de": "Held anzeigen", "wo": ["label="]},
+        {"k": "0df6f1cad36c", "en": "Show", "de": "Anzeigen", "wo": ["section="]},
+        {"k": "f85c2533643a", "en": "Show Mercenaries", "de": "Söldner anzeigen", "wo": ["label="]},
+        {"k": "8b3e37bc9de7", "en": "Show Companions", "de": "Begleiter anzeigen", "wo": ["label="]},
+        {"k": "a7acf2205846", "en": "Drawn with", "de": "Gezeichnet mit", "wo": ["label="]},
+        {"k": "d5f16277c711", "en": "Gear's own drawing", "de": "Zeichnung von Gear", "wo": ["label="]},
+        {"k": "4ed4a2e93b47", "en": "RmlUi document", "de": "RmlUi-Dokument", "wo": ["label="]},
+        {"k": "e0890adbd2f0", "en": "Time shade", "de": "Zeitschatten", "wo": ["label="]},
+        {"k": "a0de5719f595", "en": "Look", "de": "Aussehen", "wo": ["section="]},
+        {"k": "df3666774ee8", "en": "In whole steps", "de": "In ganzen Schritten", "wo": ["label="]},
+        {"k": "da5193877772", "en": "Smooth", "de": "Fließend", "wo": ["label="]},
+        {"k": "ca7981b46ecf", "en": "Off", "de": "Aus", "wo": ["label="]},
+        {"k": "29e95841f981", "en": "For the RmlUi document..", "de": "Für das RmlUi-Dokument: „Fließend“ zeichnet die Kästchen in jedem Bild neu, „In ganzen Schritten“ nur, wenn der Schatten weiterrückt", "wo": ["tooltip="]},
+        {"k": "9f8a93b22a81", "en": "Time left as text", "de": "Restzeit als Text", "wo": ["label="]},
+        {"k": "ede16520c20e", "en": "Test buffs per hero", "de": "Test-Verstärkungen je Held", "wo": ["label="]},
+        {"k": "ea7b1091cdde", "en": "Made up buffs that sta..", "de": "Erfundene Verstärkungen, die immer wieder von vorn beginnen, um die Kästchen zu sehen und die Rechenzeit zu messen", "wo": ["tooltip="]},
+        {"k": "6a5105d9c841", "en": "Test buffs stand still", "de": "Test-Verstärkungen stehen still", "wo": ["label="]}
+      ]
+    },
+    "ui/buffs.rml": {
+      "sha256": ["243ad657c4305223bfba10fe91885bedbc73becc0be1c6e43c88ad9e3880ce59"],
+      "texte": [
+        {"k": "966dac794ead", "en": "Buffs", "de": "Verstärkungen", "wo": ["rml:title", "rml:div@data-title"]}
+      ]
+    }
+  }
+}

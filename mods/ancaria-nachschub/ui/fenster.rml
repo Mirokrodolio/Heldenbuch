@@ -1,0 +1,33 @@
+<rml>
+<head>
+    <title>Nachschub</title>
+    <link type="text/rcss" href="fenster.rcss"/>
+</head>
+<body>
+<div id="nachschub" class="window" data-panel="nachschub" data-title="Nachschub">
+    <div class="titlebar"><button id="zu" class="ibtn titlex" data-no-padkey=""><span class="icon icon-close"></span></button><span id="titel"></span></div>
+    <div class="body">
+        <div class="spalten">
+            <div class="links">
+                <div class="ueber" id="ein1"></div>
+                <div class="reihe"><button class="modus" id="m-original" data-no-padkey=""><div class="punkt"></div><span class="name"></span><span class="satz"></span></button></div>
+                <div class="reihe"><button class="modus" id="m-langsam" data-no-padkey=""><div class="punkt"></div><span class="name"></span><span class="satz"></span></button>
+                    <div class="zeit"><button class="klein" id="langsam-weniger" data-no-padkey="">−</button><span class="wert" id="langsam-wert"></span><button class="klein" id="langsam-mehr" data-no-padkey="">+</button></div></div>
+                <div class="reihe"><button class="modus" id="m-viel" data-no-padkey=""><div class="punkt"></div><span class="name"></span><span class="satz"></span></button>
+                    <div class="zeit"><button class="klein" id="viel-weniger" data-no-padkey="">−</button><span class="wert" id="viel-wert"></span><button class="klein" id="viel-mehr" data-no-padkey="">+</button></div></div>
+                <div class="reihe"><button class="modus" id="m-sitzung" data-no-padkey=""><div class="punkt"></div><span class="name"></span><span class="satz"></span></button></div>
+                <div class="reihe"><button class="modus" id="m-nie" data-no-padkey=""><div class="punkt"></div><span class="name"></span><span class="satz"></span></button></div>
+                <div class="ueber" id="wo"></div>
+                <div class="wahl"><button class="wo" id="wo-alle" data-no-padkey=""></button><button class="wo" id="wo-leer" data-no-padkey=""></button></div>
+            </div>
+            <div class="rechts">
+                <div class="ueber" id="regionen"></div>
+                <div class="feld"><div class="regionen" id="regionenliste"></div><div class="liste" id="auswahl"></div></div>
+                <div class="hier"><div class="ort" id="ort"></div><div id="ort1"></div><div id="ort2"></div><div id="ort3"></div></div>
+            </div>
+        </div>
+        <div class="fuss"><button id="alles" data-no-padkey=""></button><span id="hinweis"></span></div>
+    </div>
+</div>
+</body>
+</rml>

@@ -1,0 +1,64 @@
+{
+  "mod": "enhanced-chat", "version": "1.1.6", "sprache": "de",
+  "gleich": ["16e4af762211", "40a0718adf80", "460b3a7da007", "46b9c6d0de0c", "6725e7bbcd28", "7226314adfaa", "ac3355e3e40d", "c2d65697b923", "dfb02ca9363b"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["bdcc0ac8961fda52506dba97e19584810d0a90a603886c124a62ecf633d3abbc"],
+      "texte": [
+        {"k": "a52ace420f21", "en": "All", "de": "Alle", "wo": ["label="]},
+        {"k": "a258b30f88c3", "en": "Global", "de": "Öffentlich", "wo": ["label="]},
+        {"k": "c63eb6720c6e", "en": "Private", "de": "Privat", "wo": ["label="]},
+        {"k": "d15b5ccaee20", "en": "item ", "de": "Gegenstand ", "wo": ["#0.."]},
+        {"k": "fbf7336159cc", "en": "Dropped: ", "de": "Gefallen: ", "wo": ["text=", "plain=.."]},
+        {"k": "980709dd86c5", "en": "All players", "de": "Alle Spieler", "wo": ["have{}", "player_label=or"]},
+        {"k": "b9c93da6d695", "en": "Show the lines", "de": "Zeilen zeigen", "wo": ["min_tip=andor"]},
+        {"k": "7e8a5e6be62e", "en": "Only the tabs", "de": "Nur die Reiter", "wo": ["min_tip=or"]},
+        {"k": "e47b7f5f7234", "en": "%d new ▼", "de": "%d neu ▼", "wo": ["new_label#0"]},
+        {"k": "6abf1396a015", "en": "Chat window: show / hide", "de": "Chatfenster: ein-/ausblenden", "wo": ["pcall#2"]},
+        {"k": "68bf99478660", "en": "Chat window: next tab", "de": "Chatfenster: nächster Reiter", "wo": ["pcall#2"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["2d5c9eb3a7cb2e859b9ef95508731377f8c821b832d770761b1bf20840385255"],
+      "texte": [
+        {"k": "efcd3902ceff", "en": "Enhanced Chat", "de": "Besserer Chat", "wo": ["name="]},
+        {"k": "edf0522784e3", "en": "A chat window in place..", "de": "Ein Chatfenster statt der Zeilen am oberen Bildschirmrand, die gleich wieder verschwinden: Es behält die ", "wo": ["description=.."]},
+        {"k": "61095d4d3dbc", "en": "last lines of the sess..", "de": "letzten Zeilen der Sitzung zum Zurückblättern, hat Reiter für öffentliche, private und Systemmeldungen (und im ", "wo": ["description=...."]},
+        {"k": "c2ad28bac6c1", "en": "filter by player in a ..", "de": "Netzwerkspiel einen Filter nach Spielern) und zeigt Gegenstände in der Farbe ihrer Seltenheit, auch die Beute in der Nähe ", "wo": ["description=...."]},
+        {"k": "2b4d8740ac88", "en": "your hero. Move it wit..", "de": "deines Helden. Verschieben im Layout-Editor, Größe in den Einstellungen. Maus, Tastatur und Controller.", "wo": ["description=.."]},
+        {"k": "afe2fbdfc4a2", "en": "Show the chat window", "de": "Chatfenster anzeigen", "wo": ["label="]},
+        {"k": "de9f057a471c", "en": "Always", "de": "Immer", "wo": ["label="]},
+        {"k": "18d16991dbba", "en": "In multiplayer", "de": "Im Mehrspieler", "wo": ["label="]},
+        {"k": "743c69fa51ef", "en": "When chatting", "de": "Beim Chatten", "wo": ["label="]},
+        {"k": "6300ef800bb8", "en": "Never", "de": "Nie", "wo": ["label="]},
+        {"k": "1f46ee62f1d9", "en": "When hidden, the game ..", "de": "Ist es ausgeblendet, zeigt das Spiel wieder seine eigenen Chatzeilen", "wo": ["tooltip="]},
+        {"k": "b8248ef575bb", "en": "Hide the game's own ch..", "de": "Chatzeilen des Spiels ausblenden", "wo": ["label="]},
+        {"k": "59cf8739f6ad", "en": "While the chat window ..", "de": "Solange das Chatfenster zu sehen ist, schreibt das Spiel keine Zeilen an den oberen Bildschirmrand", "wo": ["tooltip="]},
+        {"k": "1241ffbdddfa", "en": "Lines kept", "de": "Zeilen behalten", "wo": ["label="]},
+        {"k": "d68761cc1eb2", "en": "Text size", "de": "Schriftgröße", "wo": ["label="]},
+        {"k": "5701a101da35", "en": "Window width", "de": "Fensterbreite", "wo": ["label="]},
+        {"k": "b10b2cdedd58", "en": "The size of the window..", "de": "Die Größe des Fensters; verschieben kannst du es im Layout-Editor", "wo": ["tooltip="]},
+        {"k": "9f88a2fce438", "en": "Window height", "de": "Fensterhöhe", "wo": ["label="]},
+        {"k": "284935fb8743", "en": "Background opacity", "de": "Deckkraft des Hintergrunds", "wo": ["label="]},
+        {"k": "cc533fee71ef", "en": "Show the time of each ..", "de": "Uhrzeit vor jeder Zeile", "wo": ["label="]},
+        {"k": "4cc08be8f370", "en": "Drops near the hero", "de": "Beute in der Nähe des Helden", "wo": ["label="]},
+        {"k": "6b53cf096e6e", "en": "A line in the item's c..", "de": "Eine Zeile in der Farbe des Gegenstands, wenn so etwas in der Nähe deines Helden fällt (Reiter „System“)", "wo": ["tooltip="]},
+        {"k": "ca7981b46ecf", "en": "Off", "de": "Aus", "wo": ["label="]},
+        {"k": "6e2cafd9f0d7", "en": "Magic and better", "de": "Magisch und besser", "wo": ["label="]},
+        {"k": "e7c34197d063", "en": "Rare and better", "de": "Selten und besser", "wo": ["label="]},
+        {"k": "d020b8390682", "en": "Set and unique", "de": "Set und einzigartig", "wo": ["label="]},
+        {"k": "78df6e7679f6", "en": "Unique only", "de": "Nur einzigartig", "wo": ["label="]},
+        {"k": "7a17c2029660", "en": "Drops: radius (tiles)", "de": "Beute: Umkreis (Felder)", "wo": ["label="]},
+        {"k": "aabe1999e809", "en": "Show / hide the chat w..", "de": "Chatfenster ein-/ausblenden", "wo": ["label="]},
+        {"k": "fdec7aa17611", "en": "Next chat tab", "de": "Nächster Reiter", "wo": ["label="]}
+      ]
+    },
+    "ui/chat.rml": {
+      "sha256": ["1dd28fb82a8ebc15dd3281307c0e96ab8b186dad0c368c415a6266e54771c1be"],
+      "texte": [
+        {"k": "dd47db16c44f", "en": "Only the lines of this..", "de": "Nur die Zeilen dieses Spielers", "wo": ["rml:button@title"]},
+        {"k": "61094f30940a", "en": "To the newest line", "de": "Zur neuesten Zeile", "wo": ["rml:button@title"]}
+      ]
+    }
+  }
+}

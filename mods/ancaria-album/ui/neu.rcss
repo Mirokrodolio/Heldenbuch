@@ -1,0 +1,8 @@
+#neu { position: absolute; left: 342dp; top: 14dp; width: 340dp; height: 92dp; decorator: image(papier.jpg fill); border: 1dp #6b4a22; color: #3a2812; }
+#neu .bild { position: absolute; left: 14dp; top: 8dp; width: 66dp; height: 76dp; }
+#neu .bild img { display: block; width: 66dp; height: 76dp; }
+#neu .t { position: absolute; left: 92dp; top: 10dp; width: 238dp; font-family: "Sacred Start"; font-size: 20dp; line-height: 24dp; color: #8a2a10; white-space: nowrap; }
+#neu .n { position: absolute; left: 92dp; top: 36dp; width: 238dp; height: 20dp; overflow: hidden; font-size: 15dp; line-height: 20dp; color: #1f5a16; white-space: nowrap; }
+#neu .s { position: absolute; left: 92dp; top: 58dp; width: 238dp; height: 20dp; overflow: hidden; font-size: 13dp; line-height: 20dp; color: #5c4424; white-space: nowrap; }
+#neu.viele .bild { display: none; }
+#neu.viele .t, #neu.viele .n, #neu.viele .s { left: 16dp; width: 308dp; text-align: center; }

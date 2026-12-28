@@ -1,0 +1,21 @@
+<rml>
+<head>
+    <title>Glocke</title>
+    <link type="text/rcss" href="glocke.rcss"/>
+</head>
+<body>
+<div id="glocke" class="window" data-panel="glocke" data-title="Die stumme Glocke">
+    <div class="titlebar"><button id="zu" class="ibtn titlex" data-no-padkey=""><span class="icon icon-close"></span></button><span id="titel"></span></div>
+    <div class="body">
+        <div id="liste"></div>
+        <div id="blatt">
+            <div id="kopf"></div>
+            <div id="text" data-nav-scroll=""></div>
+            <div id="ziel"></div>
+            <div class="leiste"><button id="reisen" class="wichtig"></button><button id="schliessen"></button></div>
+        </div>
+        <div class="fuss" id="hinweis"></div>
+    </div>
+</div>
+</body>
+</rml>

@@ -1,0 +1,8 @@
+bin\TYPE_NPC_SERAPHIM\DefPos.bin = defpos_seraphim.txt
+bin\TYPE_NPC_GLADIATOR\DefPos.bin = defpos_gladiator.txt
+bin\TYPE_NPC_MAGICIAN\DefPos.bin = defpos_magician.txt
+bin\TYPE_NPC_DARKELVE\DefPos.bin = defpos_darkelve.txt
+bin\TYPE_NPC_ELVE\DefPos.bin = defpos_elve.txt
+bin\TYPE_NPC_VAMPIRELADY\DefPos.bin = defpos_vampirelady.txt
+bin\TYPE_NPC_ZWERG\DefPos.bin = defpos_zwerg.txt
+bin\TYPE_NPC_DAEMONIN\DefPos.bin = defpos_daemonin.txt

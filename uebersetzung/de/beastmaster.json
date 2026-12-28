@@ -1,0 +1,120 @@
+{
+  "mod": "beastmaster", "version": "0.5.2", "sprache": "de",
+  "gleich": ["2738b9fe6f9c", "767ec2eab5c1", "8b0e1d09e512", "9f903e7fc191", "a89fa1dd2db1", "a9f3a90887ac", "b88cf5d9379d", "bbb508fa94f6", "dfb02ca9363b", "e3b0c44298fc"],
+  "dateien": {
+    "core.lua": {
+      "sha256": ["f7f5fab522ef7d2371a06b859c6b0dbdee15ef14064715974770ff6c5546a36d"],
+      "texte": [
+        {"k": "4ad0cc8ec008", "en": "Aggressive", "de": "Aggressiv", "wo": ["aggressive="]},
+        {"k": "892ad8f258bc", "en": "Defensive", "de": "Verteidigen", "wo": ["defensive="]},
+        {"k": "78c04330e989", "en": "Passive", "de": "Nur folgen", "wo": ["passive="]},
+        {"k": "708eeef3d7d0", "en": "Wait here", "de": "Hier warten", "wo": ["hold="]},
+        {"k": "641d1ef657bd", "en": "Follow", "de": "Folgen", "wo": ["follow="]}
+      ]
+    },
+    "main.lua": {
+      "sha256": ["cfa4d9e8ed76bba2b086e607d79097bc8975aa8a670d318be5b154f7fa05022c"],
+      "texte": [
+        {"k": "807f630fc4ab", "en": "Beastmaster", "de": "Bestienmeister", "wo": ["show#0"]},
+        {"k": "a60f79b519f9", "en": "Not possible here (no ..", "de": "Hier nicht möglich (kein Spiel oder geschlossenes Internet).", "wo": [""]},
+        {"k": "552827e24263", "en": "No hero.", "de": "Kein Held.", "wo": [""]},
+        {"k": "177fd547e137", "en": "Allies", "de": "Verbündete", "wo": ["#0andor"]},
+        {"k": "7dc1cd7eaff6", "en": "Pets", "de": "Haustiere", "wo": ["#0or"]},
+        {"k": "02507986c72f", "en": ": the limit is ", "de": ": höchstens ", "wo": ["...."]},
+        {"k": "c9aa125fa10d", "en": " (Mods screen).", "de": " (im Mod-Fenster, F11).", "wo": [".."]},
+        {"k": "f752f01686b6", "en": "Could not be made.", "de": "Konnte nicht erscheinen.", "wo": ["or"]},
+        {"k": "8a82a7f354a0", "en": "Could not join your si..", "de": "Wollte sich dir nicht anschließen.", "wo": ["or"]},
+        {"k": "9582b504fec0", "en": "Pace", "de": "Tempo", "wo": ["name="]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["7d3e4128d28724ac535c121d5f820a77288203981f71a43449fa50b1f253439c"],
+      "texte": [
+        {"k": "807f630fc4ab", "en": "Beastmaster", "de": "Bestienmeister", "wo": ["name="]},
+        {"k": "f15a2395a9fc", "en": "Animals that travel wi..", "de": "Tiere, die mit deinem Helden ziehen: Wölfe, Bären, Keiler, Hirsche, Pferde, Spinnen, Skorpione, Krabben, Echsen, Vögel ... jedes ", "wo": ["description=.."]},
+        {"k": "627b643bb72b", "en": "animal of the game. Al..", "de": "Tier des Spiels. Verbündete kämpfen für dich, haben die Stufe deines Helden (ihr Schaden wächst also mit) und werden alle ", "wo": ["description=...."]},
+        {"k": "c91ce781edac", "en": "every 18 levels up to ..", "de": "18 Stufen größer, bis Stufe 216. Haustiere werden größer gezeichnet, laufen mit, können nicht angegriffen oder verletzt werden und tun sonst nichts. Jede ", "wo": ["description=...."]},
+        {"k": "6f7ea729fbb4", "en": "species has its own ba..", "de": "Art hat ihre eigene Grundgröße (große Monster wie Spinnen werden kleiner gezeichnet). Wähle sie im Fenster „Bestienmeister“ (Strg+B oder ", "wo": ["description=...."]},
+        {"k": "dbaa0064aff9", "en": "controller's mod menu)..", "de": "das Mod-Menü des Controllers), dort bekommt jedes Tier auch Befehle (aggressiv, verteidigen, nur folgen, hier warten). Geht auch in Netzwerkspielen (LAN, offenes Internet): Deine Tiere entstehen auf jedem Rechner, jeder Spieler braucht also den Mod, um sie richtig zu sehen.", "wo": ["description=.."]},
+        {"k": "b7ad121911df", "en": "Allies at most", "de": "Höchstens so viele Verbündete", "wo": ["label="]},
+        {"k": "177fd547e137", "en": "Allies", "de": "Verbündete", "wo": ["section="]},
+        {"k": "4d5bd185781b", "en": "How many fighting anim..", "de": "Wie viele kämpfende Tiere dir gleichzeitig folgen", "wo": ["tooltip="]},
+        {"k": "4b152dad3819", "en": "Ally level (% of your ..", "de": "Stufe der Verbündeten (% der Heldenstufe)", "wo": ["label="]},
+        {"k": "1625fa797f8c", "en": "100: an ally has the l..", "de": "100: Ein Verbündeter hat die Stufe einer Kreatur, die das Spiel für einen Helden deiner Stufe setzt; Lebensenergie und Schaden wachsen also mit. Die Stufe steigt beim Spielen mit deiner", "wo": ["tooltip="]},
+        {"k": "82663adbf160", "en": "Ally damage (%)", "de": "Schaden der Verbündeten (%)", "wo": ["label="]},
+        {"k": "074f7d1baa95", "en": "Multiplies the damage ..", "de": "Vervielfacht den Schaden eines Verbündeten, zusätzlich zu seiner Stufe", "wo": ["tooltip="]},
+        {"k": "c8bd10da2ce2", "en": "Ally size at level 1 (..", "de": "Größe der Verbündeten auf Stufe 1 (% der Grundgröße)", "wo": ["label="]},
+        {"k": "9961a7c8005b", "en": "Allies grow in steps, ..", "de": "Verbündete wachsen in Schritten, einer alle 18 Stufen, von dieser Größe bis zu der darunter auf Stufe 216", "wo": ["tooltip="]},
+        {"k": "3eca93b56357", "en": "Ally size at level 216..", "de": "Größe der Verbündeten auf Stufe 216 (% der Grundgröße)", "wo": ["label="]},
+        {"k": "6a778501b77f", "en": "Allies fight enemies w..", "de": "Verbündete greifen an im Umkreis von (Felder)", "wo": ["label="]},
+        {"k": "1c88477ac7ea", "en": "Pets at most", "de": "Höchstens so viele Haustiere", "wo": ["label="]},
+        {"k": "7dc1cd7eaff6", "en": "Pets", "de": "Haustiere", "wo": ["section="]},
+        {"k": "55f876d098be", "en": "How many pets follow y..", "de": "Wie viele Haustiere dir gleichzeitig folgen", "wo": ["tooltip="]},
+        {"k": "d71ba79c426c", "en": "Pet size (% of the bas..", "de": "Größe der Haustiere (% der Grundgröße)", "wo": ["label="]},
+        {"k": "d887be6f86a8", "en": "Pets are drawn this mu..", "de": "Um so viel größer als die Grundgröße ihrer Art werden Haustiere gezeichnet (braucht ein SacredBild, das Haustiere kennt)", "wo": ["tooltip="]},
+        {"k": "99a7a09bfe5b", "en": "Companions' shared buf..", "de": "Geteilte Verstärkungen der Begleiter helfen auch den Tieren", "wo": ["label="]},
+        {"k": "966dac794ead", "en": "Buffs", "de": "Verstärkungen", "wo": ["section="]},
+        {"k": "fcc6d9824219", "en": "The buffs a companion ..", "de": "Verstärkungen, die ein Begleiter mit den Helden teilt (Steinhaut, Wieselflink ...), gehen auch an deine Verbündeten (mit allen Wirkungen: Schaden, Angriffsgeschwindigkeit, Widerstände ...) und an deine Haustiere (nur das Tempo)", "wo": ["tooltip="]},
+        {"k": "9f97e8d7913d", "en": "Allies get (% of what ..", "de": "Verbündete bekommen (% des Helden)", "wo": ["label="]},
+        {"k": "012e9dd79a88", "en": "Pets get (% of what a ..", "de": "Haustiere bekommen (% des Helden)", "wo": ["label="]},
+        {"k": "37d235527af2", "en": "Default orders", "de": "Befehl zu Beginn", "wo": ["label="]},
+        {"k": "12b98040fac5", "en": "Behaviour", "de": "Verhalten", "wo": ["section="]},
+        {"k": "7e27852b74ef", "en": "Aggressive (fight what..", "de": "Aggressiv (greift an, was in deine Nähe kommt)", "wo": ["label="]},
+        {"k": "d1c76aab3bb9", "en": "Defensive (only what c..", "de": "Verteidigen (nur, was ganz nah kommt)", "wo": ["label="]},
+        {"k": "840337b5942c", "en": "Passive (only follow)", "de": "Nur folgen (kämpft nicht)", "wo": ["label="]},
+        {"k": "a0a5e7b2dc3f", "en": "Wait here (stay where ..", "de": "Hier warten (bleibt stehen)", "wo": ["label="]},
+        {"k": "43323b0ebde7", "en": "What an animal does un..", "de": "Was ein Tier tut, solange du ihm im Fenster „Bestienmeister“ nichts anderes befohlen hast. Ein Haustier kann nur folgen (bei jedem Befehl außer „Hier warten“) oder warten", "wo": ["tooltip="]},
+        {"k": "1122bc2f353f", "en": "Animals run to keep up..", "de": "Tiere rennen, um mitzuhalten", "wo": ["label="]},
+        {"k": "eb6aaaf26530", "en": "Their own walk is slow..", "de": "Ihr eigener Gang ist langsam: Sind sie weit zurück, rennen sie so schnell wie der Held und holen auf", "wo": ["tooltip="]},
+        {"k": "91e722766e4e", "en": "Follow distance (tiles)", "de": "Abstand beim Folgen (Felder)", "wo": ["label="]},
+        {"k": "af9ba2500afc", "en": "Beastmaster window", "de": "Fenster „Bestienmeister“", "wo": ["label="]}
+      ]
+    },
+    "ui/beasts.rml": {
+      "sha256": ["3f7e6f940c3deb4d10bdea0df60ba2617558c4e9ba601fa432f3848a67faede1"],
+      "texte": [
+        {"k": "807f630fc4ab", "en": "Beastmaster", "de": "Bestienmeister", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "e7be5e8b59d7", "en": "Take along as", "de": "Mitnehmen als", "wo": ["rml:span"]},
+        {"k": "4999cf97b2e1", "en": "Ally ({{ ally_text }})", "de": "Verbündeter ({{ ally_text }})", "wo": ["rml:span"]},
+        {"k": "d40cedba018f", "en": "Pet ({{ pet_text }})", "de": "Haustier ({{ pet_text }})", "wo": ["rml:span"]},
+        {"k": "56113a95ad33", "en": "Filter animals (wolf, ..", "de": "Tiere suchen (Wolf, Bär, Spinne ...)", "wo": ["rml:input@placeholder"]},
+        {"k": "8dc08a0c777a", "en": "On-screen keyboard", "de": "Bildschirmtastatur", "wo": ["rml:button@title"]},
+        {"k": "398128fa7a5f", "en": "Clear the filter", "de": "Suche leeren", "wo": ["rml:button@title"]},
+        {"k": "af91fef9fc64", "en": "A click on an animal t..", "de": "Ein Klick auf ein Tier nimmt es als {{ mode_text }} mit. Die Prozentzahl ist die Grundgröße der Art: Ändere sie mit Minus und Plus.", "wo": ["rml:div"]},
+        {"k": "89998832163d", "en": "No animal matches.", "de": "Kein passendes Tier.", "wo": ["rml:p"]},
+        {"k": "00417195b1e2", "en": "Smaller", "de": "Kleiner", "wo": ["rml:button@title"]},
+        {"k": "b05e2520a37f", "en": "Larger", "de": "Größer", "wo": ["rml:button@title"]},
+        {"k": "bce27caf1d86", "en": "With you now", "de": "Jetzt bei dir", "wo": ["rml:span"]},
+        {"k": "441ed85b0618", "en": "Nobody yet.", "de": "Noch niemand.", "wo": ["rml:p"]},
+        {"k": "299dece5fecd", "en": "Stuck or left behind? ..", "de": "Steckt fest oder ist zurückgeblieben? Dieses Tier kommt zu dir", "wo": ["rml:button@title"]},
+        {"k": "8e180dc5044b", "en": "To me", "de": "Zu mir", "wo": ["rml:span"]},
+        {"k": "dfa262f706bc", "en": "Send this animal away", "de": "Dieses Tier wegschicken", "wo": ["rml:button@title"]},
+        {"k": "48845bff334a", "en": "Dismiss", "de": "Weg", "wo": ["rml:span"]},
+        {"k": "f73ac5b3cc69", "en": "All animals", "de": "Alle Tiere", "wo": ["rml:span"]},
+        {"k": "26c407700088", "en": "Gives every animal the..", "de": "Gibt allen Tieren denselben Befehl (ein Haustier kann nur folgen oder warten)", "wo": ["rml:button@title"]},
+        {"k": "ba4b3796b130", "en": "Every animal joins you..", "de": "Alle Tiere kommen zu dir", "wo": ["rml:button@title"]},
+        {"k": "c42ccd60cad4", "en": "All to me", "de": "Alle zu mir", "wo": ["rml:span"]},
+        {"k": "97fac9e5bbdf", "en": "Dismiss all", "de": "Alle wegschicken", "wo": ["rml:span"]}
+      ]
+    },
+    "window.lua": {
+      "sha256": ["fbc23527e9972a6b05da88d3b1b7f94a2a9bd0c0e6aae79eaaf78d1e4e77dbe8"],
+      "texte": [
+        {"k": "638e249f4a15", "en": "Filter", "de": "Suche", "wo": ["title="]},
+        {"k": "21b111cbfe6e", "en": "Default", "de": "Vorgabe", "wo": ["label=", "all_order=", "order=or", "all_order#0or"]},
+        {"k": "88c910268161", "en": "type ", "de": "Art ", "wo": ["#0.."]},
+        {"k": "807f630fc4ab", "en": "Beastmaster", "de": "Bestienmeister", "wo": ["title="]},
+        {"k": "3081063455c4", "en": "%d of %d", "de": "%d von %d", "wo": ["ally_text#0", "pet_text#0"]},
+        {"k": "607c220602ab", "en": "a fighting ally", "de": "kämpfenden Verbündeten", "wo": ["mode_text=andor"]},
+        {"k": "3c1e8b7c676c", "en": "a pet", "de": "Haustier", "wo": ["mode_text=or"]},
+        {"k": "4685f71881de", "en": "Ally", "de": "Verbündeter", "wo": ["role=andor"]},
+        {"k": "8f0d1b30eba5", "en": "Pet", "de": "Haustier", "wo": ["role=or"]},
+        {"k": "bf046def9874", "en": "lvl %d", "de": "St. %d", "wo": ["level#0"]},
+        {"k": "870ac2e347c7", "en": "What this ally does: f..", "de": "Was dieser Verbündete tut: angreifen, was in deine Nähe kommt, nur, was ganz nah kommt, nur folgen oder stehen bleiben", "wo": ["tip_order=andor"]},
+        {"k": "a73a045c168c", "en": "A pet follows you or w..", "de": "Ein Haustier folgt dir oder wartet, wo es steht", "wo": ["tip_order=or"]},
+        {"k": "f340b6d6edef", "en": "Mixed", "de": "Gemischt", "wo": ["all_order=andor"]}
+      ]
+    }
+  }
+}

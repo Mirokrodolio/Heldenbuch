@@ -1,0 +1,72 @@
+{
+  "mod": "damagemeter", "version": "0.2.5", "sprache": "de",
+  "gleich": ["00e399a4bf1a", "0157b33dc17a", "1867915185c1", "20104fffeb1a", "2738b9fe6f9c", "3a6f39f99400", "3ef97880df31", "4e42c84d3b69", "5340c3e24364", "5ae28c2d250c", "5dcc752bf845", "68859db17619", "760cda1ed82a", "7680f580de93", "8bbaa7f79465", "940b160b2b2c", "95ba1582aa08", "9fa363de811f", "bab322a481c7", "caece7f58fce", "d01b169c004a", "d3247cf3180c", "ddf334077b08", "dea26ca76849", "f20b3ac56b05", "f28592e897f8"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["cdfaa05d7621de2fd873a68aa13c4d8f2e2dca9c5588b42de7d91dc03936a8d6"],
+      "texte": [
+        {"k": "88c910268161", "en": "type ", "de": "Art ", "wo": ["#0..", "return.."]},
+        {"k": "99452646e34b", "en": "Compact", "de": "Kompakt", "wo": ["compact="]},
+        {"k": "97b165f2f4e4", "en": "Extended", "de": "Erweitert", "wo": ["extended="]},
+        {"k": "6d46fcd50a63", "en": "Detailed", "de": "Ausführlich", "wo": ["detailed="]},
+        {"k": "72a9345fb294", "en": "Hero", "de": "Held", "wo": ["return"]},
+        {"k": "871ee9366eb4", "en": "hero ", "de": "Held ", "wo": ["name#0.."]},
+        {"k": "26f46129905b", "en": "Damage meter", "de": "Schadensanzeige", "wo": ["title=.."]},
+        {"k": "9f374e9a8fd3", "en": "Back to the compact view", "de": "Zurück zur kompakten Ansicht", "wo": ["view_tip=andor"]},
+        {"k": "b0147b5a9321", "en": "Bigger view", "de": "Größere Ansicht", "wo": ["view_tip=or"]},
+        {"k": "9e321b03e6dc", "en": "Fight (running)", "de": "Kampf (läuft)", "wo": ["fight=andor"]},
+        {"k": "647c71a2eec8", "en": "Fight (last)", "de": "Kampf (letzter)", "wo": ["fight=or"]},
+        {"k": "69862ac13b63", "en": "Last ", "de": "Letzte ", "wo": ["window_label=.."]},
+        {"k": "ff94da958ce5", "en": " hits)", "de": " Treffer)", "wo": ["dealt=..", "taken=.."]},
+        {"k": "88c37bd0b442", "en": "/min)", "de": "/Min.)", "wo": ["kills#0.."]},
+        {"k": "272fc9c66265", "en": "30 s, peak ", "de": "30 s, Spitze ", "wo": ["peak=.."]},
+        {"k": "46d2e0bce15d", "en": "Damage meter: show / h..", "de": "Schadensanzeige: ein-/ausblenden", "wo": ["pcall#2"]},
+        {"k": "4a92741fe9a6", "en": "Damage meter: next view", "de": "Schadensanzeige: nächste Ansicht", "wo": ["pcall#2"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["fb8048cdba0cab38a7de6c99ef8a3c0fbf17f37e7afc71130a40ff14f3c11ef0"],
+      "texte": [
+        {"k": "26f46129905b", "en": "Damage meter", "de": "Schadensanzeige", "wo": ["name="]},
+        {"k": "6b5d316f9008", "en": "Damage dealt and taken..", "de": "Ausgeteilter und erlittener Schaden des Helden (der endgültige Schaden jedes Treffers), Schaden pro Sekunde (DPS) im Kampf und in den letzten Sekunden (zuerst die kompakte Ansicht: Name und DPS, im Netzwerkspiel für die ganze Gruppe), der größte Treffer, Schaden nach Gegnerart, besiegte Gegner pro Minute.", "wo": ["description="]},
+        {"k": "3b3942f1fea6", "en": "A fight ends after (se..", "de": "Ein Kampf endet nach (Sekunden ohne Schaden)", "wo": ["label="]},
+        {"k": "c910d474dcd7", "en": "General", "de": "Allgemein", "wo": ["section="]},
+        {"k": "dcc839a4015c", "en": "View", "de": "Ansicht", "wo": ["label="]},
+        {"k": "e5cb14c2c31a", "en": "Compact (name and DPS)", "de": "Kompakt (Name und DPS)", "wo": ["label="]},
+        {"k": "84b73197ae66", "en": "Extended (DPS, taken, ..", "de": "Erweitert (mit Schaden)", "wo": ["label="]},
+        {"k": "3b1a6074e43a", "en": "Detailed (everything)", "de": "Ausführlich (alles)", "wo": ["label="]},
+        {"k": "709afcaa92e2", "en": "Share my DPS with the ..", "de": "Meine DPS den Mitspielern zeigen (Netzwerkspiel)", "wo": ["label="]},
+        {"k": "07dd339978d8", "en": "Rolling DPS window (se..", "de": "DPS über die letzten (Sekunden)", "wo": ["label="]},
+        {"k": "b6d430a9d413", "en": "Show / hide the damage..", "de": "Schadensanzeige ein-/ausblenden", "wo": ["label="]},
+        {"k": "2ee33aa101b0", "en": "Next view (compact, ex..", "de": "Nächste Ansicht (kompakt, erweitert, ausführlich)", "wo": ["label="]},
+        {"k": "8b6ca6ee2177", "en": "Reset the damage meter", "de": "Schadensanzeige auf null setzen", "wo": ["label="]}
+      ]
+    },
+    "ui/meter.rml": {
+      "sha256": ["2032b3fbfc2a3a9df4d034a8da558d022582d5b507258f156eef310bf392e7a0"],
+      "texte": [
+        {"k": "26f46129905b", "en": "Damage meter", "de": "Schadensanzeige", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "0c3ed894ba91", "en": "no hero", "de": "kein Held", "wo": ["rml:div"]},
+        {"k": "b0147b5a9321", "en": "Bigger view", "de": "Größere Ansicht", "wo": ["rml:button@title"]},
+        {"k": "cc1fc0411cbf", "en": "Clear the counters", "de": "Zähler auf null setzen", "wo": ["rml:button@title"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "c76e6790bc5b", "en": "Taken", "de": "Erlitten", "wo": ["rml:span"]},
+        {"k": "6e8533d599df", "en": "Dealt", "de": "Ausgeteilt", "wo": ["rml:span"]},
+        {"k": "77188bfcdc40", "en": "Biggest hit (you)", "de": "Größter Treffer (du)", "wo": ["rml:span"]},
+        {"k": "6b85119ba532", "en": "Fighting time (you)", "de": "Kampfzeit (du)", "wo": ["rml:span"]},
+        {"k": "dc45f42ecc2d", "en": "Average DPS (you)", "de": "DPS im Schnitt (du)", "wo": ["rml:span"]},
+        {"k": "628372a6d0a7", "en": "Dealt DPS / taken DPS", "de": "DPS ausgeteilt / erlitten", "wo": ["rml:span"]},
+        {"k": "bdd00a350f2d", "en": "Since reset", "de": "Seit dem Zurücksetzen", "wo": ["rml:p"]},
+        {"k": "b04d2171aba7", "en": "Damage dealt", "de": "Schaden ausgeteilt", "wo": ["rml:span"]},
+        {"k": "b3e2c56ecd4b", "en": "Damage taken", "de": "Schaden erlitten", "wo": ["rml:span"]},
+        {"k": "3d30111e13aa", "en": "Biggest hit dealt / ta..", "de": "Größter Treffer aus / ein", "wo": ["rml:span"]},
+        {"k": "713d78bdfde6", "en": "Average hit dealt", "de": "Treffer im Schnitt", "wo": ["rml:span"]},
+        {"k": "bcfa06322e1f", "en": "Fighting time", "de": "Kampfzeit", "wo": ["rml:span"]},
+        {"k": "38af27255d30", "en": "Average DPS while figh..", "de": "DPS im Kampf (Schnitt)", "wo": ["rml:span"]},
+        {"k": "df57f07aa13f", "en": "Kills", "de": "Besiegt", "wo": ["rml:span"]},
+        {"k": "887d564fc6f1", "en": "Biggest targets", "de": "Größte Ziele", "wo": ["rml:p"]},
+        {"k": "05425e1ef503", "en": "Biggest damage sources", "de": "Größte Schadensquellen", "wo": ["rml:p"]}
+      ]
+    }
+  }
+}

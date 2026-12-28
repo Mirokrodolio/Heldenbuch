@@ -1,0 +1,27 @@
+<rml>
+<head>
+    <title>Arena</title>
+    <link type="text/rcss" href="arena.rcss"/>
+</head>
+<body>
+<div id="arena" class="window" data-panel="arena" data-title="Arena">
+    <div class="titlebar"><button id="zu" class="ibtn titlex" data-no-padkey=""><span class="icon icon-close"></span></button><span id="titel"></span></div>
+    <div class="body">
+        <div class="seite" id="s-start"></div>
+        <div class="seite" id="s-wahl"></div>
+        <div class="seite" id="s-code">
+            <div class="frage" id="code-frage"></div>
+            <input type="text" class="field" id="feld" maxlength="400"/>
+            <button class="knopf" id="einfuegen"></button>
+            <div id="code-antwort"></div>
+            <div class="leiste"><button id="code-zurueck"></button><div class="rechts"><button id="spielen" class="wichtig"></button></div></div>
+        </div>
+        <div class="seite" id="s-liste"></div>
+        <div class="seite" id="s-lauf"></div>
+        <div class="seite" id="s-pause"></div>
+        <div class="seite" id="s-ende"></div>
+        <div class="fuss" id="hinweis"></div>
+    </div>
+</div>
+</body>
+</rml>

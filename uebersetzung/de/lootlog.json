@@ -1,0 +1,57 @@
+{
+  "mod": "lootlog", "version": "0.2.7", "sprache": "de",
+  "gleich": ["1867915185c1", "2738b9fe6f9c", "4e95b54f8440", "86dd95556cb6", "8c2b8b723fe9", "dfb02ca9363b", "fca5405dd543"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["6ad22e2b93f89ea37f2cad1d3b794798ef32a099fa3503db0470a7010dda3846"],
+      "code": [
+        {"suche": "C_OPTIONS[#C_OPTIONS + 1] = c", "ersetze": "C_OPTIONS[#C_OPTIONS + 1] = ({weapon = 'Waffen', armor = 'Rüstung', shield = 'Schilde', jewelry = 'Schmuck', potion = 'Tränke', rune = 'Runen', scroll = 'Schriftrollen', special = 'Besonderes', gold = 'Gold', other = 'Sonstiges'})[c] or c"}
+      ],
+      "texte": [
+        {"k": "607959140504", "en": "All qualities", "de": "Alle Qualitäten", "wo": ["Q_OPTIONS{}"]},
+        {"k": "6e2cafd9f0d7", "en": "Magic and better", "de": "Magisch und besser", "wo": ["Q_OPTIONS{}"]},
+        {"k": "e7c34197d063", "en": "Rare and better", "de": "Selten und besser", "wo": ["Q_OPTIONS{}"]},
+        {"k": "d020b8390682", "en": "Set and unique", "de": "Set und einzigartig", "wo": ["Q_OPTIONS{}"]},
+        {"k": "3a7275307918", "en": "Unique", "de": "Einzigartig", "wo": ["Q_OPTIONS{}"]},
+        {"k": "9d5097a83710", "en": "All categories", "de": "Alle Arten", "wo": ["C_OPTIONS{}"]},
+        {"k": "d92dfcab4c32", "en": "Drops and pickups", "de": "Alle Funde", "wo": ["K_OPTIONS{}"]},
+        {"k": "37015441396c", "en": "Drops", "de": "Beute am Boden", "wo": ["K_OPTIONS{}"]},
+        {"k": "e91cbbf9afd1", "en": "Picked up", "de": "Aufgehoben", "wo": ["K_OPTIONS{}"]},
+        {"k": "22d603c6a09a", "en": "Acquired", "de": "Anders erhalten", "wo": ["K_OPTIONS{}"]},
+        {"k": "13d674290121", "en": "picked up", "de": "aufgehoben", "wo": ["pickup="]},
+        {"k": "d15b5ccaee20", "en": "item ", "de": "Gegenstand ", "wo": ["#0.."]},
+        {"k": "1bf3e5d35214", "en": "Loot log", "de": "Beuteliste", "wo": ["title=.."]},
+        {"k": "aaa2a7a5ad76", "en": "Lowest quality shown", "de": "Niedrigste Qualität, die angezeigt wird", "wo": ["title="]},
+        {"k": "3833b1cd59f4", "en": "Category shown", "de": "Art der Gegenstände", "wo": ["title="]},
+        {"k": "71fb8a886bcd", "en": "Dropped on the ground,..", "de": "Auf den Boden gefallen, in den Rucksack aufgehoben oder anders erhalten", "wo": ["title="]},
+        {"k": "a55e1af4b4db", "en": "%d of %d entries", "de": "%d von %d Einträgen", "wo": ["count#0"]},
+        {"k": "e7cd9c3ab5da", "en": "dropped", "de": "gefallen", "wo": ["drop="]},
+        {"k": "7bcde334bfa6", "en": "acquired", "de": "erhalten", "wo": ["acquired="], "nur": true}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["e9fd057f01ef0d1aec3443fff5cb72127c643839a9808e0801275a144d701665"],
+      "texte": [
+        {"k": "1bf3e5d35214", "en": "Loot log", "de": "Beuteliste", "wo": ["name="]},
+        {"k": "641d50a64e10", "en": "A log of the items tha..", "de": "Eine Liste der Gegenstände, die in der Nähe des Helden gefallen oder im Rucksack gelandet sind, filterbar nach Qualität, Art und Herkunft; bleibt über Sitzungen erhalten.", "wo": ["description="]},
+        {"k": "30b2b8136916", "en": "Watch the ground withi..", "de": "Boden beobachten im Umkreis (Felder)", "wo": ["label="]},
+        {"k": "c910d474dcd7", "en": "General", "de": "Allgemein", "wo": ["section="]},
+        {"k": "8d88774dfb48", "en": "Items that appear on t..", "de": "Gegenstände, die in diesem Abstand zum Helden auf dem Boden erscheinen, gelten als Beute", "wo": ["tooltip="]},
+        {"k": "1e5b911de2ab", "en": "Entries kept", "de": "Einträge behalten", "wo": ["label="]},
+        {"k": "602cb6fa7332", "en": "Log plain (normal qual..", "de": "Auch einfache Gegenstände aufnehmen", "wo": ["label="]},
+        {"k": "619cd0b40d9d", "en": "Off: only magic, rare,..", "de": "Aus: nur magische, seltene, Set-, einzigartige und Quest-Gegenstände", "wo": ["tooltip="]},
+        {"k": "641f4db1178b", "en": "Log gold piles", "de": "Auch Goldhaufen aufnehmen", "wo": ["label="]},
+        {"k": "d891907c8e3e", "en": "Show / hide the loot log", "de": "Beuteliste ein-/ausblenden", "wo": ["label="]}
+      ]
+    },
+    "ui/log.rml": {
+      "sha256": ["af5207dc72102133346114964a4d3c09e94afd37f0bf12c2eaa74d9a876ae70b"],
+      "texte": [
+        {"k": "1bf3e5d35214", "en": "Loot log", "de": "Beuteliste", "wo": ["rml:title", "rml:div@data-title"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title"]},
+        {"k": "180f50ac8e20", "en": "Empties the log (also ..", "de": "Leert die Liste (auch die Datei)", "wo": ["rml:button@title"]},
+        {"k": "83b12c2216ef", "en": "Clear", "de": "Leeren", "wo": ["rml:span"]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "mod": "sprite-browser", "version": "0.1.3", "sprache": "de",
+  "gleich": ["2738b9fe6f9c", "435568e1f121", "4b68ab3847fe", "68717cee80b9", "6fdca33068b9", "7aba5ee0bd17", "9f2da8ff6fe9", "c171d4ec282b", "e3b0c44298fc", "edd69466a3d0"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["58e85da2b99167ee093d795ee25b1e4c5c66fe9443af42bb6a83f87bb8b35917"],
+      "texte": [
+        {"k": "bc891d2df1b5", "en": "Images %d to %d of %d ..", "de": "Bilder %d bis %d von %d  ·  Seite %d von %d", "wo": ["title#0"]},
+        {"k": "a8d32c95fbee", "en": "%dx%d  ·  %s  ·  code ..", "de": "%dx%d  ·  %s  ·  Code %03X  ·  %d von %d", "wo": ["info#0"]},
+        {"k": "0c3ca8dc06da", "en": "Copied sprite-", "de": "Kopiert: sprite-", "wo": ["copied=.."]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["ce90e637bb3bea55bd23a841f255fb26d69964cca9c1138f8bf275773a03f367"],
+      "texte": [
+        {"k": "a87b6c57c50e", "en": "Sprite browser", "de": "Bildersammlung", "wo": ["name="]},
+        {"k": "216f462d9e70", "en": "Every UI image of the ..", "de": "Alle Bilder der Spieloberfläche in einem Raster mit ihrer Nummer, auf der Seite dieses Mods im Mod-Fenster. Die Nummern sind das N der ", "wo": ["description=.."]},
+        {"k": "eddfd120dc69", "en": ".sprite-N classes of t..", "de": "Klassen .sprite-N von „Sacred-Aussehen“ und von gear:image/N: zum schnellen Nachschlagen für Modder. Ein Klick auf ein Bild kopiert seine Klasse.", "wo": ["description=.."]}
+      ]
+    },
+    "ui/page.rml": {
+      "sha256": ["72ea527381fe357a8be3e3902311a7e1762f683ff9243ed5a25d212cabff50e6"],
+      "texte": [
+        {"k": "ad67bc999575", "en": "Sprites", "de": "Bilder", "wo": ["rml:title"]},
+        {"k": "7d9eb7acb13e", "en": "Close", "de": "Schließen", "wo": ["rml:button@title", "rml:span"]},
+        {"k": "283626b18a69", "en": "Click to close", "de": "Zum Schließen klicken", "wo": ["rml:button@title"]},
+        {"k": "3f45749d4b48", "en": "&lt; Previous", "de": "&lt; Zurück", "wo": ["rml:span"]},
+        {"k": "ce496514075d", "en": "Next &gt;", "de": "Weiter &gt;", "wo": ["rml:span"]},
+        {"k": "7eda25b326b8", "en": "Copy class", "de": "Klasse kopieren", "wo": ["rml:span"]},
+        {"k": "0bdbb750609c", "en": "First page", "de": "Erste Seite", "wo": ["rml:button@title"]},
+        {"k": "1208ec01f223", "en": "Previous page", "de": "Vorige Seite", "wo": ["rml:button@title"]},
+        {"k": "c08ac736a5e2", "en": "Next page", "de": "Nächste Seite", "wo": ["rml:button@title"]},
+        {"k": "4543708d1196", "en": "Last page", "de": "Letzte Seite", "wo": ["rml:button@title"]}
+      ]
+    }
+  }
+}

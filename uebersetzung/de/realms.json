@@ -1,0 +1,28 @@
+{
+  "mod": "realms", "version": "0.2.5", "sprache": "de",
+  "gleich": ["2919fe8558c4", "3c394250ecbc", "6b9990045b09", "dfb02ca9363b", "fd3c41fde4f4"],
+  "dateien": {
+    "main.lua": {
+      "sha256": ["062c2d4ace42a9dd21d7667b0b089bd8bcb934172c8978ea6c2d448addaee032"],
+      "texte": [
+        {"k": "ce56f245ef5b", "en": "Not changed: ", "de": "Nicht geändert: ", "wo": ["note#0.."]},
+        {"k": "d90ffc4809c0", "en": "(from Settings.cfg)", "de": "(aus Settings.cfg)", "wo": ["host=or"]}
+      ]
+    },
+    "mod.lua": {
+      "sha256": ["ec3260dbe1729b2d89112db46a3571baabcb7f9eb66b72e580b2c7af2ce4b4a1"],
+      "texte": [
+        {"k": "2919fe8558c4", "en": "Realm", "de": "Spielserver (Realm)", "wo": ["name="]},
+        {"k": "6cd3c983462b", "en": "Choose the online play..", "de": "Wähle den Online-Server (Realm) für „Geschlossenes Internet“ und „Offenes Internet“: eine Seite in diesem Mod-Fenster. Die Liste steht in mods/gear_realms.json.", "wo": ["description="]}
+      ]
+    },
+    "ui/page.rml": {
+      "sha256": ["a1b4be2e3632067350df6098637d98165b4845d062c7786ce2651bb8acb96325"],
+      "texte": [
+        {"k": "3942d2f54421", "en": "Online play server (Cl..", "de": "Online-Server (Geschlossenes / Offenes Internet)", "wo": ["rml:p"]},
+        {"k": "c3d3f934edaa", "en": "Choose the server for ..", "de": "Wähle den Server für die nächste Internet-Verbindung", "wo": ["rml:button@title"]},
+        {"k": "56ff56b59478", "en": "Host: {{ host }}", "de": "Adresse: {{ host }}", "wo": ["rml:p"]}
+      ]
+    }
+  }
+}
