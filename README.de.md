@@ -18,7 +18,7 @@ Das hier ist eine sehr frühe Fassung. Mach dir bitte vorher eine Kopie von dein
 
 Willst du nichts installieren, nimm die ZIP-Datei, entpack den ganzen Ordner (nicht nach „Programme“) und starte `Ancaria-Zentrale.exe`.
 
-Du brauchst Sacred Gold 2.28 und Windows 11 oder ein aktuelles Windows 10 (64 Bit). Getestet ist bisher nur die deutsche GOG-Fassung unter Windows 11.
+Du brauchst Sacred Gold 2.28 und Windows 11 oder ein aktuelles Windows 10 (64 Bit). Getestet ist bisher nur die GOG-Fassung mit Deutsch-Patch unter Windows 11.
 
 Gibt es eine neue Fassung, sagt dir das Buch auf der ersten Seite Bescheid und kann sich selbst erneuern.
 

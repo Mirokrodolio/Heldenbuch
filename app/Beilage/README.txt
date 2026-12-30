@@ -11,7 +11,7 @@ START (if you used the installer, begin with 3)
    your own Sacred. If it does not find your game, it asks for the folder.
 
 YOU NEED
-- your own Sacred Gold 2.28 (tested with the German GOG version only)
+- your own Sacred Gold 2.28 (tested with GOG plus the German patch only)
 - Windows 11 or an up-to-date Windows 10, 64 bit (tested on Windows 11 only)
 
 GOOD TO KNOW
@@ -62,7 +62,7 @@ STARTEN (mit dem Installer geht es gleich bei 3 los)
    eigenen Sacred. Findet es dein Spiel nicht, fragt es nach dem Ordner.
 
 DU BRAUCHST
-- dein eigenes Sacred Gold 2.28 (getestet nur mit der deutschen GOG-Fassung)
+- dein eigenes Sacred Gold 2.28 (getestet nur mit GOG und Deutsch-Patch)
 - Windows 11 oder ein aktuelles Windows 10, 64 Bit (getestet nur mit 11)
 
 GUT ZU WISSEN
