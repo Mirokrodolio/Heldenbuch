@@ -126,6 +126,8 @@ namespace Ancaria.Kern.Startzentrale
                 m.Automatik = t.Ja("automation") == true;
                 m.Braucht = t.Texte("requires");
                 m.VertraegtNicht = t.Texte("incompatible");
+                if (Reborn.Streit.Contains(m.Id) && !m.VertraegtNicht.Contains(Reborn.Id))
+                    m.VertraegtNicht.Add(Reborn.Id);
                 if (t.Felder.TryGetValue("priority", out var v) && v is double d)
                     m.Vorrang = d;
                 if (t.Felder.TryGetValue("settings", out var s) && s is LuaTafel st)

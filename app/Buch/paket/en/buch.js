@@ -836,6 +836,23 @@ const EIGENSTAENDE = {
     'This mod has its own saves. While it is on, the game shows only those, and they are not listed here in the book. They are still backed up.',
   buch: 'While it is on, you only see its own saves. Your others come back as soon as it is off.',
 };
+const holbar = q => {
+  if (!q) return '';
+  if (!Z.holbar) {
+    Z.holbar = [];
+    ruf('holen')
+      .then(w => {
+        Z.holbar = w.liste.filter(m => !m.da);
+        const l = $('#modliste');
+        if (l && Z.msuch) l.innerHTML = modliste();
+      })
+      .catch(() => {});
+  }
+  const l = Z.holbar.filter(m => (m.n + ' ' + m.k + ' ' + m.i).toLowerCase().includes(q));
+  return l.length
+    ? `<li class="nochnicht"><h3>Not installed yet</h3></li>${l.map(m => `<li class="modz" data-tu="holzeig:${m.i}" tabindex="0"><img src="mods/${m.i}.webp" data-mod="${esc(m.i)}" alt="" loading="lazy"><div><h3>${esc(m.n)}${m.wer ? ` <small>${esc(m.wer)}</small>` : ''}</h3><p>${esc(m.k)}</p></div><button class="stempel klein" data-tu="holzeig:${m.i}">View</button></li>`).join('')}`
+    : '';
+};
 const modliste = () => {
   const q = Z.msuch.trim().toLowerCase(),
     l = LAGE.mods.filter(
@@ -849,7 +866,7 @@ const modliste = () => {
         m =>
           `<li class="modz ${m.an ? '' : 'aus'}" data-tu="mod:${m.i}" tabindex="0" aria-selected="${m.i === Z.mod}"><img src="mods/${m.i}.webp" data-mod="${esc(m.i)}" alt="" loading="lazy"><div><h3>${esc(m.n)}${m.wer ? ` <small>${esc(m.wer)}</small>` : ''}</h3><p>${esc(m.t)}</p></div>${m.kaputt ? '<span class="leise">Error</span>' : m.fest ? '<span class="leise">Always on</span>' : m.an && m.fehlt.length ? '<span style="color:var(--siegel)">Not running</span>' : schalter('schalte:' + m.i, m.an, m.n)}</li>`,
       )
-      .join('') || '<li class="nix leise">No mod found.</li>'
+      .join('') + holbar(q) || '<li class="nix leise">No mod found. There are more under “Get new mods”.</li>'
   );
 };
 const modstaende = s => s.modstaende.map(m => (m.z === 1 ? `one save of ${m.n}` : `${m.z} saves of ${m.n}`)).join(', ');
@@ -1135,6 +1152,7 @@ async function lageNeu(j) {
   LAGE = j || (await ruf('lage'));
   const neueart = art && LAGE.spielart && LAGE.spielart.id !== art;
   LAGE.neueMods = nm;
+  Z.holbar = null;
   LAGE.mods = LAGE.mods || [];
   LAGE.staende = LAGE.staende || [];
   LAGE.weisen = LAGE.weisen || [];
@@ -1144,6 +1162,7 @@ async function lageNeu(j) {
   if (neueart) await Spielarten.gewechselt();
 }
 function ereignis(m) {
+  if (m.bleibt) Z.startsatz = m.text;
   if (m.ereignis === 'start' || m.ereignis === 'hinweis') sag(m.text, m.ereignis === 'hinweis');
   if (m.ereignis === 'kapitel') TU.k(m.k);
   if (m.ereignis === 'zu') FORM.schliessen(m);
@@ -1473,8 +1492,11 @@ const TU = {
       ))
     )
       return;
+    const exe = await welches();
+    if (exe === null) return;
+    Z.startsatz = '';
     await arbeite(sichert() ? 'Backing up your saves, Sacred is starting …' : 'Sacred is starting …', async () => {
-      const da = await starten({ weise: Z.weise, stand: direkt ? s.nr : -1 });
+      const da = await starten({ weise: Z.weise, stand: direkt ? s.nr : -1, exe });
       if (!da) return;
       neuMods(da);
       LAGE.laeuft = true;
@@ -1484,7 +1506,13 @@ const TU = {
       reiter();
       links();
       rechts();
-      sag(direkt ? 'Sacred is starting. You will be in the world in a moment.' : 'Sacred is starting. Have fun!');
+      sag(
+        direkt
+          ? 'Sacred is starting. You will be in the world in a moment.'
+          : exe
+            ? `ReBorn HD is starting. ${Z.startsatz || 'Have fun!'}`
+            : 'Sacred is starting. Have fun!',
+      );
     });
   },
   mod: v => {
@@ -1492,6 +1520,7 @@ const TU = {
     links();
     rechts();
   },
+  holzeig: v => TU.wz('mods', 'entdecken', v),
   schalte: async v => {
     const an = !M(v).an;
     Z.mod = v;

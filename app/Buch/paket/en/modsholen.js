@@ -114,8 +114,13 @@
   };
   const abs = (n, l) => (l && l.length ? `<h3>${n}</h3><p>${l.map(esc).join(', ')}</p>` : '');
   W.mods = {
-    auf: async was => {
+    auf: async (was, id) => {
       if (was) reiter = was;
+      if (id) {
+        wahlId = id;
+        such = '';
+        grp = 'alle';
+      }
       nimm(await ruf('holen'));
       if (!c.geladen && !c.warum) {
         const w = await gang('holensuchen');

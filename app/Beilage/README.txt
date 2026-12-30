@@ -1,4 +1,4 @@
-HELDENBUCH 0.1.1  -  a launcher for Sacred Gold (very early version)
+HELDENBUCH 0.1.2  -  a launcher for Sacred Gold (very early version)
 ====================================================================
 (Deutsch steht weiter unten.)
 

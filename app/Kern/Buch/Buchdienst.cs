@@ -408,6 +408,7 @@ namespace Ancaria.Kern.Buch
             if (!Spiel.Ordner(Spielordner))
                 return Ohnespiel();
             var o = O;
+            Rebornweg(o);
             Artabgleich(o);
             var i = Spiel.Info(o);
             var g = Gemerkt.Lesen();
@@ -479,6 +480,8 @@ namespace Ancaria.Kern.Buch
                 Einst1(),
                 "zurueckoffen",
                 Zurueckoffen(o),
+                "eigenreborn",
+                Rebornstart.Da(o),
                 "buchneu",
                 buchneu?.Version
             );
@@ -941,7 +944,7 @@ namespace Ancaria.Kern.Buch
                 .ToArray();
         }
 
-        void Begleiten(string o, int pid, int nr, string name, bool nochmal, DateTime logvorher)
+        void Begleiten(string o, int pid, int nr, string name, bool nochmal, DateTime logvorher, string exe = "sacred.exe")
         {
             string f = null;
             var log = Path.Combine(o, "SacredBild.log");
@@ -1032,6 +1035,7 @@ namespace Ancaria.Kern.Buch
                             )
                         )
                     );
+                    startet = true;
                     try
                     {
                         Spiel.Beenden(pid, 5000);
@@ -1043,21 +1047,55 @@ namespace Ancaria.Kern.Buch
                         if (nr >= 0)
                             Direktstart.Zettel(o, nr);
                         var vorher = File.GetLastWriteTimeUtc(log);
-                        var p = Spiel.Starten(o, nr >= 0 || Gemerkt.Lesen().Ja("film", false) ? "-nomovie" : "");
+                        var p = Spiel.Starten(o, nr >= 0 || Gemerkt.Lesen().Ja("film", false) ? "-nomovie" : "", exe);
                         int neu = p.Id;
+                        startet = false;
                         Ancaria.Kern.Rettung.Rueckblick.Gestartet(o, name, p);
-                        Begleiten(o, neu, nr, name, false, vorher);
+                        Begleiten(o, neu, nr, name, false, vorher, exe);
                         return;
                     }
                     catch (HinweisFehler e)
                     {
+                        startet = false;
                         Nachricht(T1("ereignis", "hinweis", "text", e.Message));
                     }
                 }
             }
             while (Spiel.Laeuft(o))
                 Thread.Sleep(1500);
+            Rebornweg(o);
             Nachricht(T1("ereignis", "zurueck"));
+        }
+
+        void Rebornweg(string o)
+        {
+            if (startet)
+                return;
+            try
+            {
+                Rebornstart.Zurueck(o);
+            }
+            catch (Exception e) when (e is HinweisFehler || e is IOException || e is UnauthorizedAccessException) { }
+        }
+
+        volatile bool startet;
+
+        void Rebornhin(string o, bool mods)
+        {
+            var l = Rebornstart.Vorbereiten(o, mods);
+            if (l.Count > 0)
+                Nachricht(
+                    T1(
+                        "ereignis",
+                        "start",
+                        "bleibt",
+                        true,
+                        "text",
+                        T.X("Für ReBorn HD aus: ", "Off for ReBorn HD: ")
+                            + string.Join(", ", l)
+                            + T.X(". Danach ist alles wieder an.", ". Everything is on again afterwards.")
+                    )
+                );
         }
 
         public static string SchwarzText = "presenting failed";
@@ -1091,8 +1129,37 @@ namespace Ancaria.Kern.Buch
 
         object Start(Dictionary<string, object> d)
         {
+            try
+            {
+                return Start1(d);
+            }
+            finally
+            {
+                startet = false;
+            }
+        }
+
+        object Start1(Dictionary<string, object> d)
+        {
             var o = O;
             Spiel.MussAusSein(o);
+            Rebornweg(o);
+            startet = true;
+            bool reborn = S(d, "exe") == "reborn";
+            if (reborn && !Rebornstart.Da(o))
+                throw new HinweisFehler(
+                    T.X(
+                        "Die SacredReborn.exe liegt nicht mehr in deinem Spielordner.",
+                        "SacredReborn.exe is no longer in your game folder."
+                    )
+                );
+            if (reborn && Umschalter.Lesen(o).Aktiv == Bildart.SacraAncaria)
+                throw new HinweisFehler(
+                    T.X(
+                        "Das eigenständige ReBorn HD startet das Buch nur mit SacredBild oder der alten Grafik. Stell sie zuerst unter Grafik um.",
+                        "The book starts the standalone ReBorn HD only with SacredBild or the old graphics. Change it under Graphics first."
+                    )
+                );
             if (!Geschuetzt())
                 try
                 {
@@ -1134,6 +1201,8 @@ namespace Ancaria.Kern.Buch
                     Ancaria.Kern.Rettung.Eingriff.Ausschalten(o, L(d, "aus").Select(x => x.ToString()));
                 if (w != null)
                     Spielweisen.Umstellen(g, w, o, da);
+                if (reborn)
+                    Rebornhin(o, true);
 
                 if (id != "fest-ohne-mods" && !L(d, "aus").Any(x => x.ToString() == Bote))
                     Verbinden(o);
@@ -1149,7 +1218,11 @@ namespace Ancaria.Kern.Buch
                     Direktstart.Zettel(o, nr);
             }
             else
+            {
+                if (reborn)
+                    Rebornhin(o, false);
                 Artbereit(o);
+            }
             var stuecke = StueckeAbgleichen(o, g.Ja("sichern", true), B(d, "ohnesichern"));
             if (stuecke != null)
                 Nachricht(T1("ereignis", "start", "text", stuecke));
@@ -1167,13 +1240,16 @@ namespace Ancaria.Kern.Buch
                     )
                 );
             var logvorher = File.GetLastWriteTimeUtc(Path.Combine(o, "SacredBild.log"));
-            var p = Spiel.Starten(o, film);
+            var p = Spiel.Starten(o, film, reborn ? Reborn.Eigenexe : "sacred.exe");
             int pid = p.Id;
             laufart = null;
             Laufart(true);
             Ancaria.Kern.Rettung.Rueckblick.Gestartet(o, w?.Name ?? "", p);
             Startwache(pid);
-            new Thread(() => Begleiten(o, pid, nr, w?.Name ?? "", true, logvorher)) { IsBackground = true }.Start();
+            new Thread(() => Begleiten(o, pid, nr, w?.Name ?? "", true, logvorher, reborn ? Reborn.Eigenexe : "sacred.exe"))
+            {
+                IsBackground = true,
+            }.Start();
             return ModListe1();
         }
     }
@@ -1235,6 +1311,10 @@ namespace Ancaria.Kern.Buch
                 Stoeren(N("--stoerung"), aus);
             if (N("--schirme") != null)
                 Startklar.SchirmeFuerTest = int.Parse(N("--schirme"));
+            if (N("--schirm") != null)
+                Rebornstart.SchirmFuerTest = N("--schirm").Split('x').Select(int.Parse).ToArray();
+            if (N("--startzusatz") != null)
+                Spiel.StartZusatz = N("--startzusatz");
             if (N("--testnetz") != null)
                 Quellen.Holer.Testserver = N("--testnetz");
             if (N("--programm") != null)

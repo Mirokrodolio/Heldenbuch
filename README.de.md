@@ -28,6 +28,7 @@ Gibt es eine neue Fassung, sagt dir das Buch auf der ersten Seite Bescheid und k
 
 - **Mods:** holen, ein- und ausschalten, erneuern. Das Buch sagt dir, wenn sich zwei Mods streiten. 16 kleine Mods sind dabei, zum Beispiel eine Arena, ein Paket mit Quest-Reparaturen, ein Zufallsmodus und eine kurze neue Questreihe.
 - **Grafik:** SacredBild, Sacra Ancaria oder das Original. Du kannst jederzeit wechseln.
+- **Sacred ReBorn HD:** als Mod holen oder dein eigenständiges ReBorn aus demselben Ordner starten. Das Buch fragt, was du spielen willst.
 - **Helden und Spielstände:** deinen Helden in 3D ansehen, ganze Sets anziehen, Werte, Quests und Portale ändern. Bevor das Buch einen Spielstand ändert, sichert es ihn.
 - **Eigene Mods:** Quests, Händler, Bosse oder Waffen bauen, ohne zu programmieren, und als Text an Freunde schicken.
 - **Armalion:** der Vorgänger von Sacred, mit einem Klick eingerichtet. Mehr dazu unten.

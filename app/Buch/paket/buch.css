@@ -2044,6 +2044,15 @@ body.wz #tafel {
   color: var(--tinte2);
   margin-left: 0.3rem;
 }
+.liste .nochnicht {
+  display: block;
+  border: 0;
+  padding: 1rem 0 0.2rem;
+}
+.nochnicht h3 {
+  font-size: 1.3rem;
+  color: var(--siegel);
+}
 .punkte .bereich {
   display: block;
   border: 0;

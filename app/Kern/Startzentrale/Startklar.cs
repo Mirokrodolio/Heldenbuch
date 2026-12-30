@@ -26,6 +26,7 @@ namespace Ancaria.Kern.Startzentrale
         public string Wohin { get; set; }
         public bool Geholt { get; set; }
         public bool Vorspann { get; set; }
+        public Rebornzettel Reborn { get; set; }
 
         sealed class Blatt
         {

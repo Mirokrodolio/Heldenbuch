@@ -28,6 +28,7 @@ When there is a new version, the book tells you on the first page and can update
 
 - **Mods:** get them, switch them on and off, update them. The book tells you when two mods clash. 16 small mods are included, for example an arena, a pack of quest fixes, a randomizer and a short new quest line.
 - **Graphics:** SacredBild, Sacra Ancaria or the original look. You can switch any time.
+- **Sacred ReBorn HD:** get it as a mod, or start your standalone ReBorn from the same folder. The book asks which game you want to play.
 - **Heroes and saves:** see your hero in 3D, put on whole sets, change stats, quests and portals. The book makes a backup before it changes a save.
 - **Your own mods:** build quests, merchants, bosses or weapons without writing code, and send them to friends as a text.
 - **Armalion:** the predecessor of Sacred, set up with one click. See below.

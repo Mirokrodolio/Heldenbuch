@@ -159,7 +159,9 @@ const Startklar = (() => {
         const gut = await richten('spielen');
         if (gut === null) return;
         if (!gut) return zeigen();
-        const da = await starten({ weise: Z.weise, stand: -1, gerichtet: true });
+        const exe = await welches();
+        if (exe === null) return;
+        const da = await starten({ weise: Z.weise, stand: -1, gerichtet: true, exe });
         if (!da) return;
         neuMods(da);
         LAGE.laeuft = true;

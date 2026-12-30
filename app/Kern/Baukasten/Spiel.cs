@@ -95,7 +95,7 @@ namespace Ancaria.Kern.Baukasten
 
         public static bool Laeuft(string spiel)
         {
-            foreach (var n in new[] { "sacred", Startzentrale.Spiel.Kopie })
+            foreach (var n in new[] { "sacred", Startzentrale.Spiel.Kopie, "SacredReborn" })
             foreach (var p in Process.GetProcessesByName(n))
                 using (p)
                     try

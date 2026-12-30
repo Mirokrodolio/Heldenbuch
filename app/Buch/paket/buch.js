@@ -841,6 +841,29 @@ const EIGENSTAENDE = {
     'Dieser Mod hat eigene Spielstände. Solange er an ist, siehst du im Spiel nur diese, und hier im Buch stehen sie nicht. Gesichert werden sie trotzdem.',
   buch: 'Solange er an ist, siehst du nur seine Spielstände. Deine anderen kommen wieder, sobald er aus ist.',
 };
+const holbar = q => {
+  if (!q) return '';
+  if (!Z.holbar) {
+    Z.holbar = [];
+    ruf('holen')
+      .then(w => {
+        Z.holbar = w.liste.filter(m => !m.da);
+        const l = $('#modliste');
+        if (l && Z.msuch) l.innerHTML = modliste();
+      })
+      .catch(() => {});
+  }
+  const l = Z.holbar.filter(m => (m.n + ' ' + m.k + ' ' + m.i).toLowerCase().includes(q));
+  return l.length
+    ? `<li class="nochnicht"><h3>Noch nicht eingebaut</h3></li>` +
+        l
+          .map(
+            m =>
+              `<li class="modz" data-tu="holzeig:${m.i}" tabindex="0"><img src="mods/${m.i}.webp" data-mod="${esc(m.i)}" alt="" loading="lazy"><div><h3>${esc(m.n)}${m.wer ? ` <small>${esc(m.wer)}</small>` : ''}</h3><p>${esc(m.k)}</p></div><button class="stempel klein" data-tu="holzeig:${m.i}">Ansehen</button></li>`,
+          )
+          .join('')
+    : '';
+};
 const modliste = () => {
   const q = Z.msuch.trim().toLowerCase(),
     l = LAGE.mods.filter(
@@ -854,7 +877,7 @@ const modliste = () => {
         m =>
           `<li class="modz ${m.an ? '' : 'aus'}" data-tu="mod:${m.i}" tabindex="0" aria-selected="${m.i === Z.mod}"><img src="mods/${m.i}.webp" data-mod="${esc(m.i)}" alt="" loading="lazy"><div><h3>${esc(m.n)}${m.wer ? ` <small>${esc(m.wer)}</small>` : ''}</h3><p>${esc(m.t)}</p></div>${m.kaputt ? '<span class="leise">Fehler</span>' : m.fest ? '<span class="leise">Immer dabei</span>' : m.an && m.fehlt.length ? '<span style="color:var(--siegel)">Läuft nicht</span>' : schalter('schalte:' + m.i, m.an, m.n)}</li>`,
       )
-      .join('') || '<li class="nix leise">Kein Mod gefunden.</li>'
+      .join('') + holbar(q) || '<li class="nix leise">Kein Mod gefunden. Mehr gibt es unter „Neue Mods holen“.</li>'
   );
 };
 const modstaende = s =>
@@ -1145,6 +1168,7 @@ async function lageNeu(j) {
   LAGE = j || (await ruf('lage'));
   const neueart = art && LAGE.spielart && LAGE.spielart.id !== art;
   LAGE.neueMods = nm;
+  Z.holbar = null;
   LAGE.mods = LAGE.mods || [];
   LAGE.staende = LAGE.staende || [];
   LAGE.weisen = LAGE.weisen || [];
@@ -1154,6 +1178,7 @@ async function lageNeu(j) {
   if (neueart) await Spielarten.gewechselt();
 }
 function ereignis(m) {
+  if (m.bleibt) Z.startsatz = m.text;
   if (m.ereignis === 'start' || m.ereignis === 'hinweis') sag(m.text, m.ereignis === 'hinweis');
   if (m.ereignis === 'kapitel') TU.k(m.k);
   if (m.ereignis === 'zu') FORM.schliessen(m);
@@ -1484,8 +1509,11 @@ const TU = {
       ))
     )
       return;
+    const exe = await welches();
+    if (exe === null) return;
+    Z.startsatz = '';
     await arbeite(sichert() ? 'Spielstände werden gesichert, Sacred startet …' : 'Sacred startet …', async () => {
-      const da = await starten({ weise: Z.weise, stand: direkt ? s.nr : -1 });
+      const da = await starten({ weise: Z.weise, stand: direkt ? s.nr : -1, exe });
       if (!da) return;
       neuMods(da);
       LAGE.laeuft = true;
@@ -1495,7 +1523,13 @@ const TU = {
       reiter();
       links();
       rechts();
-      sag(direkt ? 'Sacred startet. Du landest gleich in der Welt.' : 'Sacred startet. Viel Spaß!');
+      sag(
+        direkt
+          ? 'Sacred startet. Du landest gleich in der Welt.'
+          : exe
+            ? `ReBorn HD startet. ${Z.startsatz || 'Viel Spaß!'}`
+            : 'Sacred startet. Viel Spaß!',
+      );
     });
   },
   mod: v => {
@@ -1503,6 +1537,7 @@ const TU = {
     links();
     rechts();
   },
+  holzeig: v => TU.wz('mods', 'entdecken', v),
   schalte: async v => {
     const an = !M(v).an;
     Z.mod = v;

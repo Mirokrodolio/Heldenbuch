@@ -84,6 +84,20 @@ async function gang(tu, d) {
   if (s.fehler) throw new Error(s.fehler);
   return s.fehler === '' ? undefined : s.wert;
 }
+async function welches() {
+  if (!LAGE.eigenreborn || (M('reborn') || {}).an) return '';
+  const a = await wahl({
+    titel: 'What do you want to play?',
+    text: 'The standalone Sacred ReBorn HD is in your game folder too.',
+    liste: [
+      ['Sacred Gold', 'The game as you know it.'],
+      ['Sacred ReBorn HD', 'With its own exe.'],
+    ],
+    unten: `Both use the same saves.${sichert() ? ' I back them up first.' : ''}`,
+    knoepfe: ['Cancel'],
+  });
+  return a.knopf ? (a.knopf === 2 ? 'reborn' : '') : null;
+}
 async function starten(d) {
   if (!(await Halbzurueck.fragen())) return null;
   let r = await ruf('start', d);

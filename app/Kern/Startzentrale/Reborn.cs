@@ -12,6 +12,8 @@ namespace Ancaria.Kern.Startzentrale
             Textdatei = "reborn-texte.lua",
             Eigenexe = "SacredReborn.exe";
 
+        internal static readonly string[] Streit = { "ancaria-bugfix", "ancaria-questreihe", "ancaria-armalion" };
+
         static string Ort(string spiel)
         {
             var o = Path.Combine(spiel, "mods", Id);
@@ -94,8 +96,8 @@ namespace Ancaria.Kern.Startzentrale
             if (File.Exists(Path.Combine(spiel, Eigenexe)))
                 l.Add(
                     T.X(
-                        "Dein eigenständiges ReBorn mit eigener EXE bleibt, wie es ist.",
-                        "Your standalone ReBorn with its own exe stays as it is."
+                        "Dein eigenständiges ReBorn mit eigener EXE startest du über „Sacred spielen“, solange dieser Mod aus ist.",
+                        "You start your standalone ReBorn with its own exe through “Play Sacred” while this mod is off."
                     )
                 );
             if (sprache == "de" && Luecke(spiel))

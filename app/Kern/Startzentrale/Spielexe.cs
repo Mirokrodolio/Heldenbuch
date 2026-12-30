@@ -131,6 +131,28 @@ namespace Ancaria.Kern.Startzentrale
             }
         }
 
+        public static void Eintragen(string spiel, string name, string wert)
+        {
+            var t = E.GetString(Dateien.Lesen(Pfad(spiel)));
+            var z = Zeile(name);
+            if (wert != null && z.IsMatch(t))
+            {
+                Setzen(spiel, name, wert);
+                return;
+            }
+            if (wert == null && !z.IsMatch(t))
+                return;
+            var neu =
+                wert == null
+                    ? new Regex(z + @"\n?").Replace(t, "", 1)
+                    : t + (t.Length == 0 || t.EndsWith("\n") ? "" : "\r\n") + name + " : " + wert + "\r\n";
+            var p = Pfad(spiel);
+            bool fest = (File.GetAttributes(p) & FileAttributes.ReadOnly) != 0;
+            Dateien.Schreiben(p, E.GetBytes(neu));
+            if (fest)
+                File.SetAttributes(p, File.GetAttributes(p) | FileAttributes.ReadOnly);
+        }
+
         public static bool Setzen(string spiel, string name, string wert)
         {
             var t = E.GetString(Dateien.Lesen(Pfad(spiel)));

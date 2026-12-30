@@ -88,7 +88,7 @@ namespace Ancaria.Kern.Startzentrale
                 try
                 {
                     using (var p = Process.GetProcessById(id))
-                        if (new[] { "sacred", Kopie }.Contains(p.ProcessName, StringComparer.OrdinalIgnoreCase))
+                        if (new[] { "sacred", Kopie, "SacredReborn" }.Contains(p.ProcessName, StringComparer.OrdinalIgnoreCase))
                         {
                             try
                             {
@@ -471,7 +471,7 @@ namespace Ancaria.Kern.Startzentrale
         public static Process Prozess(string ordner)
         {
             ordner = Dateien.Normal(ordner);
-            foreach (var p in Process.GetProcessesByName("sacred"))
+            foreach (var p in new[] { "sacred", "SacredReborn" }.SelectMany(Process.GetProcessesByName))
             {
                 var pf = ProzessPfad(p.Id);
                 if (!string.IsNullOrEmpty(pf) && Dateien.Gleich(Path.GetDirectoryName(pf), ordner))
@@ -495,7 +495,7 @@ namespace Ancaria.Kern.Startzentrale
         [DllImport("user32.dll")]
         static extern bool AllowSetForegroundWindow(int pid);
 
-        public static Process Starten(string ordner, string zusatz = "")
+        public static Process Starten(string ordner, string zusatz = "", string exe = "sacred.exe")
         {
             if (!Ordner(ordner))
                 throw new HinweisFehler(T.X("In diesem Ordner liegt keine sacred.exe.", "There is no sacred.exe in this folder."));
@@ -506,7 +506,7 @@ namespace Ancaria.Kern.Startzentrale
                     Grafikwahl.Modlader.Abgleichen(ordner);
                     AllowSetForegroundWindow(-1);
                     var p = Process.Start(
-                        new ProcessStartInfo(Path.Combine(ordner, "sacred.exe"))
+                        new ProcessStartInfo(Path.Combine(ordner, exe))
                         {
                             WorkingDirectory = ordner,
                             UseShellExecute = true,
