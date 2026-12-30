@@ -351,6 +351,10 @@ namespace Ancaria.Kern.Startzentrale
             return i;
         }
 
+        public static bool LaedtMods(string o) =>
+            DllVersion(o, "SacredGear.dll", "Sacred Gear") != null
+            && (DllVersion(o, "ddraw.dll", "SacredBild") != null || Grafikwahl.Modlader.Frei(o));
+
         static string DllVersion(string o, string datei, string produkt)
         {
             var p = Path.Combine(o, datei);

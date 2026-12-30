@@ -139,9 +139,7 @@ namespace Ancaria.Kern.Buch
             DateTime seit;
             using (var p = Process.GetCurrentProcess())
                 seit = p.StartTime;
-            foreach (
-                var d in new[] { o }.Concat(Spielart.Vorhandene(o).Select(x => Path.Combine(o, Spielart.Rel(x)))).Where(Directory.Exists)
-            )
+            foreach (var d in new[] { o }.Concat(Spielart.Alle(o).Select(x => Path.Combine(o, Spielart.Rel(x)))).Where(Directory.Exists))
             foreach (var f in Directory.GetFiles(d, "*" + Dateien.Neu).Where(f => File.GetLastWriteTime(f) < seit))
                 try
                 {

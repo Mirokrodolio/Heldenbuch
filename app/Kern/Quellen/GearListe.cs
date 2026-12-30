@@ -11,7 +11,8 @@ namespace Ancaria.Kern.Quellen
     public sealed class GearListe : IQuelle
     {
         public const string Bild = "https://raw.githubusercontent.com/kirides/sacred-bild/main/mod-index.json",
-            Mods = "https://raw.githubusercontent.com/kirides/sacred-gear-mods/main/mod-index.json";
+            Mods = "https://raw.githubusercontent.com/kirides/sacred-gear-mods/main/mod-index.json",
+            Reborn = "https://raw.githubusercontent.com/kirides/sacred-gear-reborn-decomp/HEAD/mod-index.json";
         public string Id => "gear-liste";
         public int Reihenfolge => 10;
         const long Groesse = 4 << 20;

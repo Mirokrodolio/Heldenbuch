@@ -178,7 +178,7 @@ namespace Ancaria.Zentrale.Seiten
                         await e;
                     }
                 });
-                Fehler = k.Quellen.Select(q => q.Fehler).FirstOrDefault(f => f != null)
+                Fehler = k.Quellen.Where(q => !q.Neben).Select(q => q.Fehler).FirstOrDefault(f => f != null)
                     ?? (gut ? null : T.X("Die Suche hat zu lange gedauert.", "The search took too long."));
             }
             finally

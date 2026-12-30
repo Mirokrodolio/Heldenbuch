@@ -571,7 +571,7 @@ namespace Ancaria.Kern.Buch
                 }
                 catch (Exception x) when (Normal(x) || x is OperationCanceledException) { }
                 g.Halt.Token.ThrowIfCancellationRequested();
-                netzwarum = k.Quellen.Select(q => q.Fehler).FirstOrDefault(f => f != null)
+                netzwarum = k.Quellen.Where(q => !q.Neben).Select(q => q.Fehler).FirstOrDefault(f => f != null)
                     ?? (gut ? null : T.X("Die Suche hat zu lange gedauert.", "The search took too long."));
                 if (gut)
                     gesucht = true;

@@ -430,13 +430,18 @@ namespace Ancaria.Kern.Startzentrale
             if (!File.Exists(Path.Combine(b, "mod.lua")))
                 return !noetig;
             var zettel = Path.Combine(b, "overlay.txt");
-            var soll = Zettelkopf + "\r\nsaves = " + a + "\r\n";
+            var texte = Reborn.Textregel(spiel, b);
+            var soll =
+                Zettelkopf
+                + (noetig ? "\r\nsaves = " + a : "")
+                + (texte == null ? "" : "\r\n# Texte von ReBorn HD fuer eine Fassung, die ihre Sprache unter scripts\\us hat\r\n" + texte)
+                + "\r\n";
             if (noetig)
             {
-                Directory.CreateDirectory(Spielart.Ordner(spiel));
+                Directory.CreateDirectory(Spielart.Grund(spiel));
                 var v = Path.Combine(b, a);
                 var z = Verknuepfung.Ziel(v);
-                if (z == null || !Dateien.Gleich(z, Spielart.Ordner(spiel)))
+                if (z == null || !Dateien.Gleich(z, Spielart.Grund(spiel)))
                 {
                     if (Directory.Exists(v))
                     {
@@ -451,13 +456,16 @@ namespace Ancaria.Kern.Startzentrale
                     }
                     try
                     {
-                        Verknuepfung.Anlegen(v, Spielart.Ordner(spiel));
+                        Verknuepfung.Anlegen(v, Spielart.Grund(spiel));
                     }
                     catch (IOException e)
                     {
                         throw KeinVerweis(e);
                     }
                 }
+            }
+            if (noetig || texte != null)
+            {
                 if (!File.Exists(zettel) || Dateien.TextLesen(zettel) != soll)
                     Dateien.Schreiben(zettel, soll);
             }
@@ -475,7 +483,7 @@ namespace Ancaria.Kern.Startzentrale
                 return true;
             var b = Path.Combine(spiel, "mods", Bote);
             var z = Verknuepfung.Ziel(Path.Combine(b, a));
-            return z != null && Dateien.Gleich(z, Spielart.Ordner(spiel)) && File.Exists(Path.Combine(b, "overlay.txt"));
+            return z != null && Dateien.Gleich(z, Spielart.Grund(spiel)) && File.Exists(Path.Combine(b, "overlay.txt"));
         }
 
         public static void Loslassen(string spiel)

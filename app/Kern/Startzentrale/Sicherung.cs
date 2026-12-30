@@ -49,6 +49,7 @@ namespace Ancaria.Kern.Startzentrale
         [System.Web.Script.Serialization.ScriptIgnore]
         public Dictionary<string, int> Modstaende =>
             Dateien
+                .Where(d => !Staende.Any(s => s.Schluessel.Equals(d.Pfad, StringComparison.OrdinalIgnoreCase)))
                 .Select(d => Modstand.Match(d.Pfad))
                 .Where(m => m.Success)
                 .GroupBy(m => m.Groups[1].Value)
@@ -477,7 +478,7 @@ namespace Ancaria.Kern.Startzentrale
 
         static void Reste(string spiel)
         {
-            var o = Spielart.Vorhandene(spiel).Select(a => Path.Combine(spiel, Spielart.Rel(a))).ToList();
+            var o = Spielart.Alle(spiel).Select(a => Path.Combine(spiel, Spielart.Rel(a))).ToList();
             var alle = Path.Combine(spiel, "mods");
             o.Add(alle);
             try
@@ -530,7 +531,23 @@ namespace Ancaria.Kern.Startzentrale
                 foreach (var x in pfade)
                 {
                     var z = Ziel(spiel, x);
-                    if (!Directory.Exists(Path.GetDirectoryName(z)) && Spielart.ArtVon(x) != Spielart.Alt)
+                    var art = Spielart.ArtVon(x);
+                    if (Spielart.VomMod(art))
+                    {
+                        if (!File.Exists(Path.Combine(spiel, art.Replace('/', '\\'), "mod.lua")))
+                            throw new HinweisFehler(
+                                T.X(
+                                    "Diese Spielstände gehören zu einem Mod, der nicht mehr da ist: ",
+                                    "These saves belong to a mod that is no longer there: "
+                                )
+                                    + Spielart.Modname(art)
+                                    + T.X(
+                                        ". Hol ihn erst wieder, dann kannst du sie zurückholen.",
+                                        ". Get it again first, then you can restore them."
+                                    )
+                            );
+                    }
+                    else if (!Directory.Exists(Path.GetDirectoryName(z)) && Spielart.ArtVon(x) != Spielart.Alt)
                         throw new HinweisFehler(
                             T.X(
                                 "Diese Spielstände gehören zu Sacra Ancaria mit neuen Tieren. Bau es erst wieder ein, dann kannst du sie zurückholen.",

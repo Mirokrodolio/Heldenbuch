@@ -186,7 +186,10 @@ namespace Ancaria.Kern.Rettung
             Directory.CreateDirectory(Path.Combine(Ordner, "save"));
             long summe = 0;
             var o = Spielart.Ordner(Spiel);
-            var zo = Path.Combine(Ordner, Spielart.Rel(Spielart.Haupt(Spiel, Spielart.Aktiv(Spiel))));
+            var ma = Spielart.Modart(Spiel);
+            if (ma != null && !da.Any(m => mods.Contains(m.Id) && m.Ordner.Equals(ma.Substring(5), StringComparison.OrdinalIgnoreCase)))
+                ma = null;
+            var zo = Path.Combine(Ordner, Spielart.Rel(ma ?? Spielart.Haupt(Spiel, Spielart.Aktiv(Spiel))));
             Directory.CreateDirectory(zo);
             if (Spielart.Offen(o))
                 foreach (
@@ -282,7 +285,10 @@ namespace Ancaria.Kern.Rettung
 
         static void ModHinein(string von, string nach)
         {
-            foreach (var d in Dateien.Alle(von))
+            var staende = Startzentrale.ModInfo.SpeicherVon(von)?.Replace('\\', '/') + "/";
+            foreach (
+                var d in Dateien.Alle(von).Where(d => staende == "/" || !d.Key.StartsWith(staende, StringComparison.OrdinalIgnoreCase))
+            )
             {
                 var z = Path.Combine(nach, d.Key.Replace('/', '\\'));
                 Directory.CreateDirectory(Path.GetDirectoryName(z));

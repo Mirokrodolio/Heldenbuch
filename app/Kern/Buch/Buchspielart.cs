@@ -178,6 +178,36 @@ namespace Ancaria.Kern.Buch
             var satz = artsatz;
             artsatz = null;
             var leer = Artleer(o);
+            if (Spielart.Modart(o) is string ma)
+                return T1(
+                    "id",
+                    ma,
+                    "aktiv",
+                    a,
+                    "tiere",
+                    Spielart.Tiere(a),
+                    "wahl",
+                    Spielart.Da(o) && Spielart.HatTiere(o),
+                    "merktnicht",
+                    false,
+                    "wo",
+                    T.X("Diese Spielstände gehören zu ", "These saves belong to ")
+                        + Spielart.Modname(ma)
+                        + T.X(
+                            ". Deine anderen siehst du wieder, sobald der Mod aus ist.",
+                            ". You see your others again as soon as the mod is off."
+                        ),
+                    "anderswo",
+                    new object[0],
+                    "satz",
+                    satz,
+                    "warnung",
+                    leer ?? artwarnung,
+                    "leer",
+                    leer != null,
+                    "woanders",
+                    null
+                );
             var da = Spielart
                 .Vorhandene(o)
                 .Where(x => Spielart.Dateien1(Path.Combine(o, Spielart.Rel(x))).Any(f => Partie(f.Name)))
@@ -289,13 +319,18 @@ namespace Ancaria.Kern.Buch
         void Artwache(Dictionary<string, object> d)
         {
             var s = S(d, "spielart");
-            if (string.IsNullOrEmpty(s) || !Spiel.Ordner(Spielordner) || Spielart.Haupt(Spielordner, Spielart.Aktiv(Spielordner)) == s)
+            if (string.IsNullOrEmpty(s) || !Spiel.Ordner(Spielordner) || Spielart.Geltend(Spielordner) == s)
                 return;
             throw new HinweisFehler(
-                T.X(
-                    "Die Grafik wurde inzwischen umgestellt, und dort gelten andere Spielstände. Geändert habe ich nichts. Hier siehst du jetzt die richtigen.",
-                    "The graphics were changed in the meantime, and other saves apply there. I changed nothing. You now see the right ones."
-                )
+                Spielart.VomMod(s) || Spielart.Modart(Spielordner) != null
+                    ? T.X(
+                        "Inzwischen gelten andere Spielstände, weil ein Mod mit eigenen an- oder ausgeschaltet wurde. Geändert habe ich nichts. Hier siehst du jetzt die richtigen.",
+                        "Other saves apply now, because a mod with its own was switched on or off. I changed nothing. You now see the right ones."
+                    )
+                    : T.X(
+                        "Die Grafik wurde inzwischen umgestellt, und dort gelten andere Spielstände. Geändert habe ich nichts. Hier siehst du jetzt die richtigen.",
+                        "The graphics were changed in the meantime, and other saves apply there. I changed nothing. You now see the right ones."
+                    )
             );
         }
     }

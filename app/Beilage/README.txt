@@ -1,4 +1,4 @@
-HELDENBUCH 0.1.0  -  a launcher for Sacred Gold (very early version)
+HELDENBUCH 0.1.1  -  a launcher for Sacred Gold (very early version)
 ====================================================================
 (Deutsch steht weiter unten.)
 
@@ -29,11 +29,13 @@ GOOD TO KNOW
 THANK YOU
 kirides, with DominikBuchner and PyGuy2: SacredBild, Sacred Gear and its mods,
   Sacred Mod Manager. Without Sacred Gear none of our mods would exist.
+The Sacred ReBorn Overlookers Group, and kirides for the version for Sacred
+  Gear: Sacred ReBorn HD
 Bardur: Sacra Ancaria
 Nex and Zerisius (Sacred Tribute) and The Dusted Archive: they found Armalion
   again, saved it and made it playable. https://thedustedarchives.com
 Dege: dgVoodoo2
-InquisitorOverhauls: for showing the map editor W77
+nickname: for the map editor W77
 karolak6612: open-grn-converter
 mrdoob and the three.js authors
 Guillermo Torres and Omnibus-Type: Texturina

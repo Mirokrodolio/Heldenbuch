@@ -89,8 +89,9 @@ The names in the code are German.
 
 - **Nex, Zerisius and everyone behind Sacred Tribute and The Dusted Archive** for Armalion and ArmaFIX
 - **kirides** for SacredBild, Sacred Gear and its mods, with **DominikBuchner** and **PyGuy2**. Without Sacred Gear none of my mods would exist.
+- the **Sacred ReBorn Overlookers Group** for Sacred ReBorn HD, and **kirides** for the version for Sacred Gear.
 - **Bardur** for Sacra Ancaria
-- **Dege** for dgVoodoo2, **InquisitorOverhauls** for showing the map editor W77, **karolak6612** for open-grn-converter
+- **Dege** for dgVoodoo2, **nickname** for the map editor W77, **karolak6612** for open-grn-converter
 - two friends for their help with the design
 
 Licences of the parts by others are in [app/Beilage/licenses](app/Beilage/licenses).

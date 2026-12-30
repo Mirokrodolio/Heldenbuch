@@ -791,6 +791,8 @@ namespace Ancaria.Kern.Installer
                         basis = null;
                     bool geliefert = gab != null && gab.TryGetValue(rel, out basis),
                         drin = neueSha.TryGetValue(rel, out var ziel);
+                    if (!drin && rel.StartsWith("cache/", StringComparison.OrdinalIgnoreCase))
+                        continue;
                     var sha = deutsch.Eigentlich(ordner, rel, Bestand.Sha(d.Value));
                     bool nimm;
                     if (drin && sha == ziel)
@@ -1295,6 +1297,15 @@ namespace Ancaria.Kern.Installer
                 Spiel.MussAusSein(spiel);
                 V.Ausfuehren();
                 ereignis.Art = Art;
+                foreach (var id in neu.Keys)
+                foreach (var x in ModEinbau.Alte(spiel, id))
+                    try
+                    {
+                        var c = Path.Combine(x, "cache");
+                        if (Directory.Exists(c) && Directory.EnumerateFiles(c, "*.key", SearchOption.AllDirectories).Any())
+                            Vorgang.Weg(c);
+                    }
+                    catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { }
                 foreach (var id in neu.Keys)
                 foreach (var x in ModEinbau.Alte(spiel, id).Skip(3))
                     try

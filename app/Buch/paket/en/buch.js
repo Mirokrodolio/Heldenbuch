@@ -552,7 +552,7 @@ const L = {
     const m = M(Z.mod);
     if (!m)
       return `<div class="modtext" style="top:16rem"><h1>No mods here</h1><p class="t">There are no mods in this game folder yet.</p></div>`;
-    return `<div class="foto">${vorschau(m.i)}</div><div class="modtext"><h1>${esc(m.n)}</h1><div class="vonwem"><b>${esc(m.werzeile)}</b>${netzknopf(m.seite, 'hseite:' + m.i)}${m.v ? `<span>Version ${esc(m.v)}</span>` : ''}</div><p class="t">${esc(m.t)}</p>${m.kaputt ? `<p class="t" style="color:var(--siegel)">${esc(m.kaputt)}</p>` : m.fehlt.length ? `<p class="t" style="color:var(--siegel)">${m.an ? 'Not running, it needs' : 'Does not work yet, it needs'} ${esc(m.fehltn.join(' and '))}.</p>` : m.braucht.length ? `<p class="leise" style="margin-top:.5rem">Needs ${esc(m.braucht.join(', '))}. That is switched on with it.</p>` : ''}${!m.dreht && m.drehtmehr ? '<p class="leise" style="margin-top:.5rem">You change the settings of this mod in the game with F11.</p>' : ''}${m.original ? `<p class="leise" id="imoriginal" style="margin-top:.5rem">${esc(m.original)}</p>` : ''}${m.eigenstaende ? `<p class="leise" id="eigenstaende" style="margin-top:.5rem">${EIGENSTAENDE}</p>` : ''}<div class="modtun">${m.fest ? '<p class="leise">Always runs, so the book can fetch your running game. It changes nothing in the game.</p>' : `<button class="riegel" role="switch" aria-checked="${m.an}" data-tu="schalte:${m.i}"><i></i>${m.an ? 'On' : 'Off'}</button>`}${m.fehlt.length ? `<button class="stempel klein" data-tu="fehltholen:${m.i}">${m.fehlt.length > 1 ? 'Get all' : `Get ${esc(m.fehltn[0])}`}</button>` : ''}${m.dreht && !Z.w ? `<button class="link" data-tu="wz:modwerte:${m.i}">Settings</button>` : ''}${m.fest || Z.w ? '' : `<button class="link" data-tu="modweg:${m.i}">Remove</button>`}</div></div>`;
+    return `<div class="foto">${vorschau(m.i)}</div><div class="modtext"><h1>${esc(m.n)}</h1><div class="vonwem"><b>${esc(m.werzeile)}</b>${netzknopf(m.seite, 'hseite:' + m.i)}${m.v ? `<span>Version ${esc(m.v)}</span>` : ''}</div><p class="t">${esc(m.t)}</p>${m.kaputt ? `<p class="t" style="color:var(--siegel)">${esc(m.kaputt)}</p>` : m.fehlt.length ? `<p class="t" style="color:var(--siegel)">${m.an ? 'Not running, it needs' : 'Does not work yet, it needs'} ${esc(m.fehltn.join(' and '))}.</p>` : m.braucht.length ? `<p class="leise" style="margin-top:.5rem">Needs ${esc(m.braucht.join(', '))}. That is switched on with it.</p>` : ''}${!m.dreht && m.drehtmehr ? '<p class="leise" style="margin-top:.5rem">You change the settings of this mod in the game with F11.</p>' : ''}${m.original ? `<p class="leise" id="imoriginal" style="margin-top:.5rem">${esc(m.original)}</p>` : ''}${m.eigenstaende ? `<p class="leise" id="eigenstaende" style="margin-top:.5rem">${EIGENSTAENDE[m.eigenstaende]}</p>` : ''}<div class="modtun">${m.fest ? '<p class="leise">Always runs, so the book can fetch your running game. It changes nothing in the game.</p>' : `<button class="riegel" role="switch" aria-checked="${m.an}" data-tu="schalte:${m.i}"><i></i>${m.an ? 'On' : 'Off'}</button>`}${m.fehlt.length ? `<button class="stempel klein" data-tu="fehltholen:${m.i}">${m.fehlt.length > 1 ? 'Get all' : `Get ${esc(m.fehltn[0])}`}</button>` : ''}${m.dreht && !Z.w ? `<button class="link" data-tu="wz:modwerte:${m.i}">Settings</button>` : ''}${m.fest || Z.w ? '' : `<button class="link" data-tu="modweg:${m.i}">Remove</button>`}</div></div>`;
   },
   grafik: () => {
     if (Z.sacra) return sacraLinks();
@@ -831,8 +831,11 @@ const SFRAGE = {
 const bildstand = () => LAGE.bild || (LAGE.grafik && LAGE.grafik.bildDa ? 'ausgeschaltet' : 'not installed');
 const TRUHE = 'mods/shared-stash/stash.json',
   sichert = () => !LAGE.einst || LAGE.einst.sichern !== false;
-const EIGENSTAENDE =
-  'This mod has its own saves. While it is on, the game shows only those, and they are not listed here in the book. They are still backed up.';
+const EIGENSTAENDE = {
+  spiel:
+    'This mod has its own saves. While it is on, the game shows only those, and they are not listed here in the book. They are still backed up.',
+  buch: 'While it is on, you only see its own saves. Your others come back as soon as it is off.',
+};
 const modliste = () => {
   const q = Z.msuch.trim().toLowerCase(),
     l = LAGE.mods.filter(
@@ -1489,9 +1492,10 @@ const TU = {
     links();
     rechts();
   },
-  schalte: v => {
+  schalte: async v => {
     const an = !M(v).an;
     Z.mod = v;
+    if (M(v).eigenstaende === 'buch' && !(await Spielarten.offene())) return;
     return arbeite('One moment …', async () => {
       let r = await ruf('mod', { id: v, an });
       if (r.frage) {
@@ -1499,10 +1503,11 @@ const TU = {
         r = await ruf('mod', { id: v, an, ja: true });
       }
       neuMods(r);
+      if (r.artneu) await lageNeu();
       links();
       rechts();
       const t = [
-        r.eigenstaende && EIGENSTAENDE.replace(/\.$/, ''),
+        r.eigenstaende && EIGENSTAENDE[r.eigenstaende].replace(/\.$/, ''),
         r.auch.length && `${an ? 'Also switched on' : 'Also switched off'}: ${r.auch.join(', ')}`,
         r.weg.length && `Turned off for it: ${r.weg.join(', ')}`,
       ]

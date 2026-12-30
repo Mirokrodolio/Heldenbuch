@@ -326,7 +326,7 @@ document.addEventListener('visibilitychange', async () => {
         )
         .join('');
   const eigenmod = () => {
-    const m = LAGE.mods.find(x => x.an && x.eigenstaende);
+    const m = LAGE.mods.find(x => x.an && x.eigenstaende === 'spiel');
     return m
       ? `<p class="leise" id="eigenmod">The mod “${esc(m.n)}” is on and has its own saves. You only see them in the game, not here.</p>`
       : '';

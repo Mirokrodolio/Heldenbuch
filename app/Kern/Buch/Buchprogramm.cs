@@ -171,6 +171,18 @@ namespace Ancaria.Kern.Buch
 
         void VorsorgeVorStart(string o, Gemerkt g)
         {
+            if (Reborn.An(o) && Vorsorge.VierGb(o) == false && (!g.Ja("vorsorge", true) || !Offenes(o, g).Contains("speicher")))
+                Nachricht(
+                    T1(
+                        "ereignis",
+                        "hinweis",
+                        "text",
+                        T.X(
+                            "Sacred ReBorn HD braucht 4 GB Speicher, sonst stürzt Sacred beim ersten Start ab. Du hast das unter Einstellungen ausgeschaltet.",
+                            "Sacred ReBorn HD needs 4 GB of memory, or Sacred crashes on the first start. You switched that off under Settings."
+                        )
+                    )
+                );
             if (!g.Ja("vorsorge", true))
                 return;
             var fertig = new List<string>();

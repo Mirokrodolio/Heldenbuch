@@ -343,7 +343,7 @@ document.addEventListener('visibilitychange', async () => {
         )
         .join('');
   const eigenmod = () => {
-    const m = LAGE.mods.find(x => x.an && x.eigenstaende);
+    const m = LAGE.mods.find(x => x.an && x.eigenstaende === 'spiel');
     return m
       ? `<p class="leise" id="eigenmod">Der Mod „${esc(m.n)}“ ist an und hat eigene Spielstände. Die siehst du nur im Spiel, nicht hier.</p>`
       : '';

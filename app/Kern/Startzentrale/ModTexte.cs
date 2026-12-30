@@ -6,7 +6,8 @@ namespace Ancaria.Kern.Startzentrale
     {
         public const string Mods = "https://github.com/kirides/sacred-gear-mods",
             Bild = "https://github.com/kirides/sacred-bild",
-            Verwalter = "https://github.com/kirides/sacred-mod-manager";
+            Verwalter = "https://github.com/kirides/sacred-mod-manager",
+            Rebornseite = "https://github.com/kirides/sacred-gear-reborn-decomp";
 
         struct E
         {
@@ -473,6 +474,14 @@ namespace Ancaria.Kern.Startzentrale
                 "Spell tuning",
                 "Ändert Dauer und Stärke von Zaubern.",
                 "Changes how long and how strong spells are."
+            );
+            X(
+                Reborn.Id,
+                R,
+                "Sacred ReBorn HD",
+                "Sacred ReBorn HD",
+                "Der große Umbau: neue Werte für Helden, Beute und Gegner. Hat eigene Spielstände und braucht etwa 450 MB Platz.",
+                "The big rework: new numbers for heroes, loot and enemies. Has its own saves and needs about 450 MB of space."
             );
             X(
                 "no-global-cooldown",

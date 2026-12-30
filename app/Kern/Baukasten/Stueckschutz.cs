@@ -142,7 +142,7 @@ namespace Ancaria.Kern.Baukasten
         {
             var l = new List<Fundstueck>();
             var dateien = Startzentrale
-                .Spielart.Vorhandene(spiel)
+                .Spielart.Alle(spiel)
                 .SelectMany(a => Directory.GetFiles(Path.Combine(spiel, Startzentrale.Spielart.Rel(a))))
                 .Where(p =>
                 {

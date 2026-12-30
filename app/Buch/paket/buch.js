@@ -552,7 +552,7 @@ const L = {
     const m = M(Z.mod);
     if (!m)
       return `<div class="modtext" style="top:16rem"><h1>Keine Mods da</h1><p class="t">In diesem Spielordner liegen noch keine Mods.</p></div>`;
-    return `<div class="foto">${vorschau(m.i)}</div><div class="modtext"><h1>${esc(m.n)}</h1><div class="vonwem"><b>${esc(m.werzeile)}</b>${netzknopf(m.seite, 'hseite:' + m.i)}${m.v ? `<span>Fassung ${esc(m.v)}</span>` : ''}</div><p class="t">${esc(m.t)}</p>${m.kaputt ? `<p class="t" style="color:var(--siegel)">${esc(m.kaputt)}</p>` : m.fehlt.length ? `<p class="t" style="color:var(--siegel)">${m.an ? 'Läuft nicht, weil' : 'Geht noch nicht, weil'} ${esc(m.fehltn.join(' und '))} fehlt.</p>` : m.braucht.length ? `<p class="leise" style="margin-top:.5rem">Braucht ${esc(m.braucht.join(', '))}. Das geht von selbst mit an.</p>` : ''}${!m.dreht && m.drehtmehr ? '<p class="leise" style="margin-top:.5rem">Die Einstellungen dieses Mods änderst du im Spiel mit F11.</p>' : ''}${m.original ? `<p class="leise" id="imoriginal" style="margin-top:.5rem">${esc(m.original)}</p>` : ''}${m.eigenstaende ? `<p class="leise" id="eigenstaende" style="margin-top:.5rem">${EIGENSTAENDE}</p>` : ''}<div class="modtun">${m.fest ? '<p class="leise">Läuft immer mit, damit das Buch deine laufende Partie holen kann. Im Spiel ändert er nichts.</p>' : `<button class="riegel" role="switch" aria-checked="${m.an}" data-tu="schalte:${m.i}"><i></i>${m.an ? 'Ist an' : 'Ist aus'}</button>`}${m.fehlt.length ? `<button class="stempel klein" data-tu="fehltholen:${m.i}">${m.fehlt.length > 1 ? 'Alles holen' : esc(m.fehltn[0]) + ' holen'}</button>` : ''}${m.dreht && !Z.w ? `<button class="link" data-tu="wz:modwerte:${m.i}">Einstellungen</button>` : ''}${m.fest || Z.w ? '' : `<button class="link" data-tu="modweg:${m.i}">Entfernen</button>`}</div></div>`;
+    return `<div class="foto">${vorschau(m.i)}</div><div class="modtext"><h1>${esc(m.n)}</h1><div class="vonwem"><b>${esc(m.werzeile)}</b>${netzknopf(m.seite, 'hseite:' + m.i)}${m.v ? `<span>Fassung ${esc(m.v)}</span>` : ''}</div><p class="t">${esc(m.t)}</p>${m.kaputt ? `<p class="t" style="color:var(--siegel)">${esc(m.kaputt)}</p>` : m.fehlt.length ? `<p class="t" style="color:var(--siegel)">${m.an ? 'Läuft nicht, weil' : 'Geht noch nicht, weil'} ${esc(m.fehltn.join(' und '))} fehlt.</p>` : m.braucht.length ? `<p class="leise" style="margin-top:.5rem">Braucht ${esc(m.braucht.join(', '))}. Das geht von selbst mit an.</p>` : ''}${!m.dreht && m.drehtmehr ? '<p class="leise" style="margin-top:.5rem">Die Einstellungen dieses Mods änderst du im Spiel mit F11.</p>' : ''}${m.original ? `<p class="leise" id="imoriginal" style="margin-top:.5rem">${esc(m.original)}</p>` : ''}${m.eigenstaende ? `<p class="leise" id="eigenstaende" style="margin-top:.5rem">${EIGENSTAENDE[m.eigenstaende]}</p>` : ''}<div class="modtun">${m.fest ? '<p class="leise">Läuft immer mit, damit das Buch deine laufende Partie holen kann. Im Spiel ändert er nichts.</p>' : `<button class="riegel" role="switch" aria-checked="${m.an}" data-tu="schalte:${m.i}"><i></i>${m.an ? 'Ist an' : 'Ist aus'}</button>`}${m.fehlt.length ? `<button class="stempel klein" data-tu="fehltholen:${m.i}">${m.fehlt.length > 1 ? 'Alles holen' : esc(m.fehltn[0]) + ' holen'}</button>` : ''}${m.dreht && !Z.w ? `<button class="link" data-tu="wz:modwerte:${m.i}">Einstellungen</button>` : ''}${m.fest || Z.w ? '' : `<button class="link" data-tu="modweg:${m.i}">Entfernen</button>`}</div></div>`;
   },
   grafik: () => {
     if (Z.sacra) return sacraLinks();
@@ -836,8 +836,11 @@ const SFRAGE = {
 const bildstand = () => LAGE.bild || (LAGE.grafik && LAGE.grafik.bildDa ? 'ausgeschaltet' : 'nicht eingebaut');
 const TRUHE = 'mods/shared-stash/stash.json',
   sichert = () => !LAGE.einst || LAGE.einst.sichern !== false;
-const EIGENSTAENDE =
-  'Dieser Mod hat eigene Spielstände. Solange er an ist, siehst du im Spiel nur diese, und hier im Buch stehen sie nicht. Gesichert werden sie trotzdem.';
+const EIGENSTAENDE = {
+  spiel:
+    'Dieser Mod hat eigene Spielstände. Solange er an ist, siehst du im Spiel nur diese, und hier im Buch stehen sie nicht. Gesichert werden sie trotzdem.',
+  buch: 'Solange er an ist, siehst du nur seine Spielstände. Deine anderen kommen wieder, sobald er aus ist.',
+};
 const modliste = () => {
   const q = Z.msuch.trim().toLowerCase(),
     l = LAGE.mods.filter(
@@ -1500,9 +1503,10 @@ const TU = {
     links();
     rechts();
   },
-  schalte: v => {
+  schalte: async v => {
     const an = !M(v).an;
     Z.mod = v;
+    if (M(v).eigenstaende === 'buch' && !(await Spielarten.offene())) return;
     return arbeite('Einen Moment …', async () => {
       let r = await ruf('mod', { id: v, an });
       if (r.frage) {
@@ -1510,10 +1514,11 @@ const TU = {
         r = await ruf('mod', { id: v, an, ja: true });
       }
       neuMods(r);
+      if (r.artneu) await lageNeu();
       links();
       rechts();
       const t = [
-        r.eigenstaende && EIGENSTAENDE.replace(/\.$/, ''),
+        r.eigenstaende && EIGENSTAENDE[r.eigenstaende].replace(/\.$/, ''),
         r.auch.length && `${an ? 'Mit an' : 'Auch aus'}: ${r.auch.join(', ')}`,
         r.weg.length && `Dafür aus: ${r.weg.join(', ')}`,
       ]

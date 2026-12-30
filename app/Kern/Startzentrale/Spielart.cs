@@ -27,7 +27,12 @@ namespace Ancaria.Kern.Startzentrale
             : a == Neu ? NeuMods
             : Neu;
 
-        public static string Rel(string a) => a == Alt ? "save" : @"remaster\" + a + @"\save";
+        public static string Rel(string a) =>
+            a == Alt ? "save"
+            : VomMod(a) ? a.Replace('/', '\\') + @"\save"
+            : @"remaster\" + a + @"\save";
+
+        public static bool VomMod(string a) => a != null && a.StartsWith("mods/", StringComparison.OrdinalIgnoreCase);
 
         static string Heim(string spiel, string a) => Path.Combine(spiel, "remaster", a);
 
@@ -100,7 +105,56 @@ namespace Ancaria.Kern.Startzentrale
             return a == Alt || Directory.Exists(Heim(spiel, a)) && (a != NeuMods || Directory.Exists(Heim(spiel, Neu))) ? a : Alt;
         }
 
-        public static string Ordner(string spiel) => Path.Combine(spiel, Rel(Aktiv(spiel)));
+        public static string Ordner(string spiel) => Path.Combine(spiel, Rel(Modart(spiel) ?? Aktiv(spiel)));
+
+        public static string Grund(string spiel) => Path.Combine(spiel, Rel(Aktiv(spiel)));
+
+        public static string Geltend(string spiel) => Modart(spiel) ?? Haupt(spiel, Aktiv(spiel));
+
+        static bool Eigener(string mod) => string.Equals(ModInfo.SpeicherVon(mod), "save", StringComparison.OrdinalIgnoreCase);
+
+        public static List<string> Modarten(string spiel)
+        {
+            try
+            {
+                var m = Path.Combine(spiel ?? "", "mods");
+                return string.IsNullOrEmpty(spiel) || !Directory.Exists(m)
+                    ? new List<string>()
+                    : Directory
+                        .GetDirectories(m)
+                        .Where(o => Eigener(o) && File.Exists(Path.Combine(o, "mod.lua")) && !Verknuepfung.Ist(o))
+                        .OrderBy(o => o, StringComparer.OrdinalIgnoreCase)
+                        .Select(o => "mods/" + Path.GetFileName(o))
+                        .ToList();
+            }
+            catch (Exception e) when (e is IOException || e is UnauthorizedAccessException)
+            {
+                return new List<string>();
+            }
+        }
+
+        public static string Modart(string spiel)
+        {
+            var l = Modarten(spiel);
+            if (l.Count == 0 || !Spiel.LaedtMods(spiel) || BrauchtUmlenkung(spiel, Aktiv(spiel)))
+                return null;
+            try
+            {
+                var z = GearZustand.Lesen(spiel);
+                return l.FirstOrDefault(a =>
+                {
+                    var m = ModListe.Einer(Path.Combine(spiel, a.Replace('/', '\\')));
+                    return !m.Kaputt && z.An(m);
+                });
+            }
+            catch (HinweisFehler)
+            {
+                return null;
+            }
+        }
+
+        public static List<string> Alle(string spiel) =>
+            Vorhandene(spiel).Concat(Modarten(spiel).Where(a => Offen(Path.Combine(spiel, Rel(a))))).ToList();
 
         static string Wohin(string spiel, string a)
         {
@@ -138,7 +192,7 @@ namespace Ancaria.Kern.Startzentrale
         public static string Haupt(string spiel, string a) => a != Alt && Gleich(spiel, a, Alt) ? Alt : a;
 
         static readonly Regex Muster = new Regex(
-            @"\A(?:save|remaster/(vanilla_mod|nuova_ancaria|nuova_ancaria_mod)/save)/([^/]+)\z",
+            @"\A(?:save|remaster/(vanilla_mod|nuova_ancaria|nuova_ancaria_mod)/save|(mods/[^/]+)/save)/([^/]+)\z",
             RegexOptions.IgnoreCase
         );
 
@@ -147,6 +201,7 @@ namespace Ancaria.Kern.Startzentrale
             var m = Muster.Match(pfad.Replace('\\', '/'));
             return !m.Success ? null
                 : m.Groups[1].Success ? m.Groups[1].Value.ToLowerInvariant()
+                : m.Groups[2].Success ? m.Groups[2].Value
                 : Alt;
         }
 
@@ -162,16 +217,24 @@ namespace Ancaria.Kern.Startzentrale
         public static string Kennung(string spiel, string a, string datei)
         {
             var n = Path.GetFileNameWithoutExtension(datei ?? "").ToUpperInvariant();
+            if (VomMod(a))
+            {
+                var k = Regex.Replace(a + "/save", "[^A-Za-z0-9]", "_");
+                return (k.Length > 48 ? k.Substring(k.Length - 48) : k) + "-" + n;
+            }
             return Tiere(a) ? "mods_ancaria_start_" + a + "-" + n : n;
         }
 
-        public static string Kennung(string spiel, string datei) => Kennung(spiel, Aktiv(spiel), datei);
+        public static string Kennung(string spiel, string datei) => Kennung(spiel, Modart(spiel) ?? Aktiv(spiel), datei);
 
         public static string Welt(string a) =>
             Tiere(a) ? T.X("mit neuen Tieren", "with the new animals") : T.X("wie früher", "as it used to be");
 
+        public static string Modname(string a) => ModTexte.Name(a.Substring(5)) ?? a.Substring(5);
+
         public static string Wo(string spiel, string a) =>
-            a == Neu && Directory.Exists(Path.Combine(spiel, Rel(NeuMods)))
+            VomMod(a) ? T.X("beim Mod ", "with the mod ") + Modname(a)
+            : a == Neu && Directory.Exists(Path.Combine(spiel, Rel(NeuMods)))
                 ? T.X("in Sacra Ancaria mit neuen Tieren, ohne Mods", "in Sacra Ancaria with the new animals, without mods")
             : Tiere(a) ? T.X("in Sacra Ancaria mit neuen Tieren", "in Sacra Ancaria with the new animals")
             : a == AltMods && !Gleich(spiel, a, Alt) ? T.X("in Sacra Ancaria wie früher", "in Sacra Ancaria as it used to be")

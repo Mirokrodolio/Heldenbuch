@@ -1,9 +1,10 @@
 return {
     id = 'ancaria-questreihe',
     name = 'Die stumme Glocke',
-    version = '0.1.0',
+    version = '0.1.1',
     author = 'Ancaria-Werkstatt',
     recommended = {'sacred-theme'},
+    incompatible = {'reborn'},
     description = 'Sechs neue Aufgaben rund um Schönblick: eine stumme Glocke, ein verschnupfter Goblin, ein toter Chor und ein Boss ohne Kopf. Magda wartet am Brunnen von Schönblick. Übersicht mit Einfg. Nur im Einzelspieler. / '
         .. 'Six new quests around Bellevue: a silent bell, a goblin with a cold, a dead choir and a boss without a head. Magda is waiting by the well in Bellevue. Overview with Insert. Single player only.',
     settings = {

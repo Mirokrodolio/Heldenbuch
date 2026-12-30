@@ -30,7 +30,7 @@ namespace Ancaria.Kern.Packer
   ""von"": 5000,
   ""bis"": 5999,
   ""mod"": ""W77-Karteneditor, jedes Projekt"",
-  ""kontakt"": ""Discord sacred-gold, W77""
+  ""kontakt"": ""nickname, Discord sacred-gold""
  },
  {
   ""art"": ""quest"",
@@ -86,7 +86,7 @@ namespace Ancaria.Kern.Packer
   ""von"": 7822,
   ""bis"": 7967,
   ""mod"": ""W77-Karteneditor, jedes Projekt"",
-  ""kontakt"": ""Discord sacred-gold, W77""
+  ""kontakt"": ""nickname, Discord sacred-gold""
  },
  {
   ""art"": ""pak"",
@@ -151,7 +151,7 @@ namespace Ancaria.Kern.Packer
   ""von"": 5000,
   ""bis"": 5999,
   ""mod"": ""W77-Karteneditor (Standardnummern jedes Projekts)"",
-  ""kontakt"": ""Discord sacred-gold, W77"",
+  ""kontakt"": ""nickname, Discord sacred-gold"",
   ""status"": ""vorgabe"",
   ""hinweis"": ""Der Editor gibt jedem Projekt die ersten Nummern ab 5000, die im Spiel frei sind. Zwei Projekte bekommen also dieselben. Ändere sie im Editor bei jeder Quest auf deinen eigenen Block. Das Spiel selbst belegt 5001 bis 5003, 5005 und 5081 bis 5089."",
   ""en"": {
@@ -300,7 +300,7 @@ namespace Ancaria.Kern.Packer
   ""von"": 7822,
   ""bis"": 7967,
   ""mod"": ""W77-Karteneditor (freie Plätze jedes Projekts)"",
-  ""kontakt"": ""Discord sacred-gold, W77"",
+  ""kontakt"": ""nickname, Discord sacred-gold"",
   ""status"": ""vorgabe"",
   ""hinweis"": ""Leere Plätze in Weapon.pak. Der Editor nimmt für jedes Projekt dieselben: 7822 bis 7897, 7928 bis 7940 und 7942 bis 7967."",
   ""en"": {

@@ -41,7 +41,7 @@ namespace Ancaria.Kern.Buch
                         "Terrain, side quests, items and people in one window. Careful: installing replaces game files and changes sacred.exe. Only use it with a copy of the game."
                     ),
                     "https://www.reddit.com/comments/1ym9th5",
-                    T.X("vorgestellt von InquisitorOverhauls, auf Reddit", "shown by InquisitorOverhauls, on Reddit"),
+                    T.X("von nickname, vorgestellt auf Reddit", "by nickname, shown on Reddit"),
                 },
                 new[]
                 {

@@ -89,6 +89,8 @@ namespace Ancaria.Kern.Buch
                 return ModTexte.Bild;
             if (Eigenbau(id))
                 return null;
+            if (id == Reborn.Id)
+                return ModTexte.Rebornseite;
             if (gearSeiten.Contains(id))
                 return ModTexte.Mods + "/blob/main/docs/mods/" + id + ".md";
             if (gearOrdner.Contains(id))
@@ -104,6 +106,8 @@ namespace Ancaria.Kern.Buch
                 autor = "";
             if (autor == "Ancaria-Werkstatt" || autor == "" && Eigenbau(id))
                 return T.X("von uns", "by us");
+            if (id == Reborn.Id)
+                return T.X("von ReBorn und kirides", "by ReBorn and kirides");
             return autor == "" && Gearmod(id) || autor.Equals("Sacred Gear", StringComparison.OrdinalIgnoreCase)
                     ? T.X("von kirides und Helfern", "by kirides and helpers")
                 : autor == "" ? null
@@ -134,7 +138,6 @@ namespace Ancaria.Kern.Buch
                 Von,
                 Text,
                 Seite;
-            public string Zeile;
         }
 
         static string Blog(string s) => "https://thedustedarchives.com/" + (T.Deutsch ? "de/" : "") + s;
@@ -219,6 +222,20 @@ namespace Ancaria.Kern.Buch
                         },
                         new Verweis
                         {
+                            Id = "reborn",
+                            Name = "Sacred ReBorn HD",
+                            Von = T.X(
+                                "der Sacred ReBorn Overlookers Group, für Gear umgesetzt von kirides",
+                                "the Sacred ReBorn Overlookers Group, made for Gear by kirides"
+                            ),
+                            Text = T.X(
+                                "Der große Umbau von Sacred, mit neuen Werten für fast alles.",
+                                "The big rework of Sacred, with new numbers for almost everything."
+                            ),
+                            Seite = ModTexte.Rebornseite,
+                        },
+                        new Verweis
+                        {
                             Id = "verwalter",
                             Name = "Sacred Mod Manager",
                             Von = "kirides",
@@ -288,7 +305,7 @@ namespace Ancaria.Kern.Buch
                         {
                             Id = "w77",
                             Name = T.X("Karteneditor W77", "Map editor W77"),
-                            Zeile = T.X("vorgestellt von InquisitorOverhauls auf Reddit", "shown by InquisitorOverhauls on Reddit"),
+                            Von = "nickname",
                             Text = T.X(
                                 "Karten und Nebenquests bauen. Seine Dateien macht dieses Buch zu einem Mod.",
                                 "Builds maps and side quests. This book turns its files into a mod."
@@ -341,7 +358,7 @@ namespace Ancaria.Kern.Buch
             };
 
         static object Linkzeile(Verweis v) =>
-            T1("id", v.Id, "n", v.Name, "von", v.Zeile ?? T.X("von ", "by ") + v.Von, "t", v.Text, "s", Schild(v.Seite));
+            T1("id", v.Id, "n", v.Name, "von", T.X("von ", "by ") + v.Von, "t", v.Text, "s", Schild(v.Seite));
 
         void Linkwerkzeuge()
         {

@@ -512,6 +512,7 @@ namespace Ancaria.Kern.Buch
             var an = z.Angeschaltet(da);
             var eigen = Eigenquellen(O);
             bool original = Umschalter.Lesen(O).Aktiv == Bildart.Original;
+            var reborn = da.Any(m => m.Id == Reborn.Id) ? Reborn.Hinweis(O, Spiel.Info(O).Sprache) : null;
             string[] Fehlt(ModInfo m) => m.Braucht.Where(x => !da.Any(y => y.Id == x && !y.Kaputt)).ToArray();
             return da.Select(m =>
                     T1(
@@ -548,13 +549,20 @@ namespace Ancaria.Kern.Buch
                         "drehtmehr",
                         m.EinstellungenUnklar,
                         "original",
-                        original ? ModTexte.ImOriginal(m.Id) : null,
+                        m.Id == Reborn.Id ? reborn
+                            : original ? ModTexte.ImOriginal(m.Id)
+                            : null,
                         "eigenstaende",
-                        m.Speicher != null
+                        Staendeart(m)
                     )
                 )
                 .ToArray();
         }
+
+        static string Staendeart(ModInfo m) =>
+            m.Speicher == null ? null
+            : m.Speicher.Equals("save", StringComparison.OrdinalIgnoreCase) ? "buch"
+            : "spiel";
 
         object ModSchalten(string id, bool an, bool ja)
         {
@@ -564,6 +572,7 @@ namespace Ancaria.Kern.Buch
             if (an && m.Kaputt)
                 throw new HinweisFehler(m.Fehler);
             var z = GearZustand.Lesen(O);
+            var artvor = Spielart.Geltend(O);
             var vorher = z.Angeschaltet(da);
             var nachher = new HashSet<string>(vorher);
             var fehlt = new List<string>();
@@ -649,7 +658,9 @@ namespace Ancaria.Kern.Buch
                 "stuecke",
                 stuecke,
                 "eigenstaende",
-                da.Any(x => nachher.Contains(x.Id) && !vorher.Contains(x.Id) && x.Speicher != null),
+                da.Where(x => nachher.Contains(x.Id) && !vorher.Contains(x.Id)).Select(Staendeart).FirstOrDefault(x => x != null),
+                "artneu",
+                Spielart.Geltend(O) != artvor,
                 "hinweis",
                 hinweis,
                 "auch",
@@ -870,7 +881,7 @@ namespace Ancaria.Kern.Buch
         object Sicherungsliste()
         {
             var o = O;
-            var hier = Spielart.Haupt(o, Spielart.Aktiv(o));
+            var hier = Spielart.Geltend(o);
             var t = Path.Combine(o, Sicherungen.Truhe.Replace('/', '\\'));
             var truhe =
                 !Directory.Exists(Path.GetDirectoryName(t)) ? null

@@ -76,8 +76,9 @@ Heraus kommt `app/Zentrale/bin/Release/net48/Ancaria-Zentrale.exe`. Was in welch
 
 - **Nex, Zerisius und alle hinter Sacred Tribute und The Dusted Archive** für Armalion und ArmaFIX
 - **kirides** für SacredBild, Sacred Gear und die Mods dazu, mit **DominikBuchner** und **PyGuy2**. Ohne Sacred Gear gäbe es keinen meiner Mods.
+- die **Sacred ReBorn Overlookers Group** für Sacred ReBorn HD und **kirides** für die Fassung für Sacred Gear.
 - **Bardur** für Sacra Ancaria
-- **Dege** für dgVoodoo2, **InquisitorOverhauls** fürs Zeigen des Karteneditors W77, **karolak6612** für open-grn-converter
+- **Dege** für dgVoodoo2, **nickname** für den Karteneditor W77, **karolak6612** für open-grn-converter
 - zwei Freunde für ihre Hilfe beim Design
 
 Die Lizenzen der fremden Teile liegen in [app/Beilage/licenses](app/Beilage/licenses).

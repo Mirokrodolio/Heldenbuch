@@ -153,7 +153,8 @@ namespace Ancaria.Kern.Installer
             Titel,
             Hinweis,
             Fehler;
-        public bool Fest;
+        public bool Fest,
+            Neben;
         public DateTime? Gelesen;
         public const string Beilage = "beilage";
         internal Quellenstand Stand;
@@ -197,6 +198,15 @@ namespace Ancaria.Kern.Installer
                     Eingabe = GearListe.Mods,
                     Titel = T.X("Gear-Mods von kirides", "Gear mods by kirides"),
                     Fest = true,
+                }
+            );
+            k.Quellen.Add(
+                new Quelle
+                {
+                    Eingabe = GearListe.Reborn,
+                    Titel = "Sacred ReBorn HD",
+                    Fest = true,
+                    Neben = true,
                 }
             );
             foreach (var q in Einstellung.Lesen().Quellen)
